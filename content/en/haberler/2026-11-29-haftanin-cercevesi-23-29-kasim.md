@@ -15,6 +15,7 @@ gorsel_alt: "Satellite view of the Strait of Hormuz and Musandam Peninsula"
 gorsel_kredi: "MODIS Land Rapid Response Team, NASA GSFC, Public domain, Wikimedia Commons"
 gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"
 yazar: Farsçadan Editörlüğü
+editor_onay: 2026-11-29
 ---
 
 The week of November 23-29 saw the Persian press shaped by two parallel crises: back-to-back mine incidents in the Strait of Hormuz and stalled diplomacy; and simultaneous domestic collapse—the dollar reaching 300,000 tomans, the truckers' strike entering its fifth day, and methanol poisoning spreading nationwide. This article draws from Farsçadan reporting throughout the week. All information is attributed to relevant Farsçadan articles and their source outlets.

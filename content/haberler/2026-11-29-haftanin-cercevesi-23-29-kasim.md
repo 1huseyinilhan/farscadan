@@ -15,6 +15,7 @@ gorsel_alt: "Hürmüz Boğazı ve Musandam Yarımadası'nın uydudan görünüm�
 gorsel_kredi: "MODIS Land Rapid Response Team, NASA GSFC, Kamu malı, Wikimedia Commons"
 gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"
 yazar: Farsçadan Editörlüğü
+editor_onay: 2026-11-29
 ---
 23-29 Kasım haftasında Farsça basının gündemini iki paralel kriz şekillendirdi: Hürmüz Boğazı'nda dört gün arayla tekrarlanan mayın vakaları ve bunun eşliğinde süren ama sonuçsuz diplomasi; ve içeride dolar kurunun 300 bin tümen eşiğine dayanması, kamyoncu grevinin beşinci güne girmesi ve metanol zehirlenmesinin ülke çapına yayılmasıyla aynı haftaya sıkışan çöküş görüntüsü. Bu yazı, Farsçadan'ın hafta boyunca yayımladığı haberlerden derlenmiştir. Her bilgi ilgili habere ve o haberin dayandığı yayın organına atfedilir.
 

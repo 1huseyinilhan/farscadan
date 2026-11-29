@@ -46,5 +46,3 @@ None of the sources used language directly linking today's incident to the three
 **Turkey dimension:** The Strait of Hormuz is one of the critical chokepoints in global energy shipping, which Turkey also relies on for LNG and crude oil imports. The increase in security incidents in the strait keeps questions about the reliability of regional energy transit routes on the agenda. Within the framework of the Mecca Accord, to which Turkey is a party, calls for de-escalation in the region are being raised in a separate report today (see [Mecca Alliance's committee reconvened](../2026-11-28-mekke-ittifaki-stratejik-komite/)).
 
 **What to watch:** The IRGC's statement today provided no new timeline or additional warning; no official map or coordinates indicating which sections of the strait are mined were released. It was unclear from today's reports whether UKMTO issued a separate advisory on this latest incident.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

@@ -41,5 +41,3 @@ According to a Human Rights Watch report from December 2025, Iran's judiciary pl
 **By the numbers:** According to AP reporting via WTOP, in a country of over 90 million people, Iran is home to approximately 300,000 Bahais (WTOP, July 2026). Human rights organizations report that since January 2026 protests and the ensuing war, dozens of Bahai citizens have been detained or arrested in cities like Shiraz, Kerman, Mashhad, and Yazd (CHRI, cited by WTOP, July 2026).
 
 **What's next:** The whereabouts and any potential charges against the three detained were not disclosed as of this report's preparation; the status of Pirasteh's investigation was also unspecified. Bahai families and diaspora organizations typically report that information flow is limited in the first days of such detentions, with details emerging days later; updates on this case may therefore become available in coming days.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

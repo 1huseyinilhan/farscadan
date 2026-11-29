@@ -51,5 +51,3 @@ According to Donya-ye Eghtesad's analysis, some former BOTAŞ executives have st
 **What to watch:** According to Donya-ye Eghtesad, questions to monitor in coming months include whether Iran can sustain export commitments during the winter months (Dey-Bahman), whether the contract's official text will be published, and through which channels and to what extent export revenue will reach Iran. It should be noted that neither BOTAŞ nor Turkey's Energy Ministry issued a statement confirming the 2032 claim at the time this article was prepared.
 
 *For information only; not investment advice.*
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

@@ -44,5 +44,3 @@ Both sources cite the same Treasury statement; there is no factual contradiction
 **By the numbers:** According to OFAC's official registry (ofac.treasury.gov/recent-actions/20261123), sanctioned entities are distributed as: Iran (4), UAE (16), Turkey (1), and Hong Kong (1)—matching Iran International exactly. FinCEN identified suspicious transactions totaling $14.7 billion (U.S. Treasury Department, November 23, 2026).
 
 **What's next:** The Treasury stated the operation will continue "with European allies and regional partners," but no specific timeline for new sanctions waves was given. Earlier Treasury announcements suggest similar sanctions rounds may occur weekly; this report contained no new timeline commitment.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

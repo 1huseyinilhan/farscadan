@@ -42,5 +42,3 @@ Kayhan's report shows that the spokesperson's statement covered three distinct t
 **By the numbers:** According to the ministry spokesperson, over 26,000 teachers retired this year (Kayhan/Mehr, November 28, 2026). The same statement indicated that 33,900 teachers meeting retirement qualifications chose to continue working (Kayhan/Mehr, November 28, 2026). The ministry also announced that more than 350,000 foreign students have been enrolled in schools to date (Kayhan/Mehr, November 28, 2026).
 
 **What to watch:** Ferhadi's statement provided no timeline regarding salary or incentive arrangements for personnel choosing to remain in service; nor were specifics given about the criteria by which school closure and restriction decisions would be made. Whether the ministry plans to hire new teachers to close staffing gaps, the regional concentration of foreign student enrollment, and other distribution details were not specified in this statement. It remains unclear whether Ferhadi will share information about the age distribution or subject-area distribution of personnel choosing to remain in service.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

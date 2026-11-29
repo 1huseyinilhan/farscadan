@@ -37,5 +37,3 @@ Hamshahri's report is part of a series of stories in Iran's official or semi-off
 **Turkey dimension:** This report directly concerns Turkey's economy. By Fitch's assessment, reserve erosion weakens Turkey's buffer against external shocks and negatively affects its credit outlook. According to Bloomberg, the central bank resorted to forex sales and gold operations to defend the lira; this preserves short-term exchange stability while eroding the reserve buffer—a costly trade-off. Per Intellinews reporting, Turkey had managed the war's economic shocks "so far" without it becoming a full crisis; however, this assessment predated November's new reserve losses.
 
 **What's next:** The CBRT's upcoming weekly data bulletins will show whether reserves followed the same trajectory through November. Karahan's statement included no new timeline or relief package; the CBRT's monetary policy committee's next meeting date and any potential rate decision were also absent from this announcement and from Hamshahri's coverage.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

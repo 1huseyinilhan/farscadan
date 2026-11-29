@@ -26,5 +26,3 @@ According to Khabaronline, during years of solitary confinement, Öcalan read hu
 ## Context
 
 Khabaronline's portrait is written in largely descriptive language; it identifies Öcalan as a "charismatic leader," acknowledges the violence of the PKK's armed campaign, but provides limited detail on the causes of the post-2015 collapse or the conditions of the current process. In the article, claims presented cautiously—particularly the CIA involvement in Öcalan's 1999 capture—remain unconfirmed. Allegations against Öcalan are based on a final court judgment; the presumption of innocence applies to suspects still under prosecution. The PKK's 2025 decision to lay down weapons has become a current element of Turkey's long-running Kurdish question debate; the article lacks specifics on the political response to this process in Ankara.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

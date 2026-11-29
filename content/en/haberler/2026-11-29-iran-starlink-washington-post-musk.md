@@ -1,7 +1,7 @@
 ---
 baslik: "Washington Post: Iran used Starlink against U.S. forces in war's opening days"
 seo_baslik: "WaPo: Iran used Starlink against U.S."
-ozet: "Washington Post reports, citing four sources, that Iran deployed Starlink satellite internet for military operations against U.S. forces at war's start; Musk declined comment."
+ozet: "Washington Post: citing four sources, Iran used Starlink for military operations against U.S. forces at the war's start; Musk declined comment."
 tarih: 2026-11-29T09:20:00+03:00
 kategori: Güvenlik
 etiketler: Starlink, Elon Musk, Washington Post, CENTCOM, Bandar Shuaybah, Kuwait

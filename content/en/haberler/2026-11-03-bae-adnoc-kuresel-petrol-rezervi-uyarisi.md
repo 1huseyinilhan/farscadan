@@ -26,5 +26,3 @@ The Strait of Hormuz is a narrow maritime passage through which significant glob
 "Emergency energy stockpiles" typically refers to strategic petroleum reserves that governments have accumulated over years against supply disruptions; these reserves are normally deployed not for brief price fluctuations but for serious, sustained supply shocks. When an executive says these stockpiles have been depleted by a billion-barrel scale, it suggests that market participants may be reading the regional conflict as a serious supply threat rather than routine tension. However, Hamshahri does not make this interpretation directly—it simply reports the statement. The same day, allegations of U.S. attacks on Iran coinciding with the U.S. midterm election show military tension and energy supply concerns overlapping in time; but no direct causal link can be inferred from these reports. The report carries no direct Turkey connection.
 
 *For information only; not investment advice.*
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

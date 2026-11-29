@@ -48,5 +48,3 @@ Donya-ye Eghtesad also shared a map showing the incident location and recalled t
 **What's next:** The IRGC Navy promised to release images of the explosion and fire "within coming hours." Tehran has tied the strait's full reopening to "an end to hostilities, lifting the blockade, and cancellation of sanctions"; no timeline has been set for when these conditions might be met.
 
 *For information only; not investment advice.*
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

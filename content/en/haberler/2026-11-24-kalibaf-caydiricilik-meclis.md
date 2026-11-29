@@ -45,5 +45,3 @@ According to Donya-ye Eghtesad, Kalibaf also said in his speech that economic gr
 **By the numbers:** According to Iran International citing Reuters, nine months into the war, Iran's crude oil exports have fallen to near-zero levels as tracked by satellite (November 23, 2026); this data shows the economic backdrop of Kalibaf's call to "break the blockade." In the same report, Brent crude dipped below $89 on November 23 for the first time since August 28, suggesting market concerns about supply disruptions have not yet fully priced in.
 
 **What's next:** Beyond saying they will "advance ways to break the blockade militarily in the near future," Kalibaf provided no concrete timeline or steps. It was unclear whether Parliament would table a separate session or legislative measure on the deterrence doctrine following this speech.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

@@ -35,7 +35,7 @@ Hamşehri ve Donya-ye Eghtesad'ın (Tasnim Haber Ajansı'na dayandırarak) aktar
 
 **Arka plan:**
 - **Haziran 2025:** Musk, önceki bir kesinti sırasında Starlink'i İran için etkinleştirdiğini açıklamış, İran Meclisi de bunun ardından izinsiz kullanımı yasaklayan bir yasa çıkarmıştı.
-- **Ocak 2026:** İran, protestoları bastırmak amacıyla internet kesintisi sırasında Starlink sinyallerini GPS karıştırma dahil yöntemlerle engellemeye çalıştı; ABD'li aktivistler ve yetkililer, sınırdan kaçak terminal sokulmasına yardım etti.
+- **Ocak 2026:** İran, protestoları bastırmak amacıyla [internet kesintisi](../2026-11-29-rehber-internet-sansur-iran/) sırasında Starlink sinyallerini GPS karıştırma dahil yöntemlerle engellemeye çalıştı; ABD'li aktivistler ve yetkililer, sınırdan kaçak terminal sokulmasına yardım etti.
 - **1 Mart 2026:** İran'ın Kuveyt'teki Bender-i Şuayba'da bir ABD tesisine düzenlediği insansız hava aracı saldırısında altı ABD askeri öldü (Iran International, Washington Post'a atfen).
 - **2026 yazı:** SENTCOM, İran'ın Starlink kullanımına ilişkin gizli bir raporu Savaş Bakanı Pete Hegseth'e sundu.
 - **29 Kasım 2026 (bugün):** Washington Post, bu bilgiyi dört kaynağa dayanarak kamuoyuna açıkladı.

@@ -35,7 +35,7 @@ Financial Times'ın 7 Azar'da (28 Kasım) bilgili kaynaklara dayandırarak bildi
 - **13 Kasım 2026 (22 Aban):** Financial Times'a göre İslam Cumhuriyeti'nin muhtemelen karıştığı bir dron olayı yaşandı.
 - **29 Kasım 2026 (8 Azar, bugün):** Washington Post, yeni adli belgelere dayanarak M.A.H.'nin rolünü ve yaklaşık 20 Avrupa saldırı planıyla bağlantısını açıkladı.
 
-**Kim kimdir / kavram:** RAF Fairford, İngiltere'de ABD Hava Kuvvetleri'nin stratejik bombardıman uçaklarını (B-1 Lancer gibi) konuşlandırdığı bir üs. Devrim Muhafızları Kuvvetleri (Sepah-e Pasdaran-e Enghelab-e Eslami), İran'ın kendi düzenli ordusundan ayrı, anayasal olarak "devrimi korumakla" görevli askerî-güvenlik kurumudur; yurt dışı operasyonlarını genellikle Kudüs Gücü (Quds Force) üzerinden yürütür.
+**Kim kimdir / kavram:** RAF Fairford, İngiltere'de ABD Hava Kuvvetleri'nin stratejik bombardıman uçaklarını (B-1 Lancer gibi) konuşlandırdığı bir üs. [Devrim Muhafızları Kuvvetleri](../../sozluk/devrim-muhafizlari/) (Sepah-e Pasdaran-e Enghelab-e Eslami), İran'ın kendi düzenli ordusundan ayrı, anayasal olarak "devrimi korumakla" görevli askerî-güvenlik kurumudur; yurt dışı operasyonlarını genellikle [Kudüs Gücü](../../sozluk/kuds-gucu/) (Quds Force) üzerinden yürütür.
 
 **Rakamlarla:** ABD Adalet Bakanlığı'nın iddianamesine göre M.A.H., bu yıl Avrupa'da yaklaşık 20 saldırı ve terör planının organizasyonunda rol aldı (Washington Post, 29 Kasım 2026). İngiltere, dron tehdidi değerlendirmesi sonrası RAF Fairford'daki 12 B-1 bombardıman uçağını güvenlik gerekçesiyle geri çekmişti (Wall Street Journal, Ekim 2026 aktarımı).
 

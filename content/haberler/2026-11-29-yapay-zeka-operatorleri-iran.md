@@ -29,7 +29,7 @@ Zoomit'in haberine göre başvuru sahibi şirketler, CRA'nın internet sitesinde
 
 **Arka plan:**
 - **Aralık 2025:** İletişim Bakanlığı, bir yapay zekâ operatörüne lisans verileceğini duyurdu (Iran News Daily).
-- **2026 içinde:** Sharghdaily'nin bir haberine göre yapay zekâ hizmeti lisanslamasına ilişkin ilkeler, ülke çapında 67 günlük bir internet kesintisi sırasında onaylandı.
+- **2026 içinde:** Sharghdaily'nin bir haberine göre yapay zekâ hizmeti lisanslamasına ilişkin ilkeler, ülke çapında [67 günlük bir internet kesintisi](../2026-11-29-rehber-internet-sansur-iran/) sırasında onaylandı.
 - **29 Kasım 2026 (bugün):** ISNA, ilk "ilke onayı"nın verildiğini bildirdi.
 
 **Kim kimdir / kavram:** CRA (Radyo Frekansları ve Haberleşme Düzenleme Kurumu), İran'da telekomünikasyon ve bilgi teknolojisi hizmet lisanslarını veren düzenleyici kurumdur. "Yapay zekâ operatörü", Zoomit'in tanımına göre işlem ve depolama altyapısı kurarak üçüncü taraflara yapay zekâ hizmeti sunma yetkisi almış bir şirkettir; bu, bir yapay zekâ modeli geliştiren sıradan bir teknoloji şirketinden farklı bir düzenleyici statüdür. Ulusal Yapay Zekâ Örgütü, İran'da yapay zekâ politikasının ana yürütme organı olarak biliniyor.

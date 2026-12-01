@@ -5,8 +5,17 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 21:45:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Iran&#x27;s ethnic and religious composition: population data, constitutional framework, and Parliament seats</title>
+    <link>https://farscadan.com/en/haber/2026-11-30-rehber-iran-etnik-dini-yapi/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-11-30-rehber-iran-etnik-dini-yapi/</guid>
+    <pubDate>Mon, 30 Nov 2026 21:45:00 +0300</pubDate>
+    <category>Guides</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Iran&#x27;s census omits ethnicity. Constitution provisions on religion and language, population estimates from various sources, five minority Parliament seats. (Source: Farsçadan)</description>
+  </item>
   <item>
     <title>Iran&#x27;s inflation hits highest level since World War II: 85.8% in Aban</title>
     <link>https://farscadan.com/en/haber/2026-11-30-enflasyon-85-8-ikinci-dunya-savasi-rekoru/</link>
@@ -177,15 +186,6 @@
     <category>Security</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Two Italian technicians repairing air defense systems in Kuwait were killed in a drone attack; Tehran denies responsibility while sides blame each other. (Source: Ettelaat)</description>
-  </item>
-  <item>
-    <title>Dollar surpasses 295,000 tomans on free market: shopkeepers closing doors</title>
-    <link>https://farscadan.com/en/haber/2026-11-27-dolar-295-bin-tuman-rekor/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-11-27-dolar-295-bin-tuman-rekor/</guid>
-    <pubDate>Fri, 27 Nov 2026 09:30:00 +0300</pubDate>
-    <category>Economy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>In Iran, the dollar surpassed 295,000 tomans on the free market; as inflation climbed to 88.7%, many shopkeepers reported closing their businesses. (Source: Iran International)</description>
   </item>
 </channel>
 </rss>

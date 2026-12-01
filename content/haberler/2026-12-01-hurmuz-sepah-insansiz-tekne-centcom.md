@@ -37,6 +37,7 @@ Iran International'ın aktardığına göre CENTCOM, ABD kuvvetlerinin Sepah'a a
 - **2026 başından bu yana:** ABD, Hürmüz Boğazı'nda İran limanlarına yönelik bir deniz ablukası sürdürüyor; CENTCOM bu kapsamda düzenli olarak mayın döşeme girişimlerini ve ablukayı aşma denemelerini açıklıyor.
 - **15 Eylül 2026:** CENTCOM, bir ABD deniz insansız aracını ele geçirmeye çalışan iki küçük İran teknesini imha ettiğini açıklamıştı; İran resmî medyası olayı "balıkçı teknelerine İHA saldırısı" olarak sunmuştu.
 - **27 Kasım 2026 (6 Azer):** CENTCOM, Bender-i Abbas'tan çıkıp ablukayı aşmaya çalışan bir ticari gemiyi etkisiz hale getirdiğini bildirdi.
+- **28 Kasım 2026 (7 Azer):** Sepah donanması, Hürmüz Boğazı'nın doğusunda Bender-i Hasab açıklarında [dört günde ikinci mayın vakasını](../2026-11-28-hurmuz-tanker-mayin-ikinci-saldiri/) açıkladı.
 - **29 Kasım 2026 (8 Azer):** Sepah donanması bir tankerin Ganem Adası açığında mayına çarptığını, CENTCOM ise ayrı bir açıklamayla Sepah'a ait insansız bir deniz aracını imha ettiğini duyurdu.
 
 **Kim kimdir / kavram:** CENTCOM (United States Central Command), ABD Savunma Bakanlığı'nın Orta Doğu, Orta Asya ve bir bölümü Afrika'yı kapsayan bölgesel komutanlığıdır. Sepah donanması, Devrim Muhafızları Ordusu'na bağlı, Basra Körfezi ve Hürmüz Boğazı'nda devriye görevi üstlenen deniz kuvvetidir. Ganem Adası (Cezire-i Gaanem), Hürmüz Boğazı'nın İran kıyısına yakın küçük bir ada.

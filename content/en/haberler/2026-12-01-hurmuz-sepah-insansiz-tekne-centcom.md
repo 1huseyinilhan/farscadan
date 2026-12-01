@@ -37,6 +37,7 @@ Both announcements reference different events on the same day; whether the vesse
 - **Since early 2026:** The U.S. has maintained a naval blockade targeting Iranian ports in the Strait of Hormuz; CENTCOM regularly announces attempts to lay mines and efforts to breach the blockade.
 - **September 15, 2026:** CENTCOM reported it destroyed two small Iranian vessels attempting to seize a U.S. naval unmanned vehicle; Iranian state media characterized the incident as "drone attacks on fishing boats."
 - **November 27, 2026 (6 Azar):** CENTCOM reported disabling a commercial vessel departing Bandar Abbas that attempted to breach the blockade.
+- **November 28, 2026 (7 Azar):** The IRGC Navy reported [a second mine incident in four days](../2026-11-28-hurmuz-tanker-mayin-ikinci-saldiri/) off Bandar-e Hasab, east of the Strait of Hormuz.
 - **November 29, 2026 (8 Azar):** The IRGC Navy reported a tanker striking a mine off Ganem Island; CENTCOM separately announced destroying an IRGC unmanned vessel.
 
 **Who and what:** CENTCOM (United States Central Command) is the U.S. Department of Defense's regional command for the Middle East, Central Asia, and portions of Africa. The IRGC Navy, subordinate to the Islamic Revolutionary Guard Corps, conducts patrol operations in the Persian Gulf and the Strait of Hormuz. Ganem Island is a small Iranian-held island near the Strait of Hormuz.

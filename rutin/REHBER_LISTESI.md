@@ -14,4 +14,4 @@ Liste bitince adım kendiliğinden durur. Yeni konu eklemek kullanıcı/yönetic
 - [x] (2026-11-27, rehber-hurmuz-bogazi-enerji-guvenligi) Hürmüz Boğazı ve enerji güvenliği: rakamlar, tarihsel krizler, Türkiye'ye etkisi
 - [x] (2026-11-29, rehber-internet-sansur-iran) İran'da internet ve sosyal medya: filtreleme, ulusal internet ağı, VPN kullanımı, platform yasakları
 - [x] (2026-11-30, rehber-iran-etnik-dini-yapi) İran'ın etnik ve dini yapısı: nüfus verileri, bölgeler, anayasal çerçeve (yalnız kaynaklı olgular)
-- [ ] Farsça haber okuma kılavuzu: İran basınında sık geçen 30 kavram ve Türkçe karşılıkları (sözlük maddelerine bağlantılı)
+- [x] (2026-12-01, rehber-farsca-haber-okuma-kilavuzu) Farsça haber okuma kılavuzu: İran basınında sık geçen 30 kavram ve Türkçe karşılıkları (sözlük maddelerine bağlantılı)

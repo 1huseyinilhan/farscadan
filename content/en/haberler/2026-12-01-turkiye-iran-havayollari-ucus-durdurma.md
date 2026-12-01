@@ -38,8 +38,8 @@ Both sources confirm Turkey has halted some Iranian carriers' flights; the diffe
 **Background:**
 - **September 8, 2026:** The U.S. Treasury Department added 35 companies and one individual connected to Iran's aviation sector to its sanctions list; General License J-1 was suspended.
 - **September 2026:** Turkey suspended Mahan Air's Turkey routes due to U.S. sanctions risk; according to statements at the time, this did not apply to other Iranian carriers.
-- **November 4, 2026 (13 Aban):** The U.S. Treasury's Office of Foreign Assets Control (OFAC) added Istanbul-based ground services firm Fugo to its sanctions list for servicing blacklisted Iranian carriers.
-- **November 27, 2026 (6 Azar):** Fugo announced it would cease operations effective December 1 (9 Azar) following its addition to the U.S. sanctions list.
+- **November 4, 2026 (13 Aban):** The U.S. Treasury's Office of Foreign Assets Control (OFAC) added Istanbul-based ground services firm Fugo to [its sanctions list for servicing blacklisted Iranian carriers](../2026-11-05-abd-fugo-turkiye-havacilik-yaptirimi/).
+- **November 27, 2026 (6 Azar):** Fugo [announced it would cease operations effective December 1 (9 Azar)](../2026-11-29-fugo-turk-sirketi-iran-yaptirim-kapanma/) following its addition to the U.S. sanctions list.
 - **December 1, 2026 (9 Azar):** Caspian suspended all Turkey roundtrips; Iran's Civil Aviation Organization confirmed Turkey cut some carriers' flights.
 
 **Who and what:** Fugo is an Istanbul-based ground services firm (refueling, baggage, ramp services) at Istanbul airports; according to the Treasury Department, it provided direct contracts to sanctioned Iranian carriers including Iran Airtour, Saha, Sepehran, Varesh, Taban, and Ata. OFAC (Office of Foreign Assets Control) is the Treasury Department's sanctions administration unit.

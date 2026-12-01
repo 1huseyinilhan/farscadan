@@ -37,7 +37,7 @@ All three sources agree that Netanyahu is pushing for a strike and Trump is with
 ## Context
 
 **Background:**
-- **October 27, 2026:** Israel held elections in which Netanyahu's bloc suffered a decisive loss.
+- **October 27, 2026:** [Israel held elections in which Netanyahu's bloc suffered a decisive loss](../2026-10-28-israil-secim-sonuclari-netanyahu-ayzenkot-belirsizlik/).
 - **November 12, 2026:** Eisenkot received a special security briefing on Iran matters.
 - **December 7, 2026 (approximately, 7 Azar):** Netanyahu announced he would accept a rotating premiership, with Eisenkot serving as prime minister first.
 - **November 30, 2026 (8 Azar):** Netanyahu and Eisenkot discussed a possible coalition government and an Iran war; Netanyahu reportedly offered to hand over the premiership to Eisenkot after "finishing the Iran job" and "the situation calms down."

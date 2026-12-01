@@ -38,8 +38,8 @@ Aynı gün önceki saatlerde Sivil Havacılık Örgütü Sözcüsü Mecid Ahavan
 **Arka plan:**
 - **8 Eylül 2026:** ABD Hazine Bakanlığı, İran havacılık sektörüyle bağlantılı 35 şirket ve 1 kişiyi yaptırım listesine aldı; bu kapsamda Genel Lisans J-1 askıya alındı.
 - **Eylül 2026:** Türkiye, ABD yaptırımı riski nedeniyle Mahan Air'in Türkiye seferlerini durdurdu; dönemin açıklamalarına göre bu karar diğer İran şirketlerini kapsamıyordu.
-- **4 Kasım 2026 (13 Aban):** ABD Hazine Bakanlığı Yabancı Varlıklar Kontrol Ofisi (OFAC), İstanbul merkezli yer hizmeti şirketi Fugo'yu, yaptırımlı İran havayollarına hizmet verdiği gerekçesiyle yaptırım listesine ekledi.
-- **27 Kasım 2026 (6 Azer):** Fugo, ABD yaptırım listesine girmesinin ardından 1 Aralık'tan (9 Azer) itibaren faaliyetine son vereceğini açıkladı.
+- **4 Kasım 2026 (13 Aban):** ABD Hazine Bakanlığı Yabancı Varlıklar Kontrol Ofisi (OFAC), İstanbul merkezli yer hizmeti şirketi Fugo'yu, [yaptırımlı İran havayollarına hizmet verdiği gerekçesiyle yaptırım listesine ekledi](../2026-11-05-abd-fugo-turkiye-havacilik-yaptirimi/).
+- **27 Kasım 2026 (6 Azer):** Fugo, ABD yaptırım listesine girmesinin ardından [1 Aralık'tan (9 Azer) itibaren faaliyetine son vereceğini açıkladı](../2026-11-29-fugo-turk-sirketi-iran-yaptirim-kapanma/).
 - **1 Aralık 2026 (9 Azer):** Kaspiyan tüm Türkiye seferlerini durdurdu; Sivil Havacılık Örgütü, Türkiye'nin bazı şirketlerin uçuşunu kestiğini doğruladı.
 
 **Kim kimdir / kavram:** Fugo, İstanbul havalimanlarında yer hizmeti (yakıt ikmali, bagaj, rampa hizmetleri) sağlayan Türkiye merkezli bir şirkettir; Hazine Bakanlığı'na göre İran Airtour, Saha, Sepehran, Varesh, Taban ve Ata gibi yaptırımlı İran havayollarına doğrudan sözleşmeyle hizmet veriyordu. OFAC (Office of Foreign Assets Control), ABD Hazine Bakanlığı'nın yaptırım listelerini yöneten birimidir.

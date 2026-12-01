@@ -37,7 +37,7 @@ Ayzenkot, yeni bir hükûmet kurulmadan önce yeni askerî operasyon başlatılm
 ## Bağlam
 
 **Arka plan:**
-- **27 Ekim 2026:** İsrail'de yapılan seçimde Netanyahu'nun bloğu ağır bir yenilgi aldı.
+- **27 Ekim 2026:** [İsrail'de yapılan seçimde Netanyahu'nun bloğu ağır bir yenilgi aldı](../2026-10-28-israil-secim-sonuclari-netanyahu-ayzenkot-belirsizlik/).
 - **12 Kasım 2026:** Ayzenkot, İran konusunda özel bir güvenlik brifingi aldı.
 - **7 Aralık 2026 (yaklaşık, 7 Azer):** Netanyahu, "varoluşsal tehditler" gerekçesiyle dönüşümlü başbakanlığı kabul edeceğini, önce Ayzenkot'un başbakan olabileceğini açıkladı.
 - **30 Kasım 2026 (8 Azer):** Netanyahu ile Ayzenkot, olası birlik hükûmeti ve İran savaşını görüştü; Netanyahu, "İran işini bitirdikten" ve "ortam sakinleştikten" sonra başbakanlığı Ayzenkot'a devretmeyi önerdi.

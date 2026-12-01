@@ -71,7 +71,7 @@ According to the Wikipedia article "Iranian Parliament religious minority reserv
 
 ## How it appears in the Persian press
 
-Persian media and official documents use "اقلیت‌های دینی" (*ekalliyat-hâ-ye dini*, "religious minorities") for religious minorities; "قومیت" (*kowmiyat*, "ethnicity/nationality") for ethnic origin. When discussing Sunni Muslims, the phrase "اهل سنت" (*ehl-e sonnat*, "Sunni"), appears; Zoroastrians are referred to with the adjective "زرتشتی" (*zartoşti*). When Revolutionary Guards operations in border regions involve ethnic groups, see the [Sepah encyclopedia entry](../../sozluk/devrim-muhafizlari/).
+Persian media and official documents use "اقلیت‌های دینی" (*ekalliyat-hâ-ye dini*, "religious minorities") for religious minorities; "قومیت" (*kowmiyat*, "ethnicity/nationality") for ethnic origin. When discussing Sunni Muslims, the phrase "اهل سنت" (*ehl-e sonnat*, "Sunni"), appears; Zoroastrians are referred to with the adjective "زرتشتی" (*zartoşti*). When Revolutionary Guards operations in border regions involve ethnic groups, see the [Sepah encyclopedia entry](../../glossary/devrim-muhafizlari/).
 
 ## Turkey dimension
 

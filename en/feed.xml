@@ -5,8 +5,17 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:30:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Persian press reading guide: 30 frequent concepts and their Turkish equivalents</title>
+    <link>https://farscadan.com/en/haber/2026-12-01-rehber-farsca-haber-okuma-kilavuzu/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-01-rehber-farsca-haber-okuma-kilavuzu/</guid>
+    <pubDate>Tue, 01 Dec 2026 21:30:00 +0300</pubDate>
+    <category>Guides</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>30 Persian terms in Farsçadan translations: institutions, IRGC, Hormuz, toman-rial, press labels; pronunciation and Turkish equivalents. (Source: Farsçadan)</description>
+  </item>
   <item>
     <title>Netanyahu tried to persuade Eisenkot to back Iran strike; Trump withheld approval</title>
     <link>https://farscadan.com/en/haber/2026-12-01-netanyahu-trump-iran-saldiri-baskisi/</link>
@@ -177,15 +186,6 @@
     <category>Turkey</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>News citing Bloomberg reported that BOTAŞ and Iran&#x27;s gas company extended their import contract to 2032; both companies made no official statement. (Source: Donya-ye Eghtesad)</description>
-  </item>
-  <item>
-    <title>Second mine incident in Hormuz in four days: IRGC Navy warns &#x27;air support insufficient&#x27;</title>
-    <link>https://farscadan.com/en/haber/2026-11-28-hurmuz-tanker-mayin-ikinci-saldiri/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-11-28-hurmuz-tanker-mayin-ikinci-saldiri/</guid>
-    <pubDate>Sat, 28 Nov 2026 09:30:00 +0300</pubDate>
-    <category>Security</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>The IRGC Navy announced that two tankers caught fire near the Strait of Hormuz east of Khasab, with one hitting a naval mine. (Source: Hamshahri)</description>
   </item>
 </channel>
 </rss>

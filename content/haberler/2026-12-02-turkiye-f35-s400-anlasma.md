@@ -38,7 +38,7 @@ F-35 meselesi, Türkiye'nin ABD ile savunma sanayii ilişkilerindeki daha geniş
 - **13 Ağustos 2026:** Bir haberde, F-35 anlaşmasının yasal ve siyasi engeller nedeniyle "durma noktasına" geldiği yazıldı.
 - **1 Aralık 2026:** Trump, Türkiye'nin S-400'den vazgeçmeyi kabul ettiğini söyledi; Savunma Bakanı Yaşar Güler bu kararın önceden alındığını belirtti.
 
-**Kim kimdir / kavram:** S-400, Rusya yapımı uzun menzilli hava savunma sistemidir. CAATSA, ABD'nin Rusya, İran ve Kuzey Kore ile askerî-ekonomik ilişkileri sınırlamak için 2017'de çıkardığı yasadır; Türkiye'nin 2019'daki S-400 alımı bu yasa kapsamında yaptırıma yol açmıştı.
+**Kim kimdir / kavram:** S-400, Rusya yapımı uzun menzilli hava savunma sistemidir. CAATSA, ABD'nin Rusya, İran ve Kuzey Kore ile askerî-ekonomik ilişkileri sınırlamak için 2017'de çıkardığı yasadır; Türkiye'nin 2019'daki S-400 alımı bu yasa kapsamında yaptırıma yol açmıştı. Aynı sistem İran'ın da gündeminde: Telegraph'ın aktardığına göre İran, Kasım ayında Moskova ziyaretinde Putin'den S-400 talep etmişti ([Telegraph: İran Moskova'dan S-400 istedi](../2026-11-07-rusya-iran-s400-rezai-telegraph/)).
 
 **Rakamlarla:**
 - Türkiye, 2019'da programdan çıkarılmadan önce 100 F-35 siparişi vermişti (USNI News, 17 Temmuz 2019).

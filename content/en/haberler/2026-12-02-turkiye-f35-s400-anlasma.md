@@ -39,7 +39,7 @@ The F-35 matter is part of a broader sanctions issue in Turkey's defense-industr
 - **August 13, 2026:** A report stated the F-35 agreement had reached "standstill" due to legal and political obstacles.
 - **December 1, 2026:** Trump said Turkey has agreed to give up S-400s; Defense Minister Yaşar Güler stated this decision was made earlier.
 
-**Key figures and concepts:** The S-400 is a Russian-made long-range air defense system. CAATSA is U.S. legislation passed in 2017 to limit military-economic relations with Russia, Iran, and North Korea; Turkey's 2019 S-400 purchase triggered sanctions under this law.
+**Key figures and concepts:** The S-400 is a Russian-made long-range air defense system. CAATSA is U.S. legislation passed in 2017 to limit military-economic relations with Russia, Iran, and North Korea; Turkey's 2019 S-400 purchase triggered sanctions under this law. The same system is also on Iran's agenda: according to the Telegraph, Iran requested S-400s from Putin during Rezai's Moscow visit in November ([Telegraph: Iran sought S-400 from Moscow](../2026-11-07-rusya-iran-s400-rezai-telegraph/)).
 
 **Numbers:**
 - Turkey had placed an order for 100 F-35s before its 2019 removal from the program (USNI News, July 17, 2019).

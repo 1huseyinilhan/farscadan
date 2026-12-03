@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Wed, 02 Dec 2026 19:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Erdoğan: İslamabad Mutabakatı İsrail&#x27;in engellemesiyle uygulanamadı</title>
+    <link>https://farscadan.com/haber/2026-12-03-erdogan-islamabad-mutabakati-israil-engeli/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-erdogan-islamabad-mutabakati-israil-engeli/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Erdoğan, İran-ABD arasındaki İslamabad Mutabakatı&#x27;nın İsrail&#x27;in engellemesiyle işletilemediğini söyledi; Hürmüz&#x27;deki kriz petrol fiyatlarını da vurdu. (Kaynak: Khabaronline (Mehr/Anadolu Ajansı&#x27;ndan aktarma))</description>
+  </item>
+  <item>
+    <title>Bahreyn&#x27;de Patriot radarı iddiası: ABD&#x27;li yetkililer NYT&#x27;ye konuştu, CENTCOM yanıt vermedi</title>
+    <link>https://farscadan.com/haber/2026-12-03-bahreyn-patriot-radar-iddiasi-centcom/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bahreyn-patriot-radar-iddiasi-centcom/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>NYT&#x27;ye konuşan isimsiz ABD yetkilileri, İran&#x27;ın Bahreyn&#x27;deki bir Patriot radarını imha ettiğini söyledi; CENTCOM konuya açıklık getirmedi. (Kaynak: Hamşehri Online (New York Times&#x27;tan aktarma))</description>
+  </item>
+  <item>
+    <title>Bessent &#x27;sıfır ihracat&#x27; dedi, WSJ aynı gün 180 sevkiyatlık veri yayımladı</title>
+    <link>https://farscadan.com/haber/2026-12-03-bessent-sifir-ihracat-iddiasi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bessent-sifir-ihracat-iddiasi/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Bessent İran petrol ihracatının sıfırlandığını söyledi; WSJ aynı gün Kpler verileriyle 180&#x27;den fazla sevkiyatı belgeledi. (Kaynak: Hamşehri Online (Vatan-e Emrooz&#x27;dan aktarma))</description>
+  </item>
+  <item>
+    <title>İsfahan&#x27;da Bahailerin gözaltına alınması BM raportörünün eleştirisini çekti</title>
+    <link>https://farscadan.com/haber/2026-12-03-bahai-isfahan-cocuk-egitimi-gozalti/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bahai-isfahan-cocuk-egitimi-gozalti/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Toplum</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İsfahan&#x27;da çocuklara eğitim verdiği iddia edilen Bahailerin gözaltına alınması, BM İnsan Hakları Özel Raportörü&#x27;nün eleştirisini çekti. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>İran&#x27;da karbonmonoksit zehirlenmesi: kış başından bu yana 56 ölü</title>
+    <link>https://farscadan.com/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Toplum</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Sağlık Bakanlığı verilerine göre 23 Eylül-29 Kasım arasında 909 karbonmonoksit zehirlenmesi vakası kaydedildi; vakaların %81&#x27;i evlerde yaşandı. (Kaynak: Iran International)</description>
+  </item>
   <item>
     <title>Trump: Türkiye S-400&#x27;den vazgeçti, F-35 satışının önü açılıyor</title>
     <link>https://farscadan.com/haber/2026-12-02-turkiye-f35-s400-anlasma/</link>
@@ -141,51 +186,6 @@
     <category>Güvenlik</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Washington Post&#x27;a göre adli belgeler, Fairford üssüne saldırı planında Devrim Muhafızları bağlantılı bir ağın rolünü ortaya koydu. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da kamyoncu grevi 8. güne girdi: eylem 30 şehre yayıldı</title>
-    <link>https://farscadan.com/haber/2026-11-30-kamyoncu-grevi-sekizinci-gun-30-sehir/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-kamyoncu-grevi-sekizinci-gun-30-sehir/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:30:00 +0300</pubDate>
-    <category>İç Politika</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran&#x27;da motorin kıtlığı ve düşük navlun ücretlerini protesto eden kamyoncu grevi 8. gününde 30 şehre yayıldı; Bazergan sınırında 8.900 kamyon bekliyor. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da metanol zehirlenmesi bilançosu 47 ölüye çıktı: bir ayda 993 vaka</title>
-    <link>https://farscadan.com/haber/2026-11-30-metanol-zehirlenmesi-47-olu-ulusal-bilanco/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-metanol-zehirlenmesi-47-olu-ulusal-bilanco/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:20:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Sağlık Bakanlığı&#x27;na göre İran&#x27;da metanollü sahte içki zehirlenmesi bir ayda 993 kişiyi etkiledi, en az 47 kişi öldü, 9 kişide beyin ölümü gerçekleşti. (Kaynak: Khabaronline)</description>
-  </item>
-  <item>
-    <title>Haftanın Çerçevesi (23-29 Kasım): Hürmüz&#x27;de art arda mayın, içeride dolar ve grev</title>
-    <link>https://farscadan.com/haber/2026-11-29-haftanin-cercevesi-23-29-kasim/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-29-haftanin-cercevesi-23-29-kasim/</guid>
-    <pubDate>Sun, 29 Nov 2026 22:00:00 +0300</pubDate>
-    <category>Analiz</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Farsça basında 23-29 Kasım: Hürmüz&#x27;de dört günde iki mayın vakası, dolar 300 bin tümene dayanması, kamyoncu grevi ve ülke çapına yayılan metanol zehirlenmesi. (Kaynak: Farsçadan)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da internet ve sosyal medya: filtreleme, Ulusal Bilgi Ağı, VPN kullanımı</title>
-    <link>https://farscadan.com/haber/2026-11-29-rehber-internet-sansur-iran/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-29-rehber-internet-sansur-iran/</guid>
-    <pubDate>Sun, 29 Nov 2026 21:30:00 +0300</pubDate>
-    <category>Rehber</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran&#x27;ın internet filtrelemesi, Ulusal Bilgi Ağı, VPN kullanımı ve platform yasakları kaynaklarıyla anlatılıyor. (Kaynak: Farsçadan)</description>
-  </item>
-  <item>
-    <title>Türk yer hizmeti şirketi Fugo, ABD yaptırımı sonrası faaliyetine son veriyor</title>
-    <link>https://farscadan.com/haber/2026-11-29-fugo-turk-sirketi-iran-yaptirim-kapanma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-29-fugo-turk-sirketi-iran-yaptirim-kapanma/</guid>
-    <pubDate>Sun, 29 Nov 2026 09:40:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İstanbul merkezli yer hizmetleri şirketi Fugo, İranlı havayollarına hizmet verdiği için ABD yaptırım listesine alındı; şirket kapanacağını açıkladı. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

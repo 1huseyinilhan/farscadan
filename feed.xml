@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 03 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Riyad&#x27;a füze saldırısı: İmha iddiası ile Yemen&#x27;in &#x27;başarılı operasyon&#x27; sözü çelişiyor</title>
+    <link>https://farscadan.com/haber/2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Riyad&#x27;a kruz füzesi atıldı; Suudi koalisyon imha ettiğini açıkladı, Yemen ordusu operasyonu başarılı ilan etti. İddialar teyit edilmedi. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>BM Güvenlik Konseyi&#x27;nde Hürmüz tartışması: Çin ateşkes çağrısı yaptı, İran suçlandı</title>
+    <link>https://farscadan.com/haber/2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>BM Güvenlik Konseyi&#x27;nin deniz güvenliği oturumunda İran, Hürmüz&#x27;ü ablukaya almakla suçlandı; Çin ateşkes çağrısı yaptı, CENTCOM 163 gemiyi geri çevirdi. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>ABD Kongresi&#x27;nde İran savaşı tartışması: Jeffries &#x27;hemen bitsin&#x27; dedi</title>
+    <link>https://farscadan.com/haber/2026-12-04-abd-kongresi-iran-savasi-butce-krizi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-abd-kongresi-iran-savasi-butce-krizi/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD Meclisi azınlık lideri Jeffries, İran&#x27;a karşı savaşın koşulsuz bitirilmesini istedi; Senato demokratları bütçede oylama talep etti. (Kaynak: Khabaronline)</description>
+  </item>
+  <item>
+    <title>Gazze&#x27;de 500 askerlik &#x27;uluslararası istikrar gücü&#x27;: Hedef Hamas&#x27;ı silahsızlandırmak</title>
+    <link>https://farscadan.com/haber/2026-12-04-gazze-istikrar-gucu-500-asker/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-gazze-istikrar-gucu-500-asker/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD&#x27;li General Jeffers, İstikrar Gücü&#x27;nün 60 gün içinde Gazze&#x27;de 500 personel konuşlandıracağını açıkladı; İran basını görevi &#x27;belirsiz&#x27; buluyor. (Kaynak: ISNA)</description>
+  </item>
+  <item>
+    <title>Merkez Bankası, kurallara uymayan 8 kripto borsasından nakit çekimini 3 gün durdurdu</title>
+    <link>https://farscadan.com/haber/2026-12-04-merkez-bankasi-kripto-borsa-cekim-durdurma/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-merkez-bankasi-kripto-borsa-cekim-durdurma/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İran Merkez Bankası, düzenlemelere uymayan 8 kripto para borsasından yüz yüze olmayan nakit çekimini 5-8 Aralık arası 3 gün durdurdu. (Kaynak: Ettelaat)</description>
+  </item>
   <item>
     <title>Erdoğan: İslamabad Mutabakatı İsrail&#x27;in engellemesiyle uygulanamadı</title>
     <link>https://farscadan.com/haber/2026-12-03-erdogan-islamabad-mutabakati-israil-engeli/</link>
@@ -141,51 +186,6 @@
     <category>Güvenlik</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>CENTCOM, Hürmüz&#x27;de mayın döşemeye çalışan bir Sepah insansız teknesini imha ettiğini bildirdi; Sepah ayrı bir tanker olayı duyurdu. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da metanol zehirlenmesi: vaka sayısı 1045&#x27;e, ölü sayısı 51&#x27;e çıktı</title>
-    <link>https://farscadan.com/haber/2026-12-01-metanol-zehirlenmesi-1045-vaka-51-olu/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-metanol-zehirlenmesi-1045-vaka-51-olu/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:20:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran Sağlık Bakanlığı&#x27;na göre sahte alkollü içkilerden zehirlenen kişi sayısı 1045&#x27;e, can kaybı 51&#x27;e yükseldi; Hürmüzgan en çok ölümün görüldüğü il oldu. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;ın etnik ve dinî yapısı: nüfus verileri, anayasal çerçeve ve Meclis sandalyeleri</title>
-    <link>https://farscadan.com/haber/2026-11-30-rehber-iran-etnik-dini-yapi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-rehber-iran-etnik-dini-yapi/</guid>
-    <pubDate>Mon, 30 Nov 2026 21:45:00 +0300</pubDate>
-    <category>Rehber</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran&#x27;da etnik köken sayımda sorulmuyor. Anayasanın din/dil hükümleri, farklı kaynakların nüfus tahminleri ve Meclis&#x27;teki 5 azınlık sandalyesi anlatılıyor. (Kaynak: Farsçadan)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da enflasyon İkinci Dünya Savaşı&#x27;ndan beri en yüksek seviyeye çıktı: Aban&#x27;da %85,8</title>
-    <link>https://farscadan.com/haber/2026-11-30-enflasyon-85-8-ikinci-dunya-savasi-rekoru/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-enflasyon-85-8-ikinci-dunya-savasi-rekoru/</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Merkez Bankası verisine göre İran&#x27;da nokta enflasyonu %85,8&#x27;e çıktı; İkinci Dünya Savaşı&#x27;ndan bu yana en yüksek rakam ve bu yılın altıncı rekoru. (Kaynak: Donya-ye Eghtesad)</description>
-  </item>
-  <item>
-    <title>Bosna-Hersek, İranlı 3 diplomatı casusluk şüphesiyle sınır dışı etti</title>
-    <link>https://farscadan.com/haber/2026-11-30-bosna-iran-diplomat-casusluk/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-bosna-iran-diplomat-casusluk/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:50:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Bosna-Hersek, istihbarat faaliyeti şüphesiyle 3 İranlı diplomatı ve bir İran vatandaşını sınır dışı etti; Tahran, ABD&#x27;yi suçladı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Washington Post: Fairford planı, Devrim Muhafızları&#x27;nın Avrupa ağını gösteriyor</title>
-    <link>https://farscadan.com/haber/2026-11-30-fairford-ussu-saldiri-plani-washington-post/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-11-30-fairford-ussu-saldiri-plani-washington-post/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:40:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Washington Post&#x27;a göre adli belgeler, Fairford üssüne saldırı planında Devrim Muhafızları bağlantılı bir ağın rolünü ortaya koydu. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

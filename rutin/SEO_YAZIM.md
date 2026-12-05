@@ -53,7 +53,8 @@ Ara başlıklar (`##`) açıklayıcı olur ve anahtar kelimeyle ilişkilidir. An
   - Pillow yoksa `pip install pillow` ile kurulur. O da olmazsa Commons'un 1200 px küçük görseli (`thumburl`) olduğu gibi indirilir.
 - **Kredi:** `gorsel_kredi` = "Yazar, Lisans, Wikimedia Commons" ve `gorsel_kredi_url` = dosya sayfası.
 - **Alt metin:** `gorsel_alt` görseli Türkçe ve somut olarak betimler (anahtar kelime doğal biçimde geçebilir).
-- **Uygun görsel yoksa:** Konuyla ilgili genel bir görsel kullanılır (ör. harita, uydu görüntüsü, şehir). Görselsiz yayın en son çaredir.
+- **İlgi kuralı (06.12.2026, sahip kararı — estetik ve güven):** Görsel haberin konusunu DOĞRUDAN göstermeli: haberde geçen kişi, kurum binası, yer, olay türü (ör. düşen F-16 haberi için bölgedeki bir ABD F-16'sı). Okuru yanıltabilecek görsel YASAK: başka bir şehir/ülke manzarası, gösteri uçuşu, ilgisiz gazete kupürü, sadece anahtar kelimesi tutan alakasız fotoğraf. Genel şehir silueti yalnızca haber o şehrin kendisiyle ilgiliyse kullanılır.
+- **Uygun görsel yoksa:** Kategori kartı kullanılır: `gorsel: img/kategori/<kategori-slug>.jpg` (guvenlik, ekonomi, diplomasi, ic-politika, toplum, turkiye, analiz, rehber), `gorsel_alt: "Farsçadan <Kategori> kategorisi kartı"`, `gorsel_kredi: "Farsçadan"`, `gorsel_kredi_url` satırı yazılmaz. Şüphedeysen kart kullan; alakasız fotoğraf kullanma.
 
 ## 8. Doğruluk ve tarafsızlık
 - Her iddia bir kaynağa atfedilir. Kaynaklar çelişiyorsa ikisi de yazılır ve "teyit edilmedi" denir.

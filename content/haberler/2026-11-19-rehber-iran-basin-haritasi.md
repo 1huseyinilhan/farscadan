@@ -10,10 +10,9 @@ kaynak_yonelim: Rehber
 kaynak_url: https://www.cfr.org/backgrounder/media-landscape-iran
 kaynak_baslik_fa:
 ek_kaynaklar: Council on Foreign Relations, Media Landscape in Iran | https://www.cfr.org/backgrounder/media-landscape-iran ;; Wikipedia, Ettela'at | https://en.wikipedia.org/wiki/Ettela%27at ;; Wikipedia, Hamshahri | https://en.wikipedia.org/wiki/Hamshahri ;; Wikipedia, Donya-e-Eqtesad | https://en.wikipedia.org/wiki/Donya-e-Eqtesad ;; State Media Monitor, Islamic Republic News Agency (IRNA) profili | https://statemediamonitor.com/2024/07/islamic-republic-news-agency-irna/ ;; State Media Monitor, Iranian Students News Agency (ISNA) profili | https://statemediamonitor.com/2024/07/iranian-students-news-agency-isna ;; Tehran Bureau, Ali Laricani'nin kurumsal bağlantıları | https://tehranbureau.com/?p=9038 ;; Khabaronline, sitenin kendi künye ve yayın politikası sayfası | https://www.khabaronline.ir/news/2291478 ;; Farsçadan | https://farscadan.com/haber/2026-11-18-bahreyn-kuveyt-pehpad-saldirisi-tirmanis/ ;; Farsçadan | https://farscadan.com/haber/2026-11-18-abdanan-otobus-kazasi-protesto/ ;; Farsçadan | https://farscadan.com/haber/2026-11-19-bm-ucuncu-komite-iran-insan-haklari/ ;; Farsçadan | https://farscadan.com/haber/2026-11-15-haftanin-cercevesi-9-15-kasim/ ;; Farsçadan | https://farscadan.com/haber/2026-11-19-yemen-husi-riyad-cidde-misket-saldirisi/
-gorsel: img/2026-11-19-rehber-iran-basin-haritasi.jpg
-gorsel_alt: 1991 tarihli bir Tehran Times gazetesi kupürü
-gorsel_kredi: Tehran Times (gazete personeli), Kamu malı, Wikimedia Commons
-gorsel_kredi_url: https://commons.wikimedia.org/wiki/File:Tehran_Times_newspaper.jpg
+gorsel: img/kategori/rehber.jpg
+gorsel_alt: "Farsçadan Rehber kartı"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ---
 İran'da bir haberin nasıl aktarıldığını anlamak için önce o haberi kimin yazdığını bilmek gerekir. Aynı resmî açıklama IRNA'da nötr bir dille, Kayhan'da zafer diliyle, Iran International'da ise muhalif bir çerçeveyle yayımlanabilir. Bu fark gazetecilik tercihinden değil, her yayın organının kime bağlı olduğundan kaynaklanır. Farsçadan'ın her haberin sonunda eklediği kaynak etiketi ("Devlet ajansı", "Sertlik yanlısı", "Muhalif, yurt dışı" gibi) tam olarak bu haritayı özetlemeyi hedefler.

@@ -10,10 +10,9 @@ kaynak_yonelim: Guide
 kaynak_url: https://www.cfr.org/backgrounder/media-landscape-iran
 kaynak_baslik_fa:
 ek_kaynaklar: Council on Foreign Relations, Media Landscape in Iran | https://www.cfr.org/backgrounder/media-landscape-iran ;; Wikipedia, Ettela'at | https://en.wikipedia.org/wiki/Ettela%27at ;; Wikipedia, Hamshahri | https://en.wikipedia.org/wiki/Hamshahri ;; Wikipedia, Donya-e-Eqtesad | https://en.wikipedia.org/wiki/Donya-e-Eqtesad ;; State Media Monitor, Islamic Republic News Agency (IRNA) profile | https://statemediamonitor.com/2024/07/islamic-republic-news-agency-irna/ ;; State Media Monitor, Iranian Students News Agency (ISNA) profile | https://statemediamonitor.com/2024/07/iranian-students-news-agency-isna/ ;; Tehran Bureau, Ali Larijani institutional connections | https://tehranbureau.com/?p=9038 ;; Khabaronline, website masthead and editorial policy | https://www.khabaronline.ir/news/2291478 ;; Farsçadan | https://farscadan.com/en/haber/2026-11-18-bahreyn-kuveyt-pehpad-saldirisi-tirmanis/ ;; Farsçadan | https://farscadan.com/en/haber/2026-11-18-abdanan-otobus-kazasi-protesto/ ;; Farsçadan | https://farscadan.com/en/haber/2026-11-19-bm-ucuncu-komite-iran-insan-haklari/ ;; Farsçadan | https://farscadan.com/en/haber/2026-11-15-haftanin-cercevesi-9-15-kasim/ ;; Farsçadan | https://farscadan.com/en/haber/2026-11-19-yemen-husi-riyad-cidde-misket-saldirisi/
-gorsel: img/2026-11-19-rehber-iran-basin-haritasi.jpg
-gorsel_alt: A clipping from Tehran Times newspaper from 1991
-gorsel_kredi: Tehran Times (newspaper staff), Public domain, Wikimedia Commons
-gorsel_kredi_url: https://commons.wikimedia.org/wiki/File:Tehran_Times_newspaper.jpg
+gorsel: img/kategori/rehber.jpg
+gorsel_alt: "Farsçadan Guides card"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ---
 To understand how a news story is reported in Iran, you first need to know who owns the outlet reporting it. The same official statement may be published in neutral language by IRNA, in triumphalist language by Kayhan, or through an opposition frame by Iran International. This difference stems not from journalistic choice, but from each outlet's affiliation. The source label that Farsçadan adds to every article—"State news agency," "Hardline," "Opposition, diaspora," and so forth—exists to summarize this exact map.

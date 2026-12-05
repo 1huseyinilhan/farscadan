@@ -287,4 +287,16 @@ button:hover { filter: brightness(1.08); }
 .brief-t:hover, .brief-t:focus-visible { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
 .brief-oz { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   margin-top: 4px; font: 400 14px/1.45 var(--sans); color: var(--brief-muted); }
-.brief-src { display: block; margin-top: 4px; font: 600 11.5px/1.2 var(--sans); letter-spacing: .04em; color: var(--gold); opacity: .9; }
+.brief-src { display: block; margin-top: 5px; font: 600 12.5px/1.2 var(--sans); letter-spacing: .03em; color: var(--gold); }
+
+/* 06.12 estetik düzeltmeleri */
+.dateline { margin: 4px 0 0; font: 400 14px/1.3 var(--sans); color: var(--muted); }
+/* Tablolar: masaüstünde metin sütunundan taşarak genişler, telefonda yana kayar */
+.article-body .tablo { -webkit-overflow-scrolling: touch; }
+.article-body .tablo table { min-width: 620px; }
+.tablo td { line-height: 1.45; }
+@media (min-width: 960px) {
+  .article-body .tablo { width: min(980px, calc(100vw - 64px)); position: relative; left: 50%; transform: translateX(-50%); }
+  .article-body .tablo table { min-width: 0; }
+}
+@media (max-width: 560px) { .article-body .tablo { margin-left: -16px; margin-right: -16px; padding: 0 16px; } }

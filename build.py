@@ -1054,7 +1054,7 @@ def share_block(cfg, title, url, lang):
 def build_index(cfg, arts, lang):
     t = T[lang]
     page = Page(PFX[lang] + "index.html", lang)
-    body = ['<div class="wrap wide">', chips(page)]
+    body = ['<div class="wrap wide">']  # 06.12: ana sayfada kategori düğmeleri menüyü tekrarlıyordu
     if arts:
         # 05.11: ana haber + Günün Özeti paneli üst bölümde yan yana (masaüstü), alt alta (mobil)
         body.append('<div class="top">%s%s</div>' % (card(arts[0], page, "hero"), daily_brief(arts, page)))
@@ -1297,6 +1297,7 @@ def build_article(cfg, a, arts, counterpart, topics_slug, other_slugs, by_lang=N
     <h1 class="article-title">{t}</h1>
     <p class="dek">{oz}</p>
     <p class="byline">{by} <a class="author" href="{ed}">{eds}</a></p>  <!-- 18.11 kullanıcı: imzada yalnız editörlük -->
+    <p class="dateline"><time datetime="{iso}">{d}</time></p>  <!-- 06.12: tarih imzadan ayrı satırda -->
   </header>
   {share}
   {fig}

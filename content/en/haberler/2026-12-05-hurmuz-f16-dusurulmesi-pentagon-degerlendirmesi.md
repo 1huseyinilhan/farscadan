@@ -9,10 +9,9 @@ kaynak_adi: Hamshahri
 kaynak_yonelim: "Tehran municipality, principlist"
 kaynak_url: "https://www.hamshahrionline.ir/news/1091714/%D8%B5%D8%A8%D8%AD-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D8%A7%D9%81%DB%B1%DB%B6-%D8%A2%D9%85%D8%B1%DB%8C%D9%83%D8%A7-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%D9%84%DB%8C%DA%A9-%D9%85%D9%88%D8%B4%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B3%D9%82%D9%88%D8%B7-%D9%83%D8%B1%D8%AF"
 kaynak_baslik_fa: "صبح امروز؛ جنگنده اف۱۶ آمریکا به دلیل شلیک موشک ایران سقوط کرد | جزئیات تازه واشنگتن‌پست"
-gorsel: img/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi.jpg
-gorsel_alt: "Two US F-16 fighter jets in flight"
-gorsel_kredi: "Fir0002 (edited), Public domain, Wikimedia Commons"
-gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcons_above_New_York_City(2).jpg"
+gorsel: img/kategori/guvenlik.jpg
+gorsel_alt: "Farsçadan Security category card"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "The Aviationist — Prior US aircraft losses near Hormuz, April 2026 (English, primary source) | https://theaviationist.com/2026/04/03/a-10-thunderbolt-ii-crashed-near-the-strait-of-hormuz/ ;; PBS NewsHour — US and Israeli officials on crew rescue (English, primary source) | https://www.pbs.org/newshour/world/crew-member-rescued-after-american-aircraft-went-down-in-iran-u-s-and-israeli-officials-say"
 ---

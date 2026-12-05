@@ -43,7 +43,7 @@ Senato tarafında ise resmî bir oylama tarihi henüz belirtilmedi; Iran Interna
 
 **Arka plan:**
 - **Mayıs 2026:** Temsilciler Meclisi, İran'a yönelik askerî eylemi sınırlayan bir savaş yetkileri kararını reddederek cumhuriyetçi destekli 95 milyar dolarlık bütçe önerisini 216-214 oyla kabul etti; tüm demokratlar karara karşı oy verdi (PBS NewsHour).
-- **Kasım 2026:** Jeffries, bir sonraki bütçe yasasının 11 Aralık'a kadar çıkarılması gerektiğini, savaşı bitirmenin yeni Demokrat çoğunluğun önceliği olması gerektiğini söyledi, ancak bütçeyi bir baskı aracı olarak kullanıp kullanmayacağını açıklamadı (Bloomberg Government).
+- **Kasım 2026:** Jeffries, bir sonraki bütçe yasasının 11 Aralık'a kadar çıkarılması gerektiğini, savaşı bitirmenin yeni Demokrat çoğunluğun önceliği olması gerektiğini söyledi, ancak bütçeyi bir baskı aracı olarak kullanıp kullanmayacağını açıklamadı (Bloomberg Government). Jeffries aynı ay [Tucker Carlson'la aynı noktada birleşerek savaşa son verilmesi çağrısı yapmıştı](../2026-11-23-jeffries-carlson-iran-savasi-tepki/).
 - **4 Aralık 2026:** Jeffries, MSNBC'ye verdiği demeçte savaşın "hemen ve koşulsuz" bitirilmesi çağrısını yineledi ve Senato demokratları bütçe görüşmelerinde oylama talep etti.
 
 **Kim kimdir / kavram:** Hakeem Jeffries, ABD Temsilciler Meclisi'nde Demokrat Parti'nin lideri olup gelecek yıl Meclis Başkanlığı'na gelmesi beklenen isimdir. Pete Hegseth, Trump yönetiminde Savaş Bakanı (Secretary of War) unvanıyla görev yapan yetkilidir. "Savaş yetkileri kararı" (War Powers Resolution), ABD Başkanı'nın Kongre onayı olmadan sürdürdüğü askerî eylemleri durdurmayı amaçlayan bir yasama aracıdır.

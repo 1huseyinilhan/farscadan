@@ -44,6 +44,7 @@ Kripto para borsaları, İran'da resmî bankacılık sisteminin yaptırımlar ne
 - **Nisan 2026:** Tether, Merkez Bankası'na atfedilen iki cüzdanda tutulan 344,2 milyon dolarlık stabil kripto parayı dondurdu (Al Jazeera).
 - **Haziran 2026:** ABD Hazine Bakanlığı (OFAC), İran'ın en büyük dijital varlık borsası Nobitex'i ve üç platformu terör finansmanı ve yaptırım ihlali gerekçesiyle kara listeye aldı (Treasury).
 - **Eylül 2026:** ABD, Hürmüz'den geçen gemilerin bitcoin ödemelerini işlediği iddiasıyla BitBank borsasını yaptırım listesine ekledi.
+- **28 Kasım 2026:** Merkez Bankası, [3 kripto borsasının (Nikpardakht, Bit Meet, RavenX) banka hesaplarını "ekonomik düzeni bozdukları" gerekçesiyle dondurmuştu](../2026-11-28-kripto-borsa-kapatma-guven-sinavi/).
 - **4 Aralık 2026:** Merkez Bankası, 8 borsadan 3 günlük çekim kısıtlaması getirdiğini açıkladı.
 
 **Kim kimdir / kavram:** Merkez Bankası (Bank-e Markazi), İran'ın para politikasını ve bankacılık düzenlemelerini yöneten devlet kurumudur. OFAC (Office of Foreign Assets Control), ABD Hazine Bakanlığı'na bağlı yaptırım uygulama birimidir. Nobitex, İran'ın en büyük yerel kripto para borsasıydı; Tether, dolara sabitlenmiş USDT adlı stabil kripto parayı çıkaran şirkettir.

@@ -46,7 +46,7 @@ Ettelaat'ın serbest piyasa fiyat tablosuna göre ise bugün (13 Azer/5 Aralık)
 - **Bahman 1404 (Ocak-Şubat 2026):** Saipa'nın bu yazıdaki beş modelin ilk temel fiyat kademesi.
 - **Tir 1405 (Haziran-Temmuz 2026):** İkinci fiyat kademesi; modele göre %38-51 ek artış öncesi son basamak.
 - **10 Azer 1405 (1 Aralık 2026):** Saipa'nın en son fiyat artışı duyuruldu (Donya-ye Eqtesad).
-- **30 Kasım 2026:** Farsçadan'ın önceki haberine göre İran'da yıllık enflasyon resmî verilerle %85,8'e çıkarak İkinci Dünya Savaşı'ndan bu yana görülen en yüksek seviyeye ulaşmıştı.
+- **30 Kasım 2026:** [Farsçadan'ın önceki haberine göre](../2026-11-30-enflasyon-85-8-ikinci-dunya-savasi-rekoru/) İran'da yıllık enflasyon resmî verilerle %85,8'e çıkarak İkinci Dünya Savaşı'ndan bu yana görülen en yüksek seviyeye ulaşmıştı.
 
 **Kim kimdir / kavram:** Saipa (سایپا), İran'ın Iran Khodro ile birlikte en büyük iki otomobil üreticisinden biridir ve Quick, Saina, Atlas, Shahin gibi modelleri üretir. "SBR" kısaltması, bu modellerin fren ve emniyet donanımı güncellenmiş (safety-upgraded) versiyonlarını belirtmek için üretici tarafından kullanılan bir ticari koddur.
 

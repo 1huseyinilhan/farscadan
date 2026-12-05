@@ -46,7 +46,7 @@ The two sources do not contradict; one measures manufacturer pricing, the other 
 - **Bahman 1404 (January-February 2026):** Saipa's first base price tier for the five models in this article.
 - **Tir 1405 (June-July 2026):** Second price increase; the last step before 38-51 percent additional increases by model.
 - **December 10, Azar 1405 (December 1, 2026):** Saipa announced its latest price increase (Donya-ye Eqtesad).
-- **November 30, 2026:** According to a previous Farsçadan report, Iran's official annual inflation reached 85.8 percent, the highest level seen since World War II.
+- **November 30, 2026:** According to [a previous Farsçadan report](../2026-11-30-enflasyon-85-8-ikinci-dunya-savasi-rekoru/), Iran's official annual inflation reached 85.8 percent, the highest level seen since World War II.
 
 **Who and what:** Saipa (سایپا) is one of Iran's two largest automakers alongside Iran Khodro, producing models such as Quick, Saina, Atlas, and Shahin. The "SBR" code refers to manufacturer-designated versions of these models with updated braking and safety equipment.
 

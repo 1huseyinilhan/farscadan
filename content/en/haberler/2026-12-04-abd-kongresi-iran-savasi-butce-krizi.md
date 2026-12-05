@@ -43,7 +43,7 @@ Both sources convey growing opposition to the war in U.S. Congress, though one e
 
 **Background:**
 - **May 2026:** The House, under Republican control, approved a Republican-backed $95 billion budget proposal with a 216-214 vote, rejecting a resolution to limit military action against Iran; all Democrats voted against it (PBS NewsHour).
-- **November 2026:** Jeffries said that the next budget law must pass by Dec. 11 and that ending the war should be a priority for the incoming Democratic majority, though he did not explicitly commit to using the budget as a pressure tool (Bloomberg Government).
+- **November 2026:** Jeffries said that the next budget law must pass by Dec. 11 and that ending the war should be a priority for the incoming Democratic majority, though he did not explicitly commit to using the budget as a pressure tool (Bloomberg Government). That same month, [Jeffries had joined Tucker Carlson in calling for the war to end](../2026-11-23-jeffries-carlson-iran-savasi-tepki/), despite their differing reasons.
 - **December 4, 2026:** Jeffries reiterated his call for "immediate and unconditional" cessation in his MSNBC remarks, and Senate Democrats sought a vote during budget negotiations.
 
 **Who and what:**

@@ -44,6 +44,7 @@ Both sources agree on the scope and duration of the restriction; the difference 
 - **April 2026:** Tether froze $344.2 million in stablecoin held in two wallets attributed to the Central Bank (Al Jazeera).
 - **June 2026:** U.S. Treasury (OFAC) blacklisted Nobitex, Iran's largest digital asset exchange, and three platforms on grounds of terror financing and sanctions violations (Treasury).
 - **September 2026:** The U.S. added BitBank exchange to the sanctions list alleging it processed bitcoin payments for ships transiting Hormuz.
+- **November 28, 2026:** The Central Bank had [frozen the bank accounts of three crypto exchanges (Nikpardakht, Bit Meet, RavenX)](../2026-11-28-kripto-borsa-kapatma-guven-sinavi/) on grounds they "disrupted the economic order."
 - **December 4, 2026:** Central Bank announced a 3-day withdrawal restriction on 8 exchanges.
 
 **Who and what:**

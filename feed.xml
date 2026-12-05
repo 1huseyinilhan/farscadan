@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Hürmüz yakınında düşen ABD F-16&#x27;sı: Pentagon &#x27;İran füzesi&#x27; ihtimalini değerlendiriyor</title>
+    <link>https://farscadan.com/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD&#x27;nin bir F-16&#x27;sı Hürmüz Boğazı yakınında düştü; Washington Post&#x27;a göre Pentagon İran füzesiyle vurulma ihtimalini araştırıyor. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Yılmaz: ABD&#x27;nin İran&#x27;a saldırısı İsrail&#x27;in tahrikiyle başladı</title>
+    <link>https://farscadan.com/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Türkiye Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, ABD&#x27;nin İran&#x27;a saldırısının İsrail&#x27;in tahrikiyle başladığını söyledi; Ankara savaşın bitmesini istiyor. (Kaynak: Khabaronline)</description>
+  </item>
+  <item>
+    <title>İran&#x27;ın arabuluculuk arayışı: Londra reddetti, Katar ve Pakistan devrede</title>
+    <link>https://farscadan.com/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Telegraph&#x27;a göre Tahran, Londra&#x27;dan ABD ile arabuluculuk istedi; Katar, Pakistan ve BAE kanalları da devrede, ancak doğrudan görüşme planı yok. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Azerbaycan, bir İranlı vekilin sözlerine karşı İran maslahatgüzarını çağırdı</title>
+    <link>https://farscadan.com/haber/2026-12-05-azerbaycan-iran-maslahatguzari-cagirma/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-azerbaycan-iran-maslahatguzari-cagirma/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Azerbaycan Dışişleri, vekil Ali Hazerian&#x27;ın sözlerine protesto için İran maslahatgüzarı Alirıza Cabbari&#x27;yi Bakü&#x27;de çağırdı; Anadolu da haberi doğruladı. (Kaynak: Donya-ye Eqtesad)</description>
+  </item>
+  <item>
+    <title>İran otomobil piyasasında fiyat patlaması: Saipa modelleri 10 ayda iki katına çıktı</title>
+    <link>https://farscadan.com/haber/2026-12-05-iran-otomobil-fiyat-patlamasi-saipa/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-iran-otomobil-fiyat-patlamasi-saipa/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Saipa&#x27;nın Saina ve Quick modellerinin fabrika fiyatı Ocak-Aralık 2026 arasında yaklaşık %105 arttı; serbest piyasada Pride 1,75 milyar tümene ulaştı. (Kaynak: Donya-ye Eqtesad)</description>
+  </item>
   <item>
     <title>Riyad&#x27;a füze saldırısı: İmha iddiası ile Yemen&#x27;in &#x27;başarılı operasyon&#x27; sözü çelişiyor</title>
     <link>https://farscadan.com/haber/2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/</link>
@@ -141,51 +186,6 @@
     <category>Ekonomi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Tahran Adliyesi, toplam 130 milyon avroluk döviz ihlali davalarında sanıklara 20 ve 12 yıla kadar hapis cezası verildiğini açıkladı. (Kaynak: Kayhan (Mizan Haber Ajansı&#x27;ndan aktarma))</description>
-  </item>
-  <item>
-    <title>Farsça haber okuma kılavuzu: sık geçen 30 kavram ve Türkçe karşılıkları</title>
-    <link>https://farscadan.com/haber/2026-12-01-rehber-farsca-haber-okuma-kilavuzu/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-rehber-farsca-haber-okuma-kilavuzu/</guid>
-    <pubDate>Tue, 01 Dec 2026 21:30:00 +0300</pubDate>
-    <category>Rehber</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Farsçadan çevirilerinde sık geçen 30 Farsça terim: kurumlar, Sepah, Hürmüz, tümen-riyal, basın etiketleri; okunuşu ve Türkçe karşılığıyla. (Kaynak: Farsçadan)</description>
-  </item>
-  <item>
-    <title>Netanyahu, Ayzenkot&#x27;u İran&#x27;a saldırı için ikna etmeye çalıştı; Trump yeşil ışık vermedi</title>
-    <link>https://farscadan.com/haber/2026-12-01-netanyahu-trump-iran-saldiri-baskisi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-netanyahu-trump-iran-saldiri-baskisi/</guid>
-    <pubDate>Tue, 01 Dec 2026 19:00:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>CNN&#x27;e göre Netanyahu, Ayzenkot&#x27;u bu hafta İran&#x27;a saldırıyı desteklemeye ikna etmeye çalıştı; Trump yeşil ışık vermediğini söyledi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Kaspiyan Türkiye seferlerini durdurdu, Ankara bazı İran şirketlerinin uçuşunu kesti</title>
-    <link>https://farscadan.com/haber/2026-12-01-turkiye-iran-havayollari-ucus-durdurma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-turkiye-iran-havayollari-ucus-durdurma/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:50:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Kaspiyan, yaptırımlar yüzünden Türkiye seferlerini durdurdu; Ankara da &#x27;siyasi baskıyla&#x27; bazı İran şirketlerinin uçuşunu kesti, resmî gerekçe açıklanmadı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İngiltere Merkez Bankası, Banka Sepah İnternasyonal&#x27;in iflas sürecine itiraz etmeyecek</title>
-    <link>https://farscadan.com/haber/2026-12-01-banka-sepah-internasyonal-iflas-sureci/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-banka-sepah-internasyonal-iflas-sureci/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:40:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İngiltere Merkez Bankası, yaptırımlarla çöken Banka Sepah İnternasyonal&#x27;in mahkemeden idare talebine itiraz etmeyeceğini açıkladı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>CENTCOM, Hürmüz&#x27;de Sepah&#x27;a ait insansız tekneyi imha ettiğini açıkladı</title>
-    <link>https://farscadan.com/haber/2026-12-01-hurmuz-sepah-insansiz-tekne-centcom/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-01-hurmuz-sepah-insansiz-tekne-centcom/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:30:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>CENTCOM, Hürmüz&#x27;de mayın döşemeye çalışan bir Sepah insansız teknesini imha ettiğini bildirdi; Sepah ayrı bir tanker olayı duyurdu. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

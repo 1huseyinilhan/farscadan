@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Doha Forumu&#x27;nda Türkiye ve İran&#x27;ın da yer aldığı 6&#x27;lı dışişleri görüşmesi</title>
+    <link>https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Suudi Arabistan, İran, Katar, Pakistan, Türkiye ve Mısır dışişleri bakanları Doha Forumu&#x27;nda bölgesel gerginliği görüştü; Araghchi &#x27;askeri çözüm yok&#x27; dedi. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>Hürmüz&#x27;de düşen F-16: Pentagon&#x27;un füze şüphesi yerini &#x27;dostane ateş&#x27; ihtimaline bırakıyor</title>
+    <link>https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Air &amp; Space Forces Magazine&#x27;e göre 4 Aralık&#x27;ta düşen ABD F-16&#x27;sı İran füzesiyle değil, başka bir ABD uçağının dostane ateşiyle vurulmuş olabilir. (Kaynak: Ettelaat)</description>
+  </item>
+  <item>
+    <title>Suudi saldırısına yanıt: Husiler Riyad&#x27;ı hedef alacaklarını açıkladı</title>
+    <link>https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Suudi öncülüğündeki koalisyonun Husilere &#x27;kararlı askeri yanıt&#x27; başlattığını duyurmasının ardından Husiler Riyad&#x27;ı hedef alacaklarını söyledi. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Meclis&#x27;ten eleştiri: ekonomi bakanlığı ile Merkez Bankası&#x27;nın döviz politikaları çatışıyor</title>
+    <link>https://farscadan.com/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İran&#x27;da milletvekilleri, ekonomi bakanlığı ile merkez bankası arasındaki &#x27;180 derece farklı&#x27; döviz politikalarını eleştirdi; dolar 294 bin tümene geldi. (Kaynak: Khabaronline)</description>
+  </item>
+  <item>
+    <title>ABD ordusu Fort Hood katliamının sorumlusunu jandarma müfrezesiyle infaz etti</title>
+    <link>https://farscadan.com/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Toplum</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Fort Hood saldırganı N.H., ABD ordusunun onlarca yıl sonraki ilk jandarma müfrezesi infazıyla idam edildi; Trump kararı &#x27;adalet&#x27; olarak nitelendirdi. (Kaynak: Hamshahri)</description>
+  </item>
   <item>
     <title>Hürmüz yakınında düşen ABD F-16&#x27;sı: Pentagon &#x27;İran füzesi&#x27; ihtimalini değerlendiriyor</title>
     <link>https://farscadan.com/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</link>
@@ -141,51 +186,6 @@
     <category>Toplum</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Sağlık Bakanlığı verilerine göre 23 Eylül-29 Kasım arasında 909 karbonmonoksit zehirlenmesi vakası kaydedildi; vakaların %81&#x27;i evlerde yaşandı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Trump: Türkiye S-400&#x27;den vazgeçti, F-35 satışının önü açılıyor</title>
-    <link>https://farscadan.com/haber/2026-12-02-turkiye-f35-s400-anlasma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-02-turkiye-f35-s400-anlasma/</guid>
-    <pubDate>Wed, 02 Dec 2026 19:00:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Trump, Türkiye&#x27;nin Rus yapımı S-400 sistemlerini bırakmayı kabul ettiğini söyledi; bu, 2019&#x27;dan beri askıda olan F-35 satışının önünü açabilir. (Kaynak: Khabaronline (Nournews&#x27;ten aktarma))</description>
-  </item>
-  <item>
-    <title>CENTCOM: Deniz ablukası İran&#x27;ı 33 milyar dolardan fazla petrol gelirinden mahrum etti</title>
-    <link>https://farscadan.com/haber/2026-12-02-hurmuz-centcom-33-milyar-dolar/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-02-hurmuz-centcom-33-milyar-dolar/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:50:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>CENTCOM sözcüsü Hawkins, Hürmüz ablukasının İran&#x27;ı şimdiye kadar 33 milyar dolardan fazla petrol gelirinden mahrum ettiğini söyledi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Suudi Arabistan ve Katar, Riyad&#x27;da ikili savunma anlaşması imzaladı</title>
-    <link>https://farscadan.com/haber/2026-12-02-suudi-arabistan-katar-savunma-anlasmasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-02-suudi-arabistan-katar-savunma-anlasmasi/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:40:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Suudi Arabistan ve Katar savunma bakanları Riyad&#x27;da görüştü; iki ülke arasında askerî-savunma iş birliği anlaşması imzalandı. (Kaynak: Hamshahri)</description>
-  </item>
-  <item>
-    <title>Bağdat ve Erbil, dört ihtilaftan üçünde anlaşmaya vardı</title>
-    <link>https://farscadan.com/haber/2026-12-02-bagdat-erbil-uc-ihtilaf-anlasma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-02-bagdat-erbil-uc-ihtilaf-anlasma/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:30:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Irak&#x27;ın Ulusal Diyalog toplantısında Bağdat ile Kürdistan Bölgesi, dört ihtilaflı konudan üçünün çözümünde anlaştı; dördüncüsü açık kaldı. (Kaynak: Donya-ye Eghtesad (Mehr Haber Ajansı&#x27;ndan aktarma))</description>
-  </item>
-  <item>
-    <title>Tahran&#x27;da döviz kaçakçılığı davalarında 20 ve 12 yıl hapis cezası</title>
-    <link>https://farscadan.com/haber/2026-12-02-tahran-doviz-tedbiri-130-milyon-euro/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-02-tahran-doviz-tedbiri-130-milyon-euro/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:20:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Tahran Adliyesi, toplam 130 milyon avroluk döviz ihlali davalarında sanıklara 20 ve 12 yıla kadar hapis cezası verildiğini açıkladı. (Kaynak: Kayhan (Mizan Haber Ajansı&#x27;ndan aktarma))</description>
   </item>
 </channel>
 </rss>

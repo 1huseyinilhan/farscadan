@@ -5,8 +5,17 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 06 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 22:00:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Weekly Frame (Nov. 30–Dec. 6): Mysterious Hormuz incidents, record inflation at home</title>
+    <link>https://farscadan.com/en/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</guid>
+    <pubDate>Sun, 06 Dec 2026 22:00:00 +0300</pubDate>
+    <category>Analysis</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Persian press, Nov. 30–Dec. 6: An F-16 downed near Hormuz has unclear origins; Iran&#x27;s inflation reached its highest level since World War II. (Source: Farsçadan)</description>
+  </item>
   <item>
     <title>Six-way foreign ministers&#x27; meeting at Doha Forum includes Turkey and Iran</title>
     <link>https://farscadan.com/en/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</link>
@@ -177,15 +186,6 @@
     <category>Society</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Detention of Bahais accused of providing educational activities to children in Isfahan drew UN Human Rights Special Rapporteur criticism. (Source: Iran International)</description>
-  </item>
-  <item>
-    <title>Carbon monoxide poisoning in Iran: 56 deaths since start of winter heating season</title>
-    <link>https://farscadan.com/en/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Society</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Health Ministry data show 909 carbon monoxide poisoning cases from September 23 to November 29; 81 percent occurred in homes. (Source: Iran International)</description>
   </item>
 </channel>
 </rss>

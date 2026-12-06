@@ -5,8 +5,17 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 06 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 22:00:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Haftanın Çerçevesi (30 Kasım-6 Aralık): Hürmüz&#x27;de gizemli kayıplar, içeride rekor enflasyon</title>
+    <link>https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</guid>
+    <pubDate>Sun, 06 Dec 2026 22:00:00 +0300</pubDate>
+    <category>Analiz</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Farsça basında 30 Kasım-6 Aralık: Hürmüz&#x27;de düşen bir F-16&#x27;nın nedeni belirsizliğini korurken, enflasyon İkinci Dünya Savaşı&#x27;ndan beri en yüksek seviyeye çıktı. (Kaynak: Farsçadan)</description>
+  </item>
   <item>
     <title>Doha Forumu&#x27;nda Türkiye ve İran&#x27;ın da yer aldığı 6&#x27;lı dışişleri görüşmesi</title>
     <link>https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</link>
@@ -177,15 +186,6 @@
     <category>Toplum</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>İsfahan&#x27;da çocuklara eğitim verdiği iddia edilen Bahailerin gözaltına alınması, BM İnsan Hakları Özel Raportörü&#x27;nün eleştirisini çekti. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da karbonmonoksit zehirlenmesi: kış başından bu yana 56 ölü</title>
-    <link>https://farscadan.com/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-karbonmonoksit-zehirlenmesi-kis-isitma/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Sağlık Bakanlığı verilerine göre 23 Eylül-29 Kasım arasında 909 karbonmonoksit zehirlenmesi vakası kaydedildi; vakaların %81&#x27;i evlerde yaşandı. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

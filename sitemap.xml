@@ -32,6 +32,7 @@
   <url><loc>https://farscadan.com/en/kategori/analiz/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/analiz/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/analiz/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/analiz/"/></url>
   <url><loc>https://farscadan.com/kategori/rehber/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/rehber/"/></url>
   <url><loc>https://farscadan.com/en/kategori/rehber/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/rehber/"/></url>
+  <url><loc>https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/"/></url>
   <url><loc>https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-06-f16-dostanes-ates-arastirmasi/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/"/></url>
   <url><loc>https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-06-riyad-husi-tehdidi-yemen/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/"/></url>
@@ -750,16 +751,17 @@
   <url><loc>https://farscadan.com/konu/enerji/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://farscadan.com/konu/enerji-guvenligi/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://farscadan.com/konu/enerji-krizi/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://farscadan.com/konu/enflasyon/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://farscadan.com/konu/enflasyon/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/ensarallah/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/erbil/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://farscadan.com/konu/erdogan/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://farscadan.com/konu/f-16/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/fransa/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://farscadan.com/konu/fugo/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://farscadan.com/konu/gelir-dilimi/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://farscadan.com/konu/gida-kuponu/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://farscadan.com/konu/golge-filo/</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://farscadan.com/konu/haftanin-cercevesi/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://farscadan.com/konu/haftanin-cercevesi/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/hakan-fidan/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://farscadan.com/konu/hava-saldirisi/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://farscadan.com/konu/hurmuz/</loc><lastmod>2026-11-27</lastmod></url>
@@ -786,7 +788,7 @@
   <url><loc>https://farscadan.com/konu/jd-vance/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://farscadan.com/konu/kalabarg/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://farscadan.com/konu/kalibaf/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://farscadan.com/konu/kamyoncu-grevi/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://farscadan.com/konu/kamyoncu-grevi/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/kanada/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://farscadan.com/konu/katar/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://farscadan.com/konu/katar-arabuluculugu/</loc><lastmod>2026-11-06</lastmod></url>

@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 06 Dec 2026 22:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Fidan: Orta Doğu&#x27;da kalıcı barış yalnızca Filistin devletiyle mümkün</title>
+    <link>https://farscadan.com/haber/2026-12-12-turkiye-fidan-filistin-devleti/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-turkiye-fidan-filistin-devleti/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Dışişleri Bakanı Fidan, İstanbul&#x27;da kalıcı barışın yalnızca başkenti Doğu Kudüs olan bağımsız bir Filistin devletiyle mümkün olacağını söyledi. (Kaynak: Ettelaat)</description>
+  </item>
+  <item>
+    <title>Araghchi&#x27;den Bessent&#x27;a sert yanıt: &#x27;Hor bir adamın çaresizliği&#x27;</title>
+    <link>https://farscadan.com/haber/2026-12-12-araghchi-bessent-yaptirim-polemigi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-araghchi-bessent-yaptirim-polemigi/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Dışişleri Bakanı Araghchi, ABD Hazine Bakanı Bessent&#x27;ın yaptırım söylemine X üzerinden sert yanıt verdi; Farsça basın ifadeyi farklı başlıklarla aktardı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>UKMTO: Hürmüz Boğazı&#x27;nda bir petrol tankerine mermi isabet etti</title>
+    <link>https://farscadan.com/haber/2026-12-12-hurmuz-tanker-mermi-ukmto/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-hurmuz-tanker-mermi-ukmto/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Britanya Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı&#x27;nda Umman kıyılarına yakın bir tankerin kimliği belirsiz bir cisimle vurulduğunu bildirdi. (Kaynak: ISNA)</description>
+  </item>
+  <item>
+    <title>İran, petrol gelirsiz bütçeye hazırlanıyor: &#x27;1951&#x27;den bu yana en zor yıl&#x27;</title>
+    <link>https://farscadan.com/haber/2026-12-12-iran-butce-sifir-petrol-geliri/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-iran-butce-sifir-petrol-geliri/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Program ve Bütçe Örgütü yetkilisi Qasemi, 1406 bütçesinin petrol ihracatının millileştirilmesinden bu yana en zor bütçe olabileceğini söyledi. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Milwaukee&#x27;de İslam merkezine silahlı saldırı: Ölü sayısı kaynaklara göre değişiyor</title>
+    <link>https://farscadan.com/haber/2026-12-12-milwaukee-islam-merkezi-saldirisi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-milwaukee-islam-merkezi-saldirisi/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Toplum</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD&#x27;nin Milwaukee kentinde bir İslam merkezine silahlı saldırı düzenlendi; kaynaklar ölü sayısı ve saldırganın durumunda çelişiyor. (Kaynak: Iran International)</description>
+  </item>
   <item>
     <title>Haftanın Çerçevesi (30 Kasım-6 Aralık): Hürmüz&#x27;de gizemli kayıplar, içeride rekor enflasyon</title>
     <link>https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</link>
@@ -141,51 +186,6 @@
     <category>Diplomasi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>ABD&#x27;li General Jeffers, İstikrar Gücü&#x27;nün 60 gün içinde Gazze&#x27;de 500 personel konuşlandıracağını açıkladı; İran basını görevi &#x27;belirsiz&#x27; buluyor. (Kaynak: ISNA)</description>
-  </item>
-  <item>
-    <title>Merkez Bankası, kurallara uymayan 8 kripto borsasından nakit çekimini 3 gün durdurdu</title>
-    <link>https://farscadan.com/haber/2026-12-04-merkez-bankasi-kripto-borsa-cekim-durdurma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-04-merkez-bankasi-kripto-borsa-cekim-durdurma/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran Merkez Bankası, düzenlemelere uymayan 8 kripto para borsasından yüz yüze olmayan nakit çekimini 5-8 Aralık arası 3 gün durdurdu. (Kaynak: Ettelaat)</description>
-  </item>
-  <item>
-    <title>Erdoğan: İslamabad Mutabakatı İsrail&#x27;in engellemesiyle uygulanamadı</title>
-    <link>https://farscadan.com/haber/2026-12-03-erdogan-islamabad-mutabakati-israil-engeli/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-erdogan-islamabad-mutabakati-israil-engeli/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Erdoğan, İran-ABD arasındaki İslamabad Mutabakatı&#x27;nın İsrail&#x27;in engellemesiyle işletilemediğini söyledi; Hürmüz&#x27;deki kriz petrol fiyatlarını da vurdu. (Kaynak: Khabaronline (Mehr/Anadolu Ajansı&#x27;ndan aktarma))</description>
-  </item>
-  <item>
-    <title>Bahreyn&#x27;de Patriot radarı iddiası: ABD&#x27;li yetkililer NYT&#x27;ye konuştu, CENTCOM yanıt vermedi</title>
-    <link>https://farscadan.com/haber/2026-12-03-bahreyn-patriot-radar-iddiasi-centcom/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bahreyn-patriot-radar-iddiasi-centcom/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>NYT&#x27;ye konuşan isimsiz ABD yetkilileri, İran&#x27;ın Bahreyn&#x27;deki bir Patriot radarını imha ettiğini söyledi; CENTCOM konuya açıklık getirmedi. (Kaynak: Hamşehri Online (New York Times&#x27;tan aktarma))</description>
-  </item>
-  <item>
-    <title>Bessent &#x27;sıfır ihracat&#x27; dedi, WSJ aynı gün 180 sevkiyatlık veri yayımladı</title>
-    <link>https://farscadan.com/haber/2026-12-03-bessent-sifir-ihracat-iddiasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bessent-sifir-ihracat-iddiasi/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Bessent İran petrol ihracatının sıfırlandığını söyledi; WSJ aynı gün Kpler verileriyle 180&#x27;den fazla sevkiyatı belgeledi. (Kaynak: Hamşehri Online (Vatan-e Emrooz&#x27;dan aktarma))</description>
-  </item>
-  <item>
-    <title>İsfahan&#x27;da Bahailerin gözaltına alınması BM raportörünün eleştirisini çekti</title>
-    <link>https://farscadan.com/haber/2026-12-03-bahai-isfahan-cocuk-egitimi-gozalti/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-03-bahai-isfahan-cocuk-egitimi-gozalti/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İsfahan&#x27;da çocuklara eğitim verdiği iddia edilen Bahailerin gözaltına alınması, BM İnsan Hakları Özel Raportörü&#x27;nün eleştirisini çekti. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

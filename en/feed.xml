@@ -5,8 +5,53 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 12 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Turkey sells S-400s to Indonesia to clear path for F-35 acquisition</title>
+    <link>https://farscadan.com/en/haber/2026-12-13-turkiye-s400-endonezya-f35/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-13-turkiye-s400-endonezya-f35/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Turkey</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>According to Hamshahri citing Middle East Eye, Turkey agreed to sell Russian S-400 systems to Indonesia to revive the F-35 deal frozen since 2019. (Source: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Netanyahu&#x27;s &quot;set the streets on fire&quot; threat leaked; protests in Tel Aviv</title>
+    <link>https://farscadan.com/en/haber/2026-12-13-israil-netanyahu-ayzenkot-protesto/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-13-israil-netanyahu-ayzenkot-protesto/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Diplomacy</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Netanyahu told Eisenkot to expect streets on fire; supporters marched in Tel Aviv with clashes and arrests. (Source: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Five attacks from Yemen on Saudi Arabia; Jeddah port and Riyadh financial center targeted</title>
+    <link>https://farscadan.com/en/haber/2026-12-13-yemen-husi-riyad-cidde-saldirisi/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-13-yemen-husi-riyad-cidde-saldirisi/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Security</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Yemen military spokesman announced five attacks on Saudi Arabia&#x27;s oil, gas, port, and financial targets; Riyadh did not confirm the claims. (Source: Donya-ye Eghtesad)</description>
+  </item>
+  <item>
+    <title>UK nuclear authority hit by cyberattack; Iranian MP acknowledges role</title>
+    <link>https://farscadan.com/en/haber/2026-12-13-ingiltere-nukleer-kurum-siber-saldiri-iran/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-13-ingiltere-nukleer-kurum-siber-saldiri-iran/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Security</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>UK atomic energy authority hit by cyberattack; Iranian MP openly acknowledged his country&#x27;s involvement in cyberattacks. (Source: Iran International)</description>
+  </item>
+  <item>
+    <title>Japan&#x27;s long-range missile deployment to Hokkaido draws targeting threat from North Korea</title>
+    <link>https://farscadan.com/en/haber/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Diplomacy</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Japan&#x27;s deployment of long-range attack weapons to Hokkaido triggered a targeting threat from North Korea and a sharp warning from China. (Source: Donya-ye Eghtesad)</description>
+  </item>
   <item>
     <title>Fidan: Lasting Middle East peace only possible with Palestinian state</title>
     <link>https://farscadan.com/en/haber/2026-12-12-turkiye-fidan-filistin-devleti/</link>
@@ -141,51 +186,6 @@
     <category>Diplomacy</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Azerbaijan summoned Iran&#x27;s chargé d&#x27;affaires Alireza Jabbari to protest remarks by Iranian MP Ali Hazerian; Anadolu confirmed the action. (Source: Donya-ye Eqtesad)</description>
-  </item>
-  <item>
-    <title>Iran car market price surge: Saipa models doubled in 10 months</title>
-    <link>https://farscadan.com/en/haber/2026-12-05-iran-otomobil-fiyat-patlamasi-saipa/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-05-iran-otomobil-fiyat-patlamasi-saipa/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Economy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Factory prices for Saipa&#x27;s Saina and Quick models rose ~105% Jan-Dec 2026; Pride reached 1.75 billion tomans on free market. (Source: Donya-ye Eqtesad)</description>
-  </item>
-  <item>
-    <title>Cruise missile strike on Riyadh: Saudi claims of interception vs. Yemen&#x27;s &#x27;successful operation&#x27;</title>
-    <link>https://farscadan.com/en/haber/2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Security</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Riyadh struck by cruise missile; Saudi coalition said it was intercepted; Yemen claimed successful operation. Unconfirmed. (Source: Hamshahri)</description>
-  </item>
-  <item>
-    <title>UN Security Council debate on Hormuz: China calls for ceasefire, Iran accused</title>
-    <link>https://farscadan.com/en/haber/2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Security</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>In UN Security Council maritime security session, Iran accused of blockading Hormuz; China called for ceasefire. CENTCOM redirected 163 vessels. (Source: IRNA)</description>
-  </item>
-  <item>
-    <title>Congress calls for end to Iran war: Jeffries demands &#x27;immediate&#x27; ceasefire</title>
-    <link>https://farscadan.com/en/haber/2026-12-04-abd-kongresi-iran-savasi-butce-krizi/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-04-abd-kongresi-iran-savasi-butce-krizi/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Diplomacy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>U.S. House Democratic leader Hakeem Jeffries demanded immediate end to the Iran conflict; Senate Democrats seek budget-linked vote. (Source: Khabaronline)</description>
-  </item>
-  <item>
-    <title>500-strong &#x27;international stabilization force&#x27; in Gaza: Mission to disarm Hamas</title>
-    <link>https://farscadan.com/en/haber/2026-12-04-gazze-istikrar-gucu-500-asker/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-04-gazze-istikrar-gucu-500-asker/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Diplomacy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>U.S. General Jeffers announced the Stabilization Force will deploy 500 personnel to Gaza within 60 days; Iranian press calls the mission &#x27;ambiguous.&#x27; (Source: ISNA)</description>
   </item>
 </channel>
 </rss>

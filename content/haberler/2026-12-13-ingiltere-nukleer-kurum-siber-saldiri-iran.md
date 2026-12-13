@@ -34,6 +34,7 @@ Iran International'ın haberine göre Meclis Millî Güvenlik ve Dış Politika 
 ## Bağlam
 
 **Arka plan:**
+- **10 Kasım 2026:** [Fransa, süpermarket soğutucularını devre dışı bırakan bir siber saldırıyı Devrim Muhafızları'na bağlamış](../2026-11-10-fransa-devrim-muhafizlari-siber-saldiri-soguducu/) ve İran büyükelçisini Paris'e çağırmıştı.
 - **Temmuz 2026:** İngiltere'de küçük bir elektrik santrali, İran bağlantılı olduğu değerlendirilen bir siber saldırı sonucu dört gün devre dışı kaldı; saldırı sanayi ekipmanlarını hedef alan dünya çapında bir dalganın parçasıydı.
 - **9 Aralık 2026 (18 Azar):** Güvenlik Bakanı Dan Jarvis, İngiliz Parlamentosu'nda İran'a bağlı aktörlerin yaz saldırısından büyük olasılıkla sorumlu olduğunu açıkladı (Al Jazeera, CP24).
 - **9-12 Aralık 2026:** Sunday Times, UKAEA'nın Culham merkezindeki ihlali bildirdi; ihlal çarşamba tespit edilmiş, aksaklık cuma akşamına kadar sürmüştü.

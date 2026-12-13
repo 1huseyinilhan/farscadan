@@ -9,10 +9,9 @@ kaynak_adi: "Hamshahri"
 kaynak_yonelim: "Tahran Belediyesi (ilkeci)"
 kaynak_url: "https://www.hamshahrionline.ir/news/1093954/%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A7%D9%81%DB%B3%DB%B5-%D8%A7%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%BE%D8%AF%D8%A7%D9%81%D9%86%D8%AF-%D8%B1%D9%88%D8%B3%DB%8C-%D8%A7%D8%B3%DB%B4%DB%B0%DB%B0-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A7%DB%8C%D9%86-%DA%A9%D8%B4%D9%88%D8%B1"
 kaynak_baslik_fa: "ترکیه برای خرید اف۳۵ از آمریکا، پدافند روسی اس۴۰۰ را به این کشور می‌فروشد"
-gorsel: img/2026-12-13-turkiye-s400-endonezya-f35.jpg
-gorsel_alt: "ABD Hava Kuvvetleri'ne ait bir F-35A Lightning II savaş uçağı tatbikatta dikey tırmanış yapıyor"
-gorsel_kredi: "Hava Eri 1. Sınıf Alexander Cook, ABD Hava Kuvvetleri, Kamu malı, Wikimedia Commons"
-gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:F-35_Heritage_Flight_Team_performs_in_Bell_Fort_Worth_Alliance_AirShow.jpg"
+gorsel: img/kategori/turkiye.jpg
+gorsel_alt: "Farsçadan Türkiye kategorisi kartı"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "The Defense Post — Middle East Eye'a atfen Türkiye'nin S-400'leri isimsiz bir alıcıya satma hazırlığı (İngilizce, 10 Aralık 2026) | https://thedefensepost.com/2026/12/10/turkey-sell-russian-s400/ ;; Al Jazeera — Trump'ın Türkiye S-400'lerden vazgeçecek açıklaması (İngilizce, birincil kaynak, 1 Aralık 2026) | https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s ;; FDD — S-400'lerin Katar veya BAE'ye satışının olası değerlendirmesi (İngilizce, Temmuz 2026) | https://fdd.org/analysis/2026/07/10/selling-the-s-400-to-qatar-or-the-uae-solves-turkeys-problem-not-washingtons"
 ---

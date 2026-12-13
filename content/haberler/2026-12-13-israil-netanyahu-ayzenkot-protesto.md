@@ -36,6 +36,7 @@ ISNA ve Khabar Online'ın aktardığına göre Netanyahu, Tel Aviv'deki bu göst
 ## Bağlam
 
 **Arka plan:**
+- **16 Kasım 2026:** [Hükümeti kurmakla görevlendirilen Ayzenkot, Netanyahu'nun bir dakika daha iktidarda kalmaması gerektiğini söylemişti](../2026-11-16-eisenkot-netanyahu-israil-kriz/); koalisyon krizi o günden beri tırmanıyordu.
 - **10 Aralık 2026:** Gadi Ayzenkot, Knesset'te 58-50 oyla İsrail'in 15. başbakanı olarak göreve başladı (Times of Israel, Ynetnews); böylece Netanyahu'nun 2022 sonundan beri süren görev dönemi sona erdi.
 - **11 Aralık 2026:** Netanyahu, Knesset'te Ayzenkot kabinesinin kurulmasını önlemeye çalışarak sert çıkış yaptı; buna karşın oylama sonucu değişmedi.
 - **12 Aralık 2026 gecesi:** Likud taban örgütü sokağa döküldü, Tel Aviv'de polisle çatışmalar yaşandı.

@@ -36,6 +36,7 @@ According to ISNA and Khabar Online reports of the same statement, Netanyahu dem
 ## Context
 
 **Background:**
+- **November 16, 2026:** [Eisenkot, tasked with forming government, had already said Netanyahu should not remain in power one more minute](../2026-11-16-eisenkot-netanyahu-israil-kriz/); the coalition crisis had been escalating since then.
 - **December 10, 2026:** Gadi Eisenkot was sworn in as Israel's 15th prime minister with a 58-50 vote in the Knesset (Times of Israel, Ynetnews), ending Netanyahu's term that had lasted since late 2022.
 - **December 11, 2026:** Netanyahu made a sharp exit attempt in the Knesset to prevent Eisenkot cabinet formation; the vote outcome remained unchanged.
 - **December 12, 2026 night:** Likud grassroots took to the streets, clashes with police occurred in Tel Aviv.

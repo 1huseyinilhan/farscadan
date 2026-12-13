@@ -34,6 +34,7 @@ According to Iran International, Ahmad Bakhshayesh Ardestani, a member of Parlia
 ## Context
 
 **Background:**
+- **November 10, 2026:** [France blamed the IRGC for a cyberattack that disabled supermarket cooling systems](../2026-11-10-fransa-devrim-muhafizlari-siber-saldiri-soguducu/) and summoned Iran's ambassador to Paris.
 - **July 2026:** A small power plant in the UK was offline for four days following a cyberattack assessed as Iran-linked; the attack was part of a global wave targeting industrial equipment.
 - **December 9, 2026 (18 Azar):** Security Secretary Dan Jarvis announced to Parliament that Iranian-linked actors were very likely responsible for the summer attack (Al Jazeera, CP24).
 - **December 9–12, 2026:** Sunday Times reported the UKAEA breach at the Culham facility; the breach was detected Wednesday, disruptions lasted until Friday evening.

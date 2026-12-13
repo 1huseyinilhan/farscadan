@@ -9,10 +9,9 @@ kaynak_adi: "Donya-ye Eghtesad"
 kaynak_yonelim: "Ekonomi gazetesi (teknokrat)"
 kaynak_url: "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314294-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%DA%98%D8%A7%D9%BE%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%AA%D9%87%D8%A7%D8%AC%D9%85%DB%8C-%D9%BE%DB%8C%D9%88%D9%86%DA%AF-%DB%8C%D8%A7%D9%86%DA%AF-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%DA%98%D8%A7%D9%BE%D9%86-%D8%A8%D9%87-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D8%A7-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF"
 kaynak_baslik_fa: "هشدار کره شمالی به ژاپن در پی استقرار تسلیحات تهاجمی/ پیونگ یانگ: پایگاه‌های نظامی ژاپن به اهداف نیروهای ما تبدیل می‌شوند"
-gorsel: img/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin.jpg
-gorsel_alt: "Japonya Kara Kuvvetleri Öz Savunma Kuvvetleri'ne ait bir Tip-12 karadan gemiye füzenin fırlatılması"
-gorsel_kredi: "Japonya Birleşik Kurmay Başkanlığı, CC BY 4.0, Wikimedia Commons"
-gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:JGSDF_2nd_Artillery_Brigade_launch_a_Type_12_surface-to-ship_missile_during_Exercise_Talisman_Sabre_2025.jpg"
+gorsel: img/kategori/diplomasi.jpg
+gorsel_alt: "Farsçadan Diplomasi kategorisi kartı"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "USNI News — Japonya'nın Hokkaido'ya uzun menzilli hiper hızlı silah konuşlandırması (İngilizce, birincil kaynak, 10 Aralık 2026) | https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands ;; South China Morning Post — Japonya'nın karşı saldırı ve füze füzyonu planları (İngilizce) | https://scmp.com/news/asia/east-asia/article/3376683/japan-boosts-counterstrike-harder-intercept-missiles-hokkaido-base"
 ---

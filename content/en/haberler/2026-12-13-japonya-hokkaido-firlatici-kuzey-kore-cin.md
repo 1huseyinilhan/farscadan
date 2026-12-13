@@ -9,10 +9,9 @@ kaynak_adi: Donya-ye Eghtesad
 kaynak_yonelim: Economic daily (technocratic)
 kaynak_url: https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4314294-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%DA%98%D8%A7%D9%BE%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%AA%D9%87%D8%A7%D8%AC%D9%85%DB%8C-%D9%BE%DB%8C%D9%88%D9%86%DA%AF-%D9%8A%D8%A7%D9%86%D8%AC-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%DA%98%D8%A7%D9%BE%D9%86-%D8%A8%D9%87-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D9%8A%D8%B1%D9%88%D9%87%D8%A7%D9%8A-%D9%85%D8%A7-%D8%AA%D8%A8%D8%AF%D9%8A%D9%84-%D9%85%D9%8A-%D8%B4%D9%88%D9%86%D8%AF
 kaynak_baslik_fa: هشدار کره شمالی به ژاپن در پی استقرار تسلیحات تهاجمی/ پیونگ یانگ: پایگاه‌های نظامی ژاپن به اهداف نیروهای ما تبدیل می‌شوند
-gorsel: img/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin.jpg
-gorsel_alt: Launch of a Type-12 surface-to-ship missile by Japan Ground Self-Defense Force Artillery Brigade
-gorsel_kredi: Japan Joint Staff Office, CC BY 4.0, Wikimedia Commons
-gorsel_kredi_url: https://commons.wikimedia.org/wiki/File:JGSDF_2nd_Artillery_Brigade_launch_a_Type_12_surface-to-ship_missile_during_Exercise_Talisman_Sabre_2025.jpg
+gorsel: img/kategori/diplomasi.jpg
+gorsel_alt: Farscadan Diplomacy category card
+gorsel_kredi: Farscadan
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: USNI News — Japan's deployment of long-range hypersonic weapons to Hokkaido (English, primary source, December 10, 2026) | https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands ;; South China Morning Post — Japan's counterattack and missile fusion plans (English) | https://scmp.com/news/asia/east-asia/article/3376683/japan-boosts-counterstrike-harder-intercept-missiles-hokkaido-base
 ---

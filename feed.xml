@@ -5,8 +5,17 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 22:00:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Haftanın Çerçevesi (7-13 Aralık): İsrail&#x27;de güç devri gerginliği, çok cepheli güvenlik tedirginliği</title>
+    <link>https://farscadan.com/haber/2026-12-13-haftanin-cercevesi-7-13-aralik/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-13-haftanin-cercevesi-7-13-aralik/</guid>
+    <pubDate>Sun, 13 Dec 2026 22:00:00 +0300</pubDate>
+    <category>Analiz</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Farsça basında 7-13 Aralık: İsrail&#x27;de Netanyahu sonrası sokak gerginliği, Hürmüz&#x27;den İngiltere&#x27;ye güvenlik olayları ve İran&#x27;ın petrolsüz bütçesi. (Kaynak: Farsçadan)</description>
+  </item>
   <item>
     <title>Türkiye, F-35 yolunu açmak için S-400&#x27;lerini Endonezya&#x27;ya satıyor</title>
     <link>https://farscadan.com/haber/2026-12-13-turkiye-s400-endonezya-f35/</link>
@@ -177,15 +186,6 @@
     <category>Diplomasi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Telegraph&#x27;a göre Tahran, Londra&#x27;dan ABD ile arabuluculuk istedi; Katar, Pakistan ve BAE kanalları da devrede, ancak doğrudan görüşme planı yok. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Azerbaycan, bir İranlı vekilin sözlerine karşı İran maslahatgüzarını çağırdı</title>
-    <link>https://farscadan.com/haber/2026-12-05-azerbaycan-iran-maslahatguzari-cagirma/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-azerbaycan-iran-maslahatguzari-cagirma/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Azerbaycan Dışişleri, vekil Ali Hazerian&#x27;ın sözlerine protesto için İran maslahatgüzarı Alirıza Cabbari&#x27;yi Bakü&#x27;de çağırdı; Anadolu da haberi doğruladı. (Kaynak: Donya-ye Eqtesad)</description>
   </item>
 </channel>
 </rss>

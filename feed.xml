@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 13 Dec 2026 22:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sepah: 5 tanker Hürmüz&#x27;de mayına çarptı; CENTCOM iddiayı yalanladı</title>
+    <link>https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Devrim Muhafızları donanması, Hürmüz Boğazı&#x27;nda 5 tankerin deniz mayınına çarpıp yandığını açıkladı; CENTCOM boğazın mayından arındığını söyledi. (Kaynak: Khabaronline)</description>
+  </item>
+  <item>
+    <title>Karadeniz&#x27;de iki Türk şirketine ait gemiye İHA saldırısı: 3 denizci yaralı</title>
+    <link>https://farscadan.com/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Karadeniz&#x27;de Samsun açıklarında iki gemiye dokuz insansız hava aracıyla saldırı düzenlendi; 3 Azerbaycanlı denizci hafif yaralandı. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>İran ordusu, ABD&#x27;ye ait bir MQ-9 İHA&#x27;sını Hürmüz&#x27;ün doğusunda düşürdüğünü açıkladı</title>
+    <link>https://farscadan.com/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İran ordusu, hava sahası izlemesi sırasında bir ABD MQ-9 İHA&#x27;sını Hürmüz Boğazı&#x27;nın doğusunda hava savunma ağıyla düşürdüğünü duyurdu. (Kaynak: Donya-ye Eqtesad (ISNA&#x27;dan aktarma))</description>
+  </item>
+  <item>
+    <title>Bloomberg: Husi saldırıları Suudi Arabistan&#x27;ın yatırım hedeflerini tehdit ediyor</title>
+    <link>https://farscadan.com/haber/2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Bloomberg, neredeyse günlük Husi saldırılarının yatırımcı güvenini sarstığını ve şirketleri Körfez&#x27;deki rakip pazarlara yönelttiğini yazdı. (Kaynak: Ettelaat)</description>
+  </item>
+  <item>
+    <title>Rusya, İran ile ABD arasında arabuluculuk için yeniden hazır olduğunu açıkladı</title>
+    <link>https://farscadan.com/haber/2026-12-14-rusya-iran-abd-arabuluculuk/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-14-rusya-iran-abd-arabuluculuk/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Rusya Dışişleri Bakan Yardımcısı Alimov, iki ülke de isterse Moskova&#x27;nın arabuluculuk hizmeti sunmaya hazır olduğunu yineledi. (Kaynak: Hamshahri)</description>
+  </item>
   <item>
     <title>Haftanın Çerçevesi (7-13 Aralık): İsrail&#x27;de güç devri gerginliği, çok cepheli güvenlik tedirginliği</title>
     <link>https://farscadan.com/haber/2026-12-13-haftanin-cercevesi-7-13-aralik/</link>
@@ -141,51 +186,6 @@
     <category>Güvenlik</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Suudi öncülüğündeki koalisyonun Husilere &#x27;kararlı askeri yanıt&#x27; başlattığını duyurmasının ardından Husiler Riyad&#x27;ı hedef alacaklarını söyledi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Meclis&#x27;ten eleştiri: ekonomi bakanlığı ile Merkez Bankası&#x27;nın döviz politikaları çatışıyor</title>
-    <link>https://farscadan.com/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran&#x27;da milletvekilleri, ekonomi bakanlığı ile merkez bankası arasındaki &#x27;180 derece farklı&#x27; döviz politikalarını eleştirdi; dolar 294 bin tümene geldi. (Kaynak: Khabaronline)</description>
-  </item>
-  <item>
-    <title>ABD ordusu Fort Hood katliamının sorumlusunu jandarma müfrezesiyle infaz etti</title>
-    <link>https://farscadan.com/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Fort Hood saldırganı N.H., ABD ordusunun onlarca yıl sonraki ilk jandarma müfrezesi infazıyla idam edildi; Trump kararı &#x27;adalet&#x27; olarak nitelendirdi. (Kaynak: Hamshahri)</description>
-  </item>
-  <item>
-    <title>Hürmüz yakınında düşen ABD F-16&#x27;sı: Pentagon &#x27;İran füzesi&#x27; ihtimalini değerlendiriyor</title>
-    <link>https://farscadan.com/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>ABD&#x27;nin bir F-16&#x27;sı Hürmüz Boğazı yakınında düştü; Washington Post&#x27;a göre Pentagon İran füzesiyle vurulma ihtimalini araştırıyor. (Kaynak: Hamshahri)</description>
-  </item>
-  <item>
-    <title>Yılmaz: ABD&#x27;nin İran&#x27;a saldırısı İsrail&#x27;in tahrikiyle başladı</title>
-    <link>https://farscadan.com/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Türkiye Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, ABD&#x27;nin İran&#x27;a saldırısının İsrail&#x27;in tahrikiyle başladığını söyledi; Ankara savaşın bitmesini istiyor. (Kaynak: Khabaronline)</description>
-  </item>
-  <item>
-    <title>İran&#x27;ın arabuluculuk arayışı: Londra reddetti, Katar ve Pakistan devrede</title>
-    <link>https://farscadan.com/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Telegraph&#x27;a göre Tahran, Londra&#x27;dan ABD ile arabuluculuk istedi; Katar, Pakistan ve BAE kanalları da devrede, ancak doğrudan görüşme planı yok. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

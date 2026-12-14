@@ -5,8 +5,53 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 22:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sepah: Five tankers hit mines in Hormuz; CENTCOM denied it</title>
+    <link>https://farscadan.com/en/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Security</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Iran&#x27;s Revolutionary Guards naval forces claimed five tankers struck naval mines in the Strait of Hormuz; CENTCOM said the strait is mine-cleared. (Source: Khabaronline)</description>
+  </item>
+  <item>
+    <title>Black Sea attack on two Turkish-operated vessels: nine drones, three wounded</title>
+    <link>https://farscadan.com/en/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Turkey</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Two commercial vessels operated by Turkish companies were struck off Samsun by nine unmanned drones; three Azerbaijani sailors were lightly wounded. (Source: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Iran&#x27;s military says it brought down a U.S. MQ-9 drone east of Hormuz</title>
+    <link>https://farscadan.com/en/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Security</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Iran&#x27;s military announced that one of its air defense systems shot down a U.S. MQ-9 drone east of the Strait of Hormuz during routine airspace monitoring. (Source: Donya-ye Eqtesad (ISNA feed))</description>
+  </item>
+  <item>
+    <title>Bloomberg: Houthi attacks threaten Saudi Arabia&#x27;s investment ambitions</title>
+    <link>https://farscadan.com/en/haber/2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Economy</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Bloomberg reported that nearly daily Houthi attacks have shaken investor confidence and driven companies to rival Gulf markets instead. (Source: Ettelaat)</description>
+  </item>
+  <item>
+    <title>Russia reaffirmed readiness to mediate between Iran and U.S.</title>
+    <link>https://farscadan.com/en/haber/2026-12-14-rusya-iran-abd-arabuluculuk/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-14-rusya-iran-abd-arabuluculuk/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Diplomacy</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Russia&#x27;s Deputy Foreign Minister Alimov reiterated Moscow&#x27;s willingness to offer mediation services between Iran and the U.S., if both sides wish. (Source: Hamshahri)</description>
+  </item>
   <item>
     <title>Framework of the Week (Dec. 7-13): Power transition tensions in Israel, multi-theater security concerns</title>
     <link>https://farscadan.com/en/haber/2026-12-13-haftanin-cercevesi-7-13-aralik/</link>
@@ -141,51 +186,6 @@
     <category>Security</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Saudi-led coalition announced &#x27;decisive military response&#x27; against Houthis; they vowed to target Riyadh and said Saudi airspace would become unsafe. (Source: Iran International)</description>
-  </item>
-  <item>
-    <title>Parliament criticizes conflicting forex policies between Economy Ministry and Central Bank</title>
-    <link>https://farscadan.com/en/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-06-merkez-bankasi-ekonomi-bakanligi-doviz-ihtilafi/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Economy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Lawmakers criticized &#x27;180-degree different&#x27; forex policies between Economy Ministry and Central Bank; dollar reached 294,000 tumans. (Source: Khabaronline)</description>
-  </item>
-  <item>
-    <title>U.S. Army executes Fort Hood massacre perpetrator by firing squad</title>
-    <link>https://farscadan.com/en/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-06-fort-hood-nidal-hasan-infaz/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Society</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Former Army Major executed by firing squad for killing 13 at Fort Hood in 2009—the U.S. Army&#x27;s first execution in decades. Trump called it &#x27;justice.&#x27; (Source: Hamshahri)</description>
-  </item>
-  <item>
-    <title>US F-16 near Strait of Hormuz: Pentagon assesses Iranian missile possibility</title>
-    <link>https://farscadan.com/en/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-05-hurmuz-f16-dusurulmesi-pentagon-degerlendirmesi/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Security</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>A US F-16 crashed near Strait of Hormuz Friday; Pentagon is investigating possible Iranian air-defense missile strike per Washington Post. (Source: Hamshahri)</description>
-  </item>
-  <item>
-    <title>Yilmaz: US attack on Iran was triggered by Israel</title>
-    <link>https://farscadan.com/en/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-05-turkiye-cumhurbaskani-yardimcisi-israil-tahrik-iddiasi/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Turkey</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Turkish Vice President Cevdet Yilmaz stated that the US attack on Iran began with Israeli provocation; Ankara wants the conflict to end as soon as possible. (Source: Khabaronline)</description>
-  </item>
-  <item>
-    <title>Iran&#x27;s mediation search: London declines, Qatar and Pakistan engage</title>
-    <link>https://farscadan.com/en/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-05-iran-arabuluculuk-arayisi-londra-katar-pakistan/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Diplomacy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Per Telegraph, Tehran asked London to mediate with US; London declined. Qatar, Pakistan, and UAE channels active; no direct talks planned. (Source: Iran International)</description>
   </item>
 </channel>
 </rss>

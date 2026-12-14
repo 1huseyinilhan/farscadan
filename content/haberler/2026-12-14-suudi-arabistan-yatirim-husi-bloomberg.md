@@ -37,6 +37,7 @@ Bloomberg'in raporu, Suudi Arabistan'ın son yıllarda petrol dışı ekonomiye 
 
 **Arka plan:**
 - **Son haftalarda:** Husiler, Suudi Arabistan'ın Yemen'e yönelik saldırılarına karşılık olarak enerji altyapısı, havalimanları ve ticari merkezleri hedef alan saldırılarını yoğunlaştırdı.
+- **13 Aralık 2026:** [Yemen güçleri, Suudi Arabistan'daki petrol, gaz, liman ve mali hedeflere beş ayrı saldırı düzenlediğini açıkladı](../2026-12-13-yemen-husi-riyad-cidde-saldirisi/).
 - **13 Aralık 2026 (Çarşamba):** Bir Yemen İHA'sı Riyad'daki Kingdom Tower'ı vurdu, en az 13 kişi yaralandı.
 - **13 Aralık 2026 sonrası:** Riyad yönetimi, Muhammed bin Selman'ın Florida'daki G20 zirvesine katılmayacağını açıkladı.
 - **6 Aralık 2026:** [Suudi Arabistan ve Katar bir savunma anlaşması imzalamıştı](../2026-12-02-suudi-arabistan-katar-savunma-anlasmasi/); bu anlaşma bölgesel güvenlik kaygılarının bir parçası olarak okunuyor.

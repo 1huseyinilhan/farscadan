@@ -37,6 +37,7 @@ Both news reports are based on the same Bloomberg report; Ettelaat frames the in
 
 **Background:**
 - **In recent weeks:** The Houthis have intensified attacks targeting energy infrastructure, airports, and commercial centers in Saudi Arabia in response to Riyadh's military operations in Yemen.
+- **December 13, 2026:** [Yemeni forces announced five separate attacks on oil, gas, port, and financial targets in Saudi Arabia](../2026-12-13-yemen-husi-riyad-cidde-saldirisi/).
 - **December 13, 2026 (Wednesday):** A Yemeni drone struck Kingdom Tower in Riyadh, wounding at least 13 people.
 - **After December 13, 2026:** The Riyadh government announced that Crown Prince Muhammad bin Salman would not attend the G20 summit in Florida.
 - **December 6, 2026:** [Saudi Arabia and Qatar signed a defense agreement](../2026-12-02-suudi-arabistan-katar-savunma-anlasmasi/); this agreement is being read as part of regional security concerns.

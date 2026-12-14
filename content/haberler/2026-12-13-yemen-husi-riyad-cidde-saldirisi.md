@@ -38,6 +38,7 @@ South China Morning Post'un bildirdiğine göre Husiler kasım ayı sonunda da b
 - **30 Kasım 2026:** Husiler Cidde Limanı, gaz tesisleri ve askerî hedefleri kapsayan bir saldırı dalgası iddiasında bulundu (SCMP, The Defense Post).
 - **4 Aralık 2026:** [Yemen'in Riyad'a yönelik seyir füzesi saldırısı iddiası](../2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/) bildirildi.
 - **13 Aralık 2026:** Bugünkü beş operasyon iddiası; Saree bunu Suudi Arabistan'ın Yemen'deki sivil bölgelere yönelik saldırılarına yanıt olarak sundu.
+- **14 Aralık 2026:** [Bloomberg, bu saldırı dalgasının Suudi Arabistan'ın yatırım hedeflerini tehdit ettiğini yazdı](../2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/).
 
 **Kim kimdir / kavram:** Yahya Saree, Yemen'deki Husi hareketine bağlı silahlı kuvvetlerin sözcüsüdür ve bu tür saldırı iddialarını düzenli olarak açıklayan resmî ağızdır. "Gazko" (Suudi Gaz Şirketi), Riyad'a doğal gaz sağlayan devlet şirketidir. Doğu-Batı petrol boru hattı, Suudi Arabistan'ın doğu sahasındaki petrolünü Kızıldeniz kıyısındaki Yenbu limanına taşıyan stratejik bir hattır.
 

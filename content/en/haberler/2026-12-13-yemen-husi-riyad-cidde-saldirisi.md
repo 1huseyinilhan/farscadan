@@ -38,6 +38,7 @@ According to South China Morning Post, the Houthis also claimed in late November
 - **November 30, 2026:** Houthis claimed a wave of attacks covering Jeddah Port, gas facilities, and military targets (SCMP, The Defense Post).
 - **December 4, 2026:** [Yemen's alleged cruise missile strike on Riyadh](../2026-12-04-riyad-kruz-fuzesi-saldirisi-yemen/) was reported.
 - **December 13, 2026:** Today's five-operation claim; Saree framed it as response to Saudi attacks on civilian areas in Yemen.
+- **December 14, 2026:** [Bloomberg reported that this wave of attacks threatens Saudi Arabia's investment ambitions](../2026-12-14-suudi-arabistan-yatirim-husi-bloomberg/).
 
 **Key figures and concepts:** Yahya Saree is the spokesman for Houthi-linked armed forces in Yemen and the official mouthpiece through whom such attack claims are regularly announced. Gazko (Saudi Gas Company) is the state company that supplies natural gas to Riyadh. The East-West oil pipeline carries crude from Saudi Arabia's eastern fields to the Red Sea port of Yanbu.
 

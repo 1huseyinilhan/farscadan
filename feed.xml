@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Mon, 14 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Erdoğan G20&#x27;de Trump&#x27;la görüştü: F-35 anlaşmasına varıldığı açıklandı</title>
+    <link>https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Hamşehri&#x27;nin aktardığına göre Trump, Miami&#x27;deki G20 zirvesinde Erdoğan&#x27;la görüştü ve Türkiye&#x27;ye F-35 satışında anlaşmaya varıldığını açıkladı. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>G20 Miami zirvesi: Liderlerden nükleersiz İran ve Hürmüz&#x27;de deniz güvenliği çağrısı</title>
+    <link>https://farscadan.com/haber/2026-12-15-g20-miami-zirvesi-iran-hurmuz-ukrayna/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-g20-miami-zirvesi-iran-hurmuz-ukrayna/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Iran International&#x27;ın aktardığına göre G20 Miami zirvesinde dünya liderleri İran&#x27;ın nükleer silahsızlanmasını ve Hürmüz&#x27;de deniz güvenliğini istedi. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>AB, Sepah&#x27;ın &#x27;Şehid Kave&#x27; siber birimini yaptırım listesine aldı</title>
+    <link>https://farscadan.com/haber/2026-12-15-ab-sepah-sehid-kave-siber-yaptirim/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-ab-sepah-sehid-kave-siber-yaptirim/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Iran International&#x27;ın aktardığına göre AB, Fransa&#x27;daki süpermarket soğutucularına yönelik siber saldırı nedeniyle Sepah&#x27;ın 3 komutanını tahrim etti. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Irak, Türkiye&#x27;den elektrik alıyor ama İran gazına bağımlılığı sürüyor</title>
+    <link>https://farscadan.com/haber/2026-12-15-irak-turkiye-elektrik-iran-gaz-bagimliligi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-irak-turkiye-elektrik-iran-gaz-bagimliligi/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Iran International&#x27;ın aktardığına göre Irak, Türkiye&#x27;den elektrik ithalatını artırsa da santralleri hâlâ büyük ölçüde İran gazına bağımlı kalıyor. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Rezai: Hürmüz ablukasını kırma operasyonu başladı, Ayzenkot&#x27;a tehdit</title>
+    <link>https://farscadan.com/haber/2026-12-15-rezai-hurmuz-abluka-ayzenkot-tehdit/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-rezai-hurmuz-abluka-ayzenkot-tehdit/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Iran International&#x27;ın aktardığına göre Milli Güvenlik Konseyi Sekreteri Rezai, Hürmüz&#x27;deki deniz ablukasını kırma operasyonunun başladığını açıkladı. (Kaynak: Iran International)</description>
+  </item>
   <item>
     <title>Sepah: 5 tanker Hürmüz&#x27;de mayına çarptı; CENTCOM iddiayı yalanladı</title>
     <link>https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</link>
@@ -141,51 +186,6 @@
     <category>Ekonomi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Program ve Bütçe Örgütü yetkilisi Qasemi, 1406 bütçesinin petrol ihracatının millileştirilmesinden bu yana en zor bütçe olabileceğini söyledi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Milwaukee&#x27;de İslam merkezine silahlı saldırı: Ölü sayısı kaynaklara göre değişiyor</title>
-    <link>https://farscadan.com/haber/2026-12-12-milwaukee-islam-merkezi-saldirisi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-milwaukee-islam-merkezi-saldirisi/</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Toplum</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>ABD&#x27;nin Milwaukee kentinde bir İslam merkezine silahlı saldırı düzenlendi; kaynaklar ölü sayısı ve saldırganın durumunda çelişiyor. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Haftanın Çerçevesi (30 Kasım-6 Aralık): Hürmüz&#x27;de gizemli kayıplar, içeride rekor enflasyon</title>
-    <link>https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-haftanin-cercevesi-30-kasim-6-aralik/</guid>
-    <pubDate>Sun, 06 Dec 2026 22:00:00 +0300</pubDate>
-    <category>Analiz</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Farsça basında 30 Kasım-6 Aralık: Hürmüz&#x27;de düşen bir F-16&#x27;nın nedeni belirsizliğini korurken, enflasyon İkinci Dünya Savaşı&#x27;ndan beri en yüksek seviyeye çıktı. (Kaynak: Farsçadan)</description>
-  </item>
-  <item>
-    <title>Doha Forumu&#x27;nda Türkiye ve İran&#x27;ın da yer aldığı 6&#x27;lı dışişleri görüşmesi</title>
-    <link>https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-doha-forumu-turkiye-iran-disisleri/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Suudi Arabistan, İran, Katar, Pakistan, Türkiye ve Mısır dışişleri bakanları Doha Forumu&#x27;nda bölgesel gerginliği görüştü; Araghchi &#x27;askeri çözüm yok&#x27; dedi. (Kaynak: IRNA)</description>
-  </item>
-  <item>
-    <title>Hürmüz&#x27;de düşen F-16: Pentagon&#x27;un füze şüphesi yerini &#x27;dostane ateş&#x27; ihtimaline bırakıyor</title>
-    <link>https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-f16-dostanes-ates-arastirmasi/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Air &amp; Space Forces Magazine&#x27;e göre 4 Aralık&#x27;ta düşen ABD F-16&#x27;sı İran füzesiyle değil, başka bir ABD uçağının dostane ateşiyle vurulmuş olabilir. (Kaynak: Ettelaat)</description>
-  </item>
-  <item>
-    <title>Suudi saldırısına yanıt: Husiler Riyad&#x27;ı hedef alacaklarını açıkladı</title>
-    <link>https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-06-riyad-husi-tehdidi-yemen/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Suudi öncülüğündeki koalisyonun Husilere &#x27;kararlı askeri yanıt&#x27; başlattığını duyurmasının ardından Husiler Riyad&#x27;ı hedef alacaklarını söyledi. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

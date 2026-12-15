@@ -32,6 +32,11 @@
   <url><loc>https://farscadan.com/en/kategori/analiz/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/analiz/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/analiz/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/analiz/"/></url>
   <url><loc>https://farscadan.com/kategori/rehber/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/rehber/"/></url>
   <url><loc>https://farscadan.com/en/kategori/rehber/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/kategori/rehber/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/kategori/rehber/"/></url>
+  <url><loc>https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/haber/2026-12-15-g20-miami-zirvesi-iran-hurmuz-ukrayna/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/haber/2026-12-15-ab-sepah-sehid-kave-siber-yaptirim/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/haber/2026-12-15-irak-turkiye-elektrik-iran-gaz-bagimliligi/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/haber/2026-12-15-rezai-hurmuz-abluka-ayzenkot-tehdit/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-14-hurmuz-mayin-tanker-sepah-centcom/"/></url>
   <url><loc>https://farscadan.com/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-14-karadeniz-turk-gemi-iha-saldirisi/"/></url>
   <url><loc>https://farscadan.com/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://farscadan.com/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/"/><xhtml:link rel="alternate" hreflang="en" href="https://farscadan.com/en/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://farscadan.com/haber/2026-12-14-mq9-iha-dusurulmesi-hurmuz/"/></url>
@@ -760,6 +765,7 @@
   <url><loc>https://farscadan.com/konu/arabuluculuk/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/araghchi/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/aramco/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://farscadan.com/konu/avrupa-birligi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/axios/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://farscadan.com/konu/azerbaycan/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://farscadan.com/konu/bagdat/</loc><lastmod>2026-12-02</lastmod></url>
@@ -776,10 +782,11 @@
   <url><loc>https://farscadan.com/konu/deniz-ablukasi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://farscadan.com/konu/deniz-guvenligi/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://farscadan.com/konu/deniz-mayini/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://farscadan.com/konu/devrim-muhafizlari/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://farscadan.com/konu/devrim-muhafizlari/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/dey-ayi-protestolari/</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://farscadan.com/konu/diplomasi/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://farscadan.com/konu/dogal-gaz/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://farscadan.com/konu/dogalgaz/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/dolar/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/donald-trump/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://farscadan.com/konu/doviz/</loc><lastmod>2026-11-15</lastmod></url>
@@ -789,11 +796,13 @@
   <url><loc>https://farscadan.com/konu/enflasyon/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://farscadan.com/konu/ensarallah/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/erbil/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://farscadan.com/konu/erdogan/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://farscadan.com/konu/erdogan/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/f-16/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://farscadan.com/konu/fransa/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://farscadan.com/konu/f-35/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/konu/fransa/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/fugo/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://farscadan.com/konu/gadi-ayzenkot/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://farscadan.com/konu/g20/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/konu/gadi-ayzenkot/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/gelir-dilimi/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://farscadan.com/konu/gida-kuponu/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://farscadan.com/konu/golge-filo/</loc><lastmod>2026-11-09</lastmod></url>
@@ -802,7 +811,7 @@
   <url><loc>https://farscadan.com/konu/hava-saldirisi/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://farscadan.com/konu/hava-savunmasi/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/hurmuz/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://farscadan.com/konu/hurmuz-bogazi/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://farscadan.com/konu/hurmuz-bogazi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/hurmuzgan/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://farscadan.com/konu/husiler/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/iaea/</loc><lastmod>2026-11-20</lastmod></url>
@@ -811,8 +820,8 @@
   <url><loc>https://farscadan.com/konu/ilham-aliyev/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://farscadan.com/konu/ingiltere/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://farscadan.com/konu/insan-haklari/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://farscadan.com/konu/irak/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://farscadan.com/konu/iran/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://farscadan.com/konu/irak/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://farscadan.com/konu/iran/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/iran-abd-muzakereleri/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://farscadan.com/konu/iran-abd-savasi/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://farscadan.com/konu/iran-ekonomisi/</loc><lastmod>2026-11-27</lastmod></url>
@@ -868,14 +877,14 @@
   <url><loc>https://farscadan.com/konu/riyad/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://farscadan.com/konu/riyal/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://farscadan.com/konu/rusya/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://farscadan.com/konu/s-400/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://farscadan.com/konu/s-400/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/saglik-bakanligi/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://farscadan.com/konu/sahte-icki/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://farscadan.com/konu/savunma-sanayii/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://farscadan.com/konu/scott-bessent/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://farscadan.com/konu/sepah/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://farscadan.com/konu/si-cinping/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://farscadan.com/konu/siber-saldiri/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://farscadan.com/konu/siber-saldiri/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/siyasi-mahkumlar/</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://farscadan.com/konu/snapback/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://farscadan.com/konu/sosyal-yardim/</loc><lastmod>2026-10-30</lastmod></url>
@@ -883,14 +892,14 @@
   <url><loc>https://farscadan.com/konu/suudi-arabistan/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://farscadan.com/konu/tahran/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://farscadan.com/konu/tanker/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://farscadan.com/konu/trump/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://farscadan.com/konu/trump/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/tumen/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://farscadan.com/konu/turkiye/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://farscadan.com/konu/turkiye/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/ukmto/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://farscadan.com/konu/umman/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://farscadan.com/konu/uzmanlar-meclisi/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://farscadan.com/konu/vladimir-putin/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://farscadan.com/konu/yaptirim/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://farscadan.com/konu/yaptirim/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/yaptirimlar/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://farscadan.com/konu/yemen/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://farscadan.com/en/konu/abbas-araghchi/</loc><lastmod>2026-12-12</lastmod></url>

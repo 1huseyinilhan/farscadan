@@ -30,6 +30,8 @@ Iran International'ın haberine göre Irak'ın bir diğer bağımlılık azaltma
 - **Mart 2025:** Irak hükümeti danışmanı Farhad Alaaldeen, ülke elektriğinin yüzde 43'ünün İran gazıyla üretildiğini açıkladı.
 - **Haziran 2025:** Türkiye-Irak elektrik hattı ilk kez 600 megavat kapasiteyle devreye girdi.
 - **Kasım 2025:** Irak-Türkiye su anlaşması, Irak'ın Türkiye'ye sattığı petrolden elde edilen gelirin Türk şirketlerinin yürüttüğü su altyapısı projelerine aktarılmasını öngören bir mekanizma oluşturdu.
+- **9 Ekim 2026:** [Çinli bağımsız rafineriler İran petrolündeki azalmayı Irak hamına yönelerek karşıladı](../2026-10-09-cin-irak-petrol-iran-yaptirimlari/); bu da Irak'ın bölgesel enerji dengelerindeki rolünün yalnızca elektrik ithalatıyla sınırlı olmadığını gösteriyor.
+- **25 Kasım 2026:** [Bağdat, Kürdistan Bölgesi'ndeki petrol sahalarının yönetimini merkeze bağladı](../2026-11-25-bagdat-erbil-petrol-gerginligi/); Erbil bu kararı "kabul edilemez" buldu.
 - **2 Aralık 2026:** Irak, üç yıla yakın gecikmenin ardından "Nahr bin Ömer" gaz projesinin inşasına başladı.
 - **8 Aralık 2026:** Al-Taqa, İran'ın Irak'a gaz ihracatının önceden uyarılmaksızın sıfıra düştüğünü bildirdi.
 - **12 Aralık 2026:** Irak Elektrik Bakanlığı, Türkiye hattından 600 megavat elektrik aktarıldığını duyurdu.

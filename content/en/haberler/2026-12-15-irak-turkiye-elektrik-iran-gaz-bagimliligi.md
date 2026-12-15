@@ -30,6 +30,8 @@ Iran's influence over Iraq stems largely from its position as the fuel supplier 
 - **March 2025:** An Iraqi government advisor announced that 43 percent of the country's electricity was being produced using Iranian gas.
 - **June 2025:** The Turkey-Iraq power line went online for the first time with a capacity of 600 megawatts.
 - **November 2025:** The Iraq-Turkey water agreement established a mechanism for revenues from oil sales to Iraq to flow into water infrastructure projects run by Turkish companies.
+- **October 9, 2026:** [Chinese independent refineries offset the drop in Iranian oil by turning to Iraqi crude](../2026-10-09-cin-irak-petrol-iran-yaptirimlari/), showing Iraq's regional energy role extends beyond electricity imports.
+- **November 25, 2026:** [Baghdad brought oil fields in the Kurdistan Region under central control](../2026-11-25-bagdat-erbil-petrol-gerginligi/); Erbil called the move "unacceptable."
 - **December 2, 2026:** Iraq began construction on the "Nahr bin Umar" gas project after a delay of nearly three years.
 - **December 8, 2026:** Al-Taqa reported that Iran's gas exports to Iraq had dropped to zero without warning.
 - **December 12, 2026:** The Iraqi Ministry of Electricity announced that 600 megawatts of electricity was being transferred through the Turkish line.

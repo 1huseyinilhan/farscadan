@@ -37,9 +37,10 @@ While both sources rely on the same summit, IRNA's fragmented news flow does not
 **Background:**
 - **March 9, 2026 (Esfand 1404):** The maritime security crisis caused by Iran's blockade of the Strait of Hormuz has been at the center of regional and global diplomacy since that date.
 - **October 30, 2026:** G20 foreign ministers' meeting in Atlanta discussed how the Iran war shapes the energy security agenda (The National).
+- **December 4, 2026:** [The UN Security Council's maritime security session accused Iran of blockading the Strait of Hormuz](../2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/); China called for a ceasefire.
 - **December 14-15, 2026:** The G20 leaders' summit under U.S. presidency convened in Miami; the summit concludes the U.S. presidency of the G20 for 2026.
 
-**Who is who / concepts:** G20 (Group of Twenty), a forum bringing together the world's major economies and governed by rotating presidencies; the United States holds the 2026 presidency.
+**Who is who / concepts:** G20 (Group of Twenty), a forum bringing together the world's major economies and governed by rotating presidencies; the United States holds the 2026 presidency. For more on the history of the Strait of Hormuz and its role in energy security, see the [guide to the Strait of Hormuz and energy security](../2026-11-27-rehber-hurmuz-bogazi-enerji-guvenligi/).
 
 **By the numbers:** According to information Macron provided at the summit, approximately 20 percent of global oil and gas shipments pass through the Strait of Hormuz, and approximately 20 percent of global wheat exports pass through the Black Sea (Iran International's report of Macron's speech, December 14, 2026).
 

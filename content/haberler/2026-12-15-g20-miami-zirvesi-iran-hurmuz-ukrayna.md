@@ -37,9 +37,10 @@ Iran International'ın haberine göre zirvede Ukrayna savaşına da geniş yer a
 **Arka plan:**
 - **9 Mart 2026 (esfend 1404):** Hürmüz Boğazı'nın İran tarafından abluka altına alınmasıyla başlayan deniz güvenliği krizi, o tarihten bu yana bölgesel ve küresel diplomasinin merkezinde yer alıyor.
 - **30 Ekim 2026:** G20 dışişleri bakanları Atlanta'daki toplantısında İran savaşının enerji güvenliği gündemini belirlediğini tartıştı (The National).
+- **4 Aralık 2026:** [BM Güvenlik Konseyi'nin deniz güvenliği oturumunda İran, Hürmüz'ü ablukaya almakla suçlandı](../2026-12-04-hurmuz-ablukasi-bm-guvenlik-konseyi-cin-ateskes/); Çin ateşkes çağrısı yaptı.
 - **14-15 Aralık 2026:** ABD'nin dönem başkanlığındaki G20 liderler zirvesi Miami'de toplandı; zirve ABD'nin 2026 G20 dönem başkanlığını sonlandırıyor.
 
-**Kim kimdir / kavram:** G20 (Group of Twenty — Yirmiler Grubu), dünyanın büyük ekonomilerini bir araya getiren ve dönüşümlü başkanlıkla yönetilen bir forumdur; 2026 dönem başkanlığını ABD yürütüyor.
+**Kim kimdir / kavram:** G20 (Group of Twenty — Yirmiler Grubu), dünyanın büyük ekonomilerini bir araya getiren ve dönüşümlü başkanlıkla yönetilen bir forumdur; 2026 dönem başkanlığını ABD yürütüyor. Hürmüz Boğazı'nın tarihi ve enerji güvenliğindeki rolü hakkında ayrıntılı bilgi için [Hürmüz Boğazı ve enerji güvenliği rehberine](../2026-11-27-rehber-hurmuz-bogazi-enerji-guvenligi/) bakılabilir.
 
 **Rakamlarla:** Macron'un zirvede verdiği bilgiye göre dünya petrol ve gaz taşımacılığının yaklaşık yüzde 20'si Hürmüz Boğazı'ndan, dünya buğday ihracatının yaklaşık yüzde 20'si de Karadeniz'den geçiyor (Iran International'ın aktardığı Macron konuşması, 14 Aralık 2026).
 

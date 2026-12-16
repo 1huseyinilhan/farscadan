@@ -36,8 +36,8 @@ According to Iran International, point inflation nationwide reached 91 percent i
 
 **Background:**
 - **1401–1404:** Civil service salary increases (18–20 percent band) consistently trailed inflation (33–51 percent band).
-- **1405 (this year):** As inflation climbed to roughly 80 percent, salaries received about a 40 percent raise.
-- **23 Azar 1405 (December 14, 2026):** In an extraordinary cabinet meeting, the general outlines of the 1406 budget and the 60 percent civil service salary increase were approved.
+- **1405 (this year):** As inflation climbed to roughly 80 percent, salaries received about a 40 percent raise; parliament had already [warned that a proposed 35 percent increase would fall short of inflation](../2026-11-10-iran-meclis-maas-artisi-enflasyon/).
+- **23 Azar 1405 (December 14, 2026):** In an extraordinary cabinet meeting, the general outlines of the [1406 budget, prepared without oil revenue](../2026-12-12-iran-butce-sifir-petrol-geliri/), and the 60 percent civil service salary increase were approved.
 
 **Who and what:** *Point inflation* (tevarrom-i noktei), a measure of one month's price level compared year-over-year (the percentage increase in the same month the previous year). It differs from annual average inflation and shows instantaneous price pressure.
 

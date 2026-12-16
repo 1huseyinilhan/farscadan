@@ -9,10 +9,9 @@ kaynak_adi: "IRNA"
 kaynak_yonelim: "Devlet ajansı (hükümet)"
 kaynak_url: "https://www.irna.ir/news/86351163/%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D9%86%D8%AD%D9%84%D8%A7%D9%84-%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%A2%D9%86%D9%87%D8%A7-%D8%AF%D8%B1"
 kaynak_baslik_fa: "نخست وزیر عراق دستور انحلال گردان‌های کتائب حزب‌الله و ادغام در حشد الشعبی را صادر کرد"
-gorsel: img/2026-12-16-irak-kataib-hizbullah-fesih-hasdi-sabi.jpg
-gorsel_alt: "Bağdat'taki Yeşil Bölge'nin (Green Zone) genel görünümü"
-gorsel_kredi: "MohammadHuzam, CC BY-SA 4.0, Wikimedia Commons"
-gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:View_on_Green_zone,_Baghdad.jpg"
+gorsel: img/kategori/guvenlik.jpg
+gorsel_alt: "Farsçadan Güvenlik kategorisi kartı"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "Iran International (Muhalif, yurt dışı; Reuters'a atfen) | https://www.iranintl.com/202612151854"
 ---

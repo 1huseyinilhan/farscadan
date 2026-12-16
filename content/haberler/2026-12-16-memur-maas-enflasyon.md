@@ -36,8 +36,8 @@ Gazetenin tarihsel karşılaştırmasına göre, son yıllarda memur maaş artı
 
 **Arka plan:**
 - **1401-1404:** Memur maaş artışları (yüzde 18-20 bandı) enflasyonun (yüzde 33-51 bandı) sürekli altında kaldı.
-- **1405 (bu yıl):** Enflasyon yaklaşık yüzde 80'e çıkarken maaşlara yaklaşık yüzde 40 zam yapıldı.
-- **23 Azer 1405 (14 Aralık 2026):** Olağanüstü kabine toplantısında 1406 bütçesinin genel hatları ve yüzde 60'lık memur maaş artışı onaylandı.
+- **1405 (bu yıl):** Enflasyon yaklaşık yüzde 80'e çıkarken maaşlara yaklaşık yüzde 40 zam yapıldı; Meclis o dönem de [yüzde 35'lik bir artış önerisinin enflasyon karşısında yetersiz kalacağı uyarısında bulunmuştu](../2026-11-10-iran-meclis-maas-artisi-enflasyon/).
+- **23 Azer 1405 (14 Aralık 2026):** Olağanüstü kabine toplantısında, [petrol gelirsiz hazırlanan 1406 bütçesinin](../2026-12-12-iran-butce-sifir-petrol-geliri/) genel hatları ve yüzde 60'lık memur maaş artışı onaylandı.
 
 **Kim kimdir / kavram:** *Nokta enflasyon* (tevarrom-i noktei), bir ayın fiyat düzeyinin bir önceki yılın aynı ayına göre yüzde artışını ölçer ve yıllık ortalama enflasyondan farklı, anlık fiyat baskısını gösteren bir göstergedir.
 

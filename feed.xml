@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Trump&#x27;a Türkiye-İran gaz anlaşması soruldu: &#x27;Erdoğan kendi ülkesini yönetsin&#x27;</title>
+    <link>https://farscadan.com/haber/2026-12-16-erdogan-trump-iran-gaz-g20/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-16-erdogan-trump-iran-gaz-g20/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Hamşehri&#x27;nin aktardığına göre G20&#x27;de bir gazeteci Trump&#x27;a Türkiye&#x27;nin İran&#x27;la gaz anlaşmasını sordu; Trump &#x27;Erdoğan ülkesini yönetsin&#x27; dedi. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Irak Başbakanı, Kataib Hizbullah&#x27;a bağlı 3 tugayın feshini emretti</title>
+    <link>https://farscadan.com/haber/2026-12-16-irak-kataib-hizbullah-fesih-hasdi-sabi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-16-irak-kataib-hizbullah-fesih-hasdi-sabi/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Irak Başbakanı el-Zeydi, Kataib Hizbullah&#x27;a bağlı 3 tugayın feshini ve Haşdi Şabi&#x27;ye entegrasyonunu emretti; üyelere 72 saat süre tanındı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>Hükümet memur maaşına yüzde 60 zam yaptı; nokta enflasyon yüzde 91&#x27;e çıktı</title>
+    <link>https://farscadan.com/haber/2026-12-16-memur-maas-enflasyon/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-16-memur-maas-enflasyon/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Donya-ye Eqtesad&#x27;ın aktardığına göre hükümet 1406 yılı için memur maaşına yüzde 60 zam onayladı; nokta enflasyon ise yüzde 91&#x27;e ulaştı. (Kaynak: Donya-ye Eqtesad)</description>
+  </item>
+  <item>
+    <title>Tahran Belediyesi siber saldırı sonrası çevrimiçi hizmetleri durdurdu</title>
+    <link>https://farscadan.com/haber/2026-12-16-tahran-belediyesi-siber-saldiri/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-16-tahran-belediyesi-siber-saldiri/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Tahran Belediyesi&#x27;ne bağlı bir siteye yapılan siber saldırı sonrası kent yönetiminin çevrimiçi hizmetlerine erişim geçici olarak durduruldu. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Lübnan&#x27;da Hizbullah yanlısı protestolar 15. gününde sürüyor</title>
+    <link>https://farscadan.com/haber/2026-12-16-lubnan-hizbullah-protesto-devlet-krizi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-16-lubnan-hizbullah-protesto-devlet-krizi/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Beyrut&#x27;ta 15 gündür süren Hizbullah yanlısı protestoda Cumhurbaşkanı Aoun, ülkenin devlet kurmak ya da çökmek arasında kaldığını söyledi. (Kaynak: IRNA)</description>
+  </item>
   <item>
     <title>Erdoğan G20&#x27;de Trump&#x27;la görüştü: F-35 anlaşmasına varıldığı açıklandı</title>
     <link>https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</link>
@@ -141,51 +186,6 @@
     <category>Güvenlik</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Sunday Times&#x27;a göre İngiltere Atom Enerjisi Kurumu siber saldırıya uğradı; bir İran milletvekili ülkesinin siber saldırılardaki rolünü açıkça kabul etti. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Japonya&#x27;nın Hokkaido&#x27;ya füze yerleştirmesine Kuzey Kore&#x27;den hedef tehdidi</title>
-    <link>https://farscadan.com/haber/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-13-japonya-hokkaido-firlatici-kuzey-kore-cin/</guid>
-    <pubDate>Sun, 13 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Japonya&#x27;nın Hokkaido&#x27;ya konuşlandırdığı uzun menzilli füze sistemine Kuzey Kore hedef tehdidiyle, Çin ise sert bir uyarıyla karşılık verdi. (Kaynak: Donya-ye Eghtesad)</description>
-  </item>
-  <item>
-    <title>Fidan: Orta Doğu&#x27;da kalıcı barış yalnızca Filistin devletiyle mümkün</title>
-    <link>https://farscadan.com/haber/2026-12-12-turkiye-fidan-filistin-devleti/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-turkiye-fidan-filistin-devleti/</guid>
-    <pubDate>Sat, 12 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Dışişleri Bakanı Fidan, İstanbul&#x27;da kalıcı barışın yalnızca başkenti Doğu Kudüs olan bağımsız bir Filistin devletiyle mümkün olacağını söyledi. (Kaynak: Ettelaat)</description>
-  </item>
-  <item>
-    <title>Araghchi&#x27;den Bessent&#x27;a sert yanıt: &#x27;Hor bir adamın çaresizliği&#x27;</title>
-    <link>https://farscadan.com/haber/2026-12-12-araghchi-bessent-yaptirim-polemigi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-araghchi-bessent-yaptirim-polemigi/</guid>
-    <pubDate>Sat, 12 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Dışişleri Bakanı Araghchi, ABD Hazine Bakanı Bessent&#x27;ın yaptırım söylemine X üzerinden sert yanıt verdi; Farsça basın ifadeyi farklı başlıklarla aktardı. (Kaynak: IRNA)</description>
-  </item>
-  <item>
-    <title>UKMTO: Hürmüz Boğazı&#x27;nda bir petrol tankerine mermi isabet etti</title>
-    <link>https://farscadan.com/haber/2026-12-12-hurmuz-tanker-mermi-ukmto/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-hurmuz-tanker-mermi-ukmto/</guid>
-    <pubDate>Sat, 12 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Britanya Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı&#x27;nda Umman kıyılarına yakın bir tankerin kimliği belirsiz bir cisimle vurulduğunu bildirdi. (Kaynak: ISNA)</description>
-  </item>
-  <item>
-    <title>İran, petrol gelirsiz bütçeye hazırlanıyor: &#x27;1951&#x27;den bu yana en zor yıl&#x27;</title>
-    <link>https://farscadan.com/haber/2026-12-12-iran-butce-sifir-petrol-geliri/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-12-iran-butce-sifir-petrol-geliri/</guid>
-    <pubDate>Sat, 12 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Program ve Bütçe Örgütü yetkilisi Qasemi, 1406 bütçesinin petrol ihracatının millileştirilmesinden bu yana en zor bütçe olabileceğini söyledi. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

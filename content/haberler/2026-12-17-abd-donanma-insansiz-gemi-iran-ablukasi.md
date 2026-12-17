@@ -30,6 +30,7 @@ Donanma Operasyonları Komutanı Amiral Daryl Caudle de aynı forumda deniz ablu
 - **13 Temmuz 2026:** ABD Merkez Kuvvetler Komutanlığı (CENTCOM), Bender Abbas'taki bir deniz üssüne yönelik vuruşta "Corsair" tipi insansız deniz araçlarını ilk kez çatışma ortamında kullandığını açıkladı; bu, ABD'nin insansız yüzey gemilerini savaşta kullandığı ilk doğrulanmış örnek oldu.
 - **7 Mehr 1405 (29 Eylül 2026):** ABD Donanması, 30 insansız yüzey gemisi için ilk siparişini üç üretici şirkete verdi.
 - **26 Aban 1405 (17 Kasım 2026):** Demokrat Senatör Elizabeth Warren, bağımsız tahminlere dayanarak ablukanın günlük maliyetini 32,5 milyon dolar (aylık yaklaşık 1 milyar dolar) olarak açıkladı.
+- **2 Aralık 2026:** CENTCOM Sözcüsü Hawkins, [deniz ablukasının İran'ı o tarihe kadar 33 milyar dolardan fazla petrol gelirinden mahrum ettiğini](../2026-12-02-hurmuz-centcom-33-milyar-dolar/) açıklamıştı.
 
 **Kim kimdir / kavram:** Hung Cao, ABD Donanması'nın göreve vekâleten başlayıp adaylığı Senato'ya sunulan bakanıdır. Daryl Caudle, ABD Donanması'nın en üst düzey üniformalı komutanı olan Donanma Operasyonları Komutanı'dır (Chief of Naval Operations). "İnsansız yüzey gemisi" (USV), mürettebatsız seyreden ve devriye, izleme veya nakliye gibi görevlerde kullanılan deniz aracı türünü ifade eder. "Corsair", ABD Donanması'nın Görev Gücü 59 (Task Force 59) bünyesinde Basra Körfezi ve çevresinde test ettiği, Temmuz 2026'da ilk kez çatışmada kullanılan insansız deniz aracı modelinin adıdır.
 

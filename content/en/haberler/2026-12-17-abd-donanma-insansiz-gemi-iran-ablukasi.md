@@ -28,6 +28,7 @@ According to a report published by The War Zone on December 6, Cao stated in a s
 - **July 13, 2026:** U.S. Central Command (CENTCOM) announced it had used "Corsair" unmanned surface vessels in combat operations near a naval base in Bandar Abbas for the first time, marking the first confirmed example of the U.S. using unmanned surface ships in warfare.
 - **September 29, 2026:** The U.S. Navy placed its first order for 30 unmanned surface vessels with three manufacturers.
 - **November 17, 2026:** Democratic Senator Elizabeth Warren disclosed the daily cost of the blockade as $32.5 million (roughly $1 billion monthly) based on independent estimates.
+- **December 2, 2026:** CENTCOM spokesman Hawkins announced that [the naval blockade had deprived Iran of more than $33 billion in oil revenue](../2026-12-02-hurmuz-centcom-33-milyar-dolar/) to date.
 
 **Who is who / concepts:** Hung Cao is the U.S. Navy Secretary serving in an acting capacity with his nomination pending Senate confirmation. Daryl Caudle is the Chief of Naval Operations, the highest-ranking uniformed commander of the U.S. Navy. "Unmanned surface vessel" (USV) refers to a type of crewless ship used for patrol, surveillance, or transport missions. "Corsair" is the name of the unmanned surface vessel model the U.S. Navy tested in the Persian Gulf and surrounding areas within Task Force 59 and first used in combat in July 2026.
 

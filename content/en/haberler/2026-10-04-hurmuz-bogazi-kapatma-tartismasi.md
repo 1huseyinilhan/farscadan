@@ -1,10 +1,10 @@
 ---
 baslik: "What does closing the Strait of Hormuz gain Iran? Contradictory calculations in Tehran press"
 seo_baslik: "Does closing the Strait of Hormuz benefit Iran?"
-ozet: "Tehran newspapers debate whether closing the Strait of Hormuz benefits or harms Iran long-term; oil prices rose above $100."
+ozet: "Tehran newspapers debate whether closing the Strait of Hormuz benefits or harms Iran long-term; oil reaches $103."
 tarih: 2026-10-04T08:50:00+03:00
 kategori: Güvenlik
-etiketler: Strait of Hormuz, oil price, Kayhan, Khabaronline, energy security
+etiketler: Strait of Hormuz, oil prices, Kayhan, Khabaronline, energy security
 kaynak_adi: Khabaronline
 kaynak_yonelim: Moderate conservative (Larijani circle)
 kaynak_url: https://www.khabaronline.ir/news/2283245/%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B5%D9%88%D9%84%DA%AF%D8%B1%D8%A7-%D8%A8%D8%B3%D8%AA%D9%86-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D8%AA-%D8%B7%D9%88%D9%84%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D9%86%D9%81%D8%B9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86

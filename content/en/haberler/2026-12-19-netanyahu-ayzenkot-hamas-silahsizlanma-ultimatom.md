@@ -34,7 +34,7 @@ According to Channel 12 sources cited by IRNA, Eisenkot and Liberman set a four-
 
 **Background:**
 - **December 10, 2026:** Gadi Eisenkot became Israeli Prime Minister following a no-confidence vote in Knesset; Netanyahu's government ended.
-- **December 12, 2026:** Netanyahu supporters held a rally in Tel Aviv against the new government; the Ayalon highway was closed for hours and clashes with police occurred.
+- **December 12, 2026:** [Netanyahu supporters held a rally in Tel Aviv against the new government](../2026-12-13-israil-netanyahu-ayzenkot-protesto/); the Ayalon highway was closed for hours and clashes with police occurred.
 - **December 14, 2026:** In his first cabinet meeting, Eisenkot reiterated his pledge to "dismantle" Hamas within 18 months.
 - **December 18, 2026:** Netanyahu called for another rally; IRNA covered his call and the Eisenkot-Liberman ultimatum.
 - International analysts note that disagreement between Eisenkot and Netanyahu extends beyond domestic politics: some observers suggest Eisenkot may favor a more cautious diplomatic line toward Iran, while Netanyahu has advocated both before and after elections for renewed conflict with Iran.

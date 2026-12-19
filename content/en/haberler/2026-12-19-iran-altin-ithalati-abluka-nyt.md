@@ -37,6 +37,6 @@ These claims rest on a New York Times article that Farsçadan cannot independent
 
 **Turkey dimension:** According to Hamshahri's account, most of Iran's incoming gold came through Turkey. This aligns independently with the U.S. Treasury Department's investigation, which on September 4, 2026, sanctioned Golden Global Investment Bank (Turkey-based) for mediating Iran's conversion of Chinese oil revenue into Turkish-based cash and gold. U.S. Ambassador to Ankara Tom Barrack stated that this step should not be read as a blanket judgment of Turkey's financial system.
 
-**What comes next:** U.S. Treasury announced that new sanctions under "Operation Economic Outcast" could be announced weekly; gold and commodity trade are listed as priority targets of this campaign.
+**What comes next:** U.S. Treasury announced that new sanctions under "Operation Economic Outcast" could be announced weekly; gold and commodity trade are listed as priority targets of this campaign. Indeed, the same day [the U.S. sanctioned four Turkish companies and one Turkish national under the same campaign over alleged support for Iran's petrochemical trade](../2026-12-19-abd-yaptirimlari-turkiye-hindistan-pakistan/).
 
 *For information only; not investment advice.*

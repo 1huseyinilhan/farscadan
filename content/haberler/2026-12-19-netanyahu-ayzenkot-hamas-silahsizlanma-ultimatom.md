@@ -34,7 +34,7 @@ Kanal 12 kaynaklı iddiaya göre Ayzenkot ve Liberman, Hamas'ın silahsızlanmas
 
 **Arka plan:**
 - **10 Aralık 2026:** Gadi Ayzenkot, Knesset'teki güvensizlik oylamasının ardından İsrail başbakanlığına başladı; Netanyahu'nun hükümeti sona erdi.
-- **12 Aralık 2026:** Netanyahu destekçileri Tel Aviv'de yeni hükümete karşı gösteri düzenledi; Eyalon otoyolu saatlerce trafiğe kapandı ve polisle çatışmalar yaşandı.
+- **12 Aralık 2026:** [Netanyahu destekçileri Tel Aviv'de yeni hükümete karşı gösteri düzenledi](../2026-12-13-israil-netanyahu-ayzenkot-protesto/); Eyalon otoyolu saatlerce trafiğe kapandı ve polisle çatışmalar yaşandı.
 - **14 Aralık 2026:** Ayzenkot ilk kabine toplantısında Hamas'ı "18 ay içinde dağıtma" sözünü yineledi.
 - **18 Aralık 2026:** Netanyahu yeni bir gösteri çağrısı yaptı; IRNA bu çağrıyı ve Ayzenkot-Liberman'ın silahsızlanma ültimatomunu aktardı.
 - Uluslararası basına göre Ayzenkot ile Netanyahu arasındaki görüş ayrılığı yalnızca iç politikayla sınırlı değil: analistler, Ayzenkot'un İran'a karşı Netanyahu'dan daha temkinli bir diplomatik çizgiye açık olabileceğini, buna karşın Netanyahu'nun seçim öncesi ve sonrasında İran'la savaşın yeniden başlatılmasını savunduğunu aktarıyor.

@@ -37,6 +37,6 @@ Bu iddialar, Farsçadan'ın bağımsız olarak doğrulayabildiği bir New York T
 
 **Türkiye boyutu:** Hamshahri'nin aktardığı iddiaya göre İran'a giren altının "çoğu" Türkiye üzerinden geldi. Bu iddia, ABD Hazine Bakanlığı'nın bağımsız olarak yürüttüğü ve 4 Eylül 2026'da açıkladığı soruşturmayla örtüşüyor: Hazine, Türkiye merkezli Golden Global Yatırım Bankası'nı, İran'ın Çin'den gelen petrol gelirini Türkiye üzerinden nakit ve altına çevirmesine aracılık ettiği gerekçesiyle yaptırım listesine aldı. ABD'nin Ankara Büyükelçisi Tom Barrack, bu adımın Türkiye'nin finans sistemine yönelik genel bir yargı olarak okunmaması gerektiğini söyledi.
 
-**Sırada ne var:** ABD Hazine Bakanlığı, "Operation Economic Outcast" kapsamında yeni yaptırımların haftalık olarak açıklanabileceğini duyurmuştu; altın ve emtia ticareti bu kampanyanın öncelikli hedefleri arasında sayılıyor.
+**Sırada ne var:** ABD Hazine Bakanlığı, "Operation Economic Outcast" kapsamında yeni yaptırımların haftalık olarak açıklanabileceğini duyurmuştu; altın ve emtia ticareti bu kampanyanın öncelikli hedefleri arasında sayılıyor. Nitekim aynı gün [ABD, aynı kampanya kapsamında dört Türk şirketini ve bir Türk vatandaşını petrokimya ticaretine yardım gerekçesiyle yaptırım listesine aldı](../2026-12-19-abd-yaptirimlari-turkiye-hindistan-pakistan/).
 
 *Bu haber bilgilendirme amaçlıdır; yatırım tavsiyesi değildir.*

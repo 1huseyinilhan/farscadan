@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Fri, 18 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>ABD&#x27;nin yeni İran yaptırımları listesinde 4 Türk şirketi ve 1 Türk vatandaşı</title>
+    <link>https://farscadan.com/haber/2026-12-19-abd-yaptirimlari-turkiye-hindistan-pakistan/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-abd-yaptirimlari-turkiye-hindistan-pakistan/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD Hazinesi, İran petrol ticaretine yardım gerekçesiyle 7 ülkede 12 şirket ve 4 kişiyi yaptırım listesine aldı; bunların dördü Türk şirketi. (Kaynak: Donya-e-Eqtesad)</description>
+  </item>
+  <item>
+    <title>Ayzenkot-Liberman Hamas&#x27;a silahsızlanma için 4 ay süre verdi</title>
+    <link>https://farscadan.com/haber/2026-12-19-netanyahu-ayzenkot-hamas-silahsizlanma-ultimatom/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-netanyahu-ayzenkot-hamas-silahsizlanma-ultimatom/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İsrail&#x27;de Ayzenkot-Liberman Hamas&#x27;ın silahsızlanması için 4 aylık süre belirlerken, Netanyahu taraftarlarını yeni gösteriye çağırdı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>Ordu: Hürmüz&#x27;de bir gecede iki tanker daha mayına çarptı</title>
+    <link>https://farscadan.com/haber/2026-12-19-hurmuz-ikinci-tanker-yangini-mayin/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-hurmuz-ikinci-tanker-yangini-mayin/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İran Ordusu donanması, Hürmüz&#x27;ün doğusunda bir gecede iki &#x27;ihlalci&#x27; tankerin mayına çarparak alev aldığını açıkladı; UKMTO olayı henüz doğrulamadı. (Kaynak: Hamshahri)</description>
+  </item>
+  <item>
+    <title>Zirkuh&#x27;ta cuma namazına silahlı saldırı: 4 ölü, yargı soruşturması başladı</title>
+    <link>https://farscadan.com/haber/2026-12-19-zirkuh-cuma-namazi-saldirisi-sorusturma/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-zirkuh-cuma-namazi-saldirisi-sorusturma/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:10:00 +0300</pubDate>
+    <category>İç Politika</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İran&#x27;ın Zirkuh ilçesinde cuma namazında silahlı saldırıda 4 kişi öldü, 9 kişi yaralandı; yargı soruşturması başladı, saldırganın kimliği doğrulanmadı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>NYT iddiası: İran, ablukayı aşmak için milyarlarca dolarlık altın ithal etti</title>
+    <link>https://farscadan.com/haber/2026-12-19-iran-altin-ithalati-abluka-nyt/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-iran-altin-ithalati-abluka-nyt/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>New York Times&#x27;a göre İran, ABD ablukası altında en az 5,8 milyar dolarlık altın ithal etti; bu altının çoğu Türkiye üzerinden geldi. (Kaynak: Hamshahri)</description>
+  </item>
   <item>
     <title>Sepah: Hürmüz&#x27;de bugün dördüncü tanker mayına çarptı</title>
     <link>https://farscadan.com/haber/2026-12-18-hurmuz-dorduncu-tanker-mayin-gaz-soku/</link>
@@ -141,51 +186,6 @@
     <category>Diplomasi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Beyrut&#x27;ta 15 gündür süren Hizbullah yanlısı protestoda Cumhurbaşkanı Aoun, ülkenin devlet kurmak ya da çökmek arasında kaldığını söyledi. (Kaynak: IRNA)</description>
-  </item>
-  <item>
-    <title>Erdoğan G20&#x27;de Trump&#x27;la görüştü: F-35 anlaşmasına varıldığı açıklandı</title>
-    <link>https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-erdogan-trump-f35-g20-miami/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Türkiye</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Hamşehri&#x27;nin aktardığına göre Trump, Miami&#x27;deki G20 zirvesinde Erdoğan&#x27;la görüştü ve Türkiye&#x27;ye F-35 satışında anlaşmaya varıldığını açıkladı. (Kaynak: Hamshahri)</description>
-  </item>
-  <item>
-    <title>G20 Miami zirvesi: Liderlerden nükleersiz İran ve Hürmüz&#x27;de deniz güvenliği çağrısı</title>
-    <link>https://farscadan.com/haber/2026-12-15-g20-miami-zirvesi-iran-hurmuz-ukrayna/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-g20-miami-zirvesi-iran-hurmuz-ukrayna/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Iran International&#x27;ın aktardığına göre G20 Miami zirvesinde dünya liderleri İran&#x27;ın nükleer silahsızlanmasını ve Hürmüz&#x27;de deniz güvenliğini istedi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>AB, Sepah&#x27;ın &#x27;Şehid Kave&#x27; siber birimini yaptırım listesine aldı</title>
-    <link>https://farscadan.com/haber/2026-12-15-ab-sepah-sehid-kave-siber-yaptirim/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-ab-sepah-sehid-kave-siber-yaptirim/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Iran International&#x27;ın aktardığına göre AB, Fransa&#x27;daki süpermarket soğutucularına yönelik siber saldırı nedeniyle Sepah&#x27;ın 3 komutanını tahrim etti. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Irak, Türkiye&#x27;den elektrik alıyor ama İran gazına bağımlılığı sürüyor</title>
-    <link>https://farscadan.com/haber/2026-12-15-irak-turkiye-elektrik-iran-gaz-bagimliligi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-irak-turkiye-elektrik-iran-gaz-bagimliligi/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Iran International&#x27;ın aktardığına göre Irak, Türkiye&#x27;den elektrik ithalatını artırsa da santralleri hâlâ büyük ölçüde İran gazına bağımlı kalıyor. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Rezai: Hürmüz ablukasını kırma operasyonu başladı, Ayzenkot&#x27;a tehdit</title>
-    <link>https://farscadan.com/haber/2026-12-15-rezai-hurmuz-abluka-ayzenkot-tehdit/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-15-rezai-hurmuz-abluka-ayzenkot-tehdit/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Iran International&#x27;ın aktardığına göre Milli Güvenlik Konseyi Sekreteri Rezai, Hürmüz&#x27;deki deniz ablukasını kırma operasyonunun başladığını açıkladı. (Kaynak: Iran International)</description>
   </item>
 </channel>
 </rss>

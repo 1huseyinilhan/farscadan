@@ -5,8 +5,17 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 14:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 22:00:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>This Week&#x27;s Frame (Dec 14-20): Escalating naval crisis in Hormuz, blockade shadow over Iran&#x27;s economy</title>
+    <link>https://farscadan.com/en/haber/2026-12-20-haftanin-cercevesi-14-20-aralik/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-20-haftanin-cercevesi-14-20-aralik/</guid>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 +0300</pubDate>
+    <category>Analysis</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>Persian press Dec 14-20: successive tanker/mine claims in Hormuz, Iran&#x27;s stock market record versus 91% inflation, regional state-authority crises. (Source: Farsçadan)</description>
+  </item>
   <item>
     <title>Retired UAE commander&#x27;s claim &#x27;We flew to Tehran&#x27; escalates Iran-Abu Dhabi tension</title>
     <link>https://farscadan.com/en/haber/2026-12-20-bae-iran-gerginlik/</link>
@@ -177,15 +186,6 @@
     <category>Turkey</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Head of Persian Language Academy Haddad Adil claimed Ankara&#x27;s old name was Persian-origin &#x27;Enguriyya&#x27;; linguists find the etymology contested. (Source: Khabaronline)</description>
-  </item>
-  <item>
-    <title>Tehran Stock Exchange index surpasses 10 million, dollar value at 17-month peak</title>
-    <link>https://farscadan.com/en/haber/2026-12-17-tahran-borsasi-rekor-dolar-degeri/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-17-tahran-borsasi-rekor-dolar-degeri/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Economy</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Tehran Stock Exchange&#x27;s main index (TEDPIX) surpassed 10.3 million points; market&#x27;s dollar value reached 122 billion, the highest in 17 months. (Source: Donya-ye Eqtesad)</description>
   </item>
 </channel>
 </rss>

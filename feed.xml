@@ -5,8 +5,17 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 20 Dec 2026 14:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 22:00:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Haftanın Çerçevesi (14-20 Aralık): Hürmüz&#x27;de tırmanan deniz krizi, İran ekonomisinde abluka gölgesi</title>
+    <link>https://farscadan.com/haber/2026-12-20-haftanin-cercevesi-14-20-aralik/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-20-haftanin-cercevesi-14-20-aralik/</guid>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 +0300</pubDate>
+    <category>Analiz</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Farsça basında 14-20 Aralık: Hürmüz&#x27;de art arda tanker/mayın iddiaları, İran&#x27;ın borsa rekoru ile yüzde 91 enflasyonu, Lübnan-Irak-İsrail&#x27;de bölgesel gerilim. (Kaynak: Farsçadan)</description>
+  </item>
   <item>
     <title>Eski BAE komutanının &#x27;Tahran&#x27;a kadar uçtuk&#x27; iddiası İran-Abu Dabi gerginliğini tırmandırdı</title>
     <link>https://farscadan.com/haber/2026-12-20-bae-iran-gerginlik/</link>
@@ -177,15 +186,6 @@
     <category>Türkiye</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Fars Dili Akademisi Başkanı Haddad Adil, Ankara&#x27;nın eski adının Farsça kökenli &#x27;Engüriye&#x27; olduğunu öne sürdü; dilbilimciler kökeni tartışmalı buluyor. (Kaynak: Khabaronline)</description>
-  </item>
-  <item>
-    <title>Tahran Borsası&#x27;nda endeks 10 milyonu aştı, dolar bazlı değer 17 ayın zirvesinde</title>
-    <link>https://farscadan.com/haber/2026-12-17-tahran-borsasi-rekor-dolar-degeri/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-17-tahran-borsasi-rekor-dolar-degeri/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Tahran Borsası&#x27;nda ana endeks 10,3 milyon puanı aştı; piyasanın dolar bazlı değeri 122 milyar dolarla 17 ayın en yüksek seviyesine ulaştı. (Kaynak: Donya-ye Eqtesad)</description>
   </item>
 </channel>
 </rss>

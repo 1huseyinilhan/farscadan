@@ -9,10 +9,9 @@ kaynak_adi: "Iran International"
 kaynak_yonelim: "Muhalif, yurt dışı (Londra)"
 kaynak_url: "https://www.iranintl.com/202612190143"
 kaynak_baslik_fa: "فرمانده پیشین نیروی هوایی امارات متحده عربی: هواپیماهای ما در جنگ تا قلب تهران پیش رفتند"
-gorsel: img/2026-12-20-bae-iran-gerginlik.jpg
-gorsel_alt: "Birleşik Arap Emirlikleri'nin Fucayre Limanı'nda demirli bir gemi"
-gorsel_kredi: "Ginevrajocosa88, CC BY-SA 4.0, Wikimedia Commons"
-gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg"
+gorsel: img/kategori/guvenlik.jpg
+gorsel_alt: "Farsçadan Güvenlik kategorisi kartı"
+gorsel_kredi: "Farsçadan"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "Hamshahri (Tahran Belediyesi, ilkeci) — Vatan-e Emrooz'dan aktarılan 'Abu Dabi'yi cezalandıracağız' çerçevesi | https://www.hamshahrionline.ir/news/1096138/ ;; Hamshahri (Tahran Belediyesi, ilkeci) — Javan gazetesinden aktarılan, iddiayı 'fırsat' sayan yorum | https://www.hamshahrionline.ir/news/1096143/ ;; Times of Israel — Wall Street Journal'ın BAE'nin savaş sırasında İran'a düzinelerce hava saldırısı düzenlediğine dair haberinin aktarımı (İngilizce, birincil kaynak haber ajansı aktarımı) | https://www.timesofisrael.com/liveblog_entry/uae-conducted-dozens-of-strikes-on-iran-during-war-and-after-truce-including-with-israel-report/"
 ---

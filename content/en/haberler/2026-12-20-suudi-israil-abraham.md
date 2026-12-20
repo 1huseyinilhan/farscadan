@@ -28,6 +28,7 @@ This column appeared not in a vacuum but during a period when the U.S. has inten
 
 **Background:**
 - **2020:** Under the Abraham Accords framework, the UAE and Bahrain established diplomatic ties with Israel through U.S. mediation; Saudi Arabia did not join at that time.
+- **December 12, 2026:** [Turkish Foreign Minister Fidan said lasting peace in the Middle East would only be possible with an independent Palestinian state whose capital is East Jerusalem](../2026-12-12-turkiye-fidan-filistin-devleti/), echoing a similar line linking regional normalization to a Palestinian condition.
 - **December 13, 2026:** Israel Hayom reported that two Gulf states are signaling openness to ties with Israel following Gadi Eizenkot's start as prime minister.
 - **Mid-December 2026:** According to Times of Israel, the Trump administration raised the possibility of making U.S.-Saudi civil nuclear cooperation agreement activation contingent on Riyadh joining the Abraham Accords; no such condition was in the agreement's text; Trump raised it publicly after signing.
 

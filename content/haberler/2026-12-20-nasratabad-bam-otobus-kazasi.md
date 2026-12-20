@@ -36,6 +36,7 @@ Hilal-i Ahmer Sistan ve Belucistan Eyaleti Genel Müdürü Seyyid Muhammed Mehdi
 ## Bağlam
 
 **Arka plan:**
+- **14 Kasım 2026:** [İlam eyaletinde bir işçi otobüsünün devrilmesi sonucu 13 kişi hayatını kaybetmiş, kazanın ardından Abdanan'da protesto başlamıştı](../2026-11-18-abdanan-otobus-kazasi-protesto/).
 - **Cumartesi, 19 Aralık 2026, saat 19.15:** Kaza, Nasratabad-Bam yolunun 20. kilometresinde meydana geldi.
 - **Aynı akşam, saat 22.45:** Hilal-i Ahmer'in kurtarma ve yardım operasyonu tamamlandı.
 - **20 Aralık 2026 (bu haber):** Resmî sağlık yetkilisi ölü sayısını 5'e güncelledi.

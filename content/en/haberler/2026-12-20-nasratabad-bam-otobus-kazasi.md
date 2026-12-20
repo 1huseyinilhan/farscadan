@@ -36,6 +36,7 @@ The discrepancy in death and injury counts stems from different sources providin
 ## Context
 
 **Background:**
+- **November 14, 2026:** [A worker bus overturned in Ilam province, killing 13 people and sparking protests in Abdanan](../2026-11-18-abdanan-otobus-kazasi-protesto/).
 - **Saturday, December 19, 2026, 7:15 p.m.:** Accident occurred at kilometer 20 of the Nasratabad-Bam road.
 - **Same evening, 10:45 p.m.:** Red Crescent completed rescue and aid operations.
 - **December 20, 2026 (this report):** Official health authority updated death toll to 5.

@@ -28,6 +28,7 @@ Bu yazı, boşlukta değil, ABD'nin son haftalarda Riyad üzerindeki baskısın�
 
 **Arka plan:**
 - **2020:** Abraham Anlaşmaları çerçevesinde BAE ve Bahreyn, ABD'nin arabuluculuğuyla İsrail'le diplomatik ilişki kurmuştu; Suudi Arabistan o dönem anlaşmaya taraf olmamıştı.
+- **12 Aralık 2026:** [Türkiye Dışişleri Bakanı Fidan, Orta Doğu'da kalıcı barışın yalnızca başkenti Doğu Kudüs olan bağımsız bir Filistin devletiyle mümkün olacağını söylemişti](../2026-12-12-turkiye-fidan-filistin-devleti/); bu, bölgede normalleşmenin Filistin şartına bağlanmasına dair benzer bir çizgiyi yansıtıyor.
 - **13 Aralık 2026:** Israel Hayom, Gadi Ayzenkot'un İsrail başbakanlığına başlamasının ardından iki Körfez ülkesinin İsrail'le ilişkiye açıklık sinyali verdiğini yazdı.
 - **Aralık 2026 ortası:** Times of Israel'in aktardığına göre Trump yönetimi, ABD-Suudi Arabistan sivil nükleer iş birliği anlaşmasının yürürlüğe girmesini Riyad'ın Abraham Anlaşmaları'na katılımına bağlamayı gündeme getirdi; anlaşma metninde böyle bir şart yer almıyordu, Trump bunu imzadan sonra kamuoyu önünde dile getirdi.
 

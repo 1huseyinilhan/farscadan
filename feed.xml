@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sepah: Kuveyt&#x27;teki ABD üssünde Patriot sistemini Jask&#x27;a misilleme ile vurduk</title>
+    <link>https://farscadan.com/haber/2026-12-22-kuveyt-patriot-sepah-jask-misilleme/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-kuveyt-patriot-sepah-jask-misilleme/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Sepah, Kuveyt&#x27;in Ali es-Salim üssündeki Patriot sistemini Jask&#x27;taki &#x27;ABD saldırısına&#x27; misilleme olarak vurduğunu açıkladı; Kuveyt ordusu saldırı bildirdi. (Kaynak: ISNA)</description>
+  </item>
+  <item>
+    <title>Zikar&#x27;da pehpad saldırısı: Ölenlerin kimliği kaynaklara göre değişti</title>
+    <link>https://farscadan.com/haber/2026-12-22-zikar-irak-pehpad-saldirisi-iranli-olumler/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-zikar-irak-pehpad-saldirisi-iranli-olumler/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Irak&#x27;ın Zikar eyaletinde bir araca pehpad saldırısı düzenlendi; kaynaklar ölenlerin İranlı mı yoksa milis üyesi mi olduğunda ayrıştı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>Netanyahu, İran&#x27;a saldırı emri verdiğini ama Ayzenkot&#x27;un iptal ettiğini öne sürdü</title>
+    <link>https://farscadan.com/haber/2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Netanyahu, İran&#x27;a saldırı emri verdiğini ama Ayzenkot&#x27;un iptal ettiğini iddia etti; Ayzenkot&#x27;un partisi ve Beyaz Saray iddiayı yalanladı. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>ABD&#x27;den Suudi Arabistan&#x27;a 12 milyar dolarlık füze erken uyarı sistemi satışı onayı</title>
+    <link>https://farscadan.com/haber/2026-12-22-abd-suudi-arabistan-silah-satisi-12-milyar-dolar/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-abd-suudi-arabistan-silah-satisi-12-milyar-dolar/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD Dışişleri Bakanlığı, Suudi Arabistan&#x27;a balistik füze erken uyarı ve uydu haberleşme sistemi satışını onayladı; değer 12 milyar dolar. (Kaynak: Donya-ye Eqtesad)</description>
+  </item>
+  <item>
+    <title>İran&#x27;da tahsil edilmemiş döviz taahhüdü 94 milyar euro&#x27;dan 51 milyar euro&#x27;ya indi</title>
+    <link>https://farscadan.com/haber/2026-12-22-iran-doviz-tasfiye-tahsilat-94-51-milyar-euro/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-iran-doviz-tasfiye-tahsilat-94-51-milyar-euro/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Tahran Adliyesi: İhracatçıların ülkeye getirmediği döviz tutarı yargı takibiyle 94 milyar euro&#x27;dan 51 milyar euro&#x27;ya geriledi; 13 milyar euro geri döndü. (Kaynak: Kayhan)</description>
+  </item>
   <item>
     <title>Khabaronline: İran, BAE generalinin itirafına dayanarak tazminat isteyebilir</title>
     <link>https://farscadan.com/haber/2026-12-21-bae-general-tazminat-iddiasi/</link>
@@ -141,51 +186,6 @@
     <category>İç Politika</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>İran&#x27;ın Zirkuh ilçesinde cuma namazında silahlı saldırıda 4 kişi öldü, 9 kişi yaralandı; yargı soruşturması başladı, saldırganın kimliği doğrulanmadı. (Kaynak: IRNA)</description>
-  </item>
-  <item>
-    <title>NYT iddiası: İran, ablukayı aşmak için milyarlarca dolarlık altın ithal etti</title>
-    <link>https://farscadan.com/haber/2026-12-19-iran-altin-ithalati-abluka-nyt/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-19-iran-altin-ithalati-abluka-nyt/</guid>
-    <pubDate>Sat, 19 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>New York Times&#x27;a göre İran, ABD ablukası altında en az 5,8 milyar dolarlık altın ithal etti; bu altının çoğu Türkiye üzerinden geldi. (Kaynak: Hamshahri)</description>
-  </item>
-  <item>
-    <title>Sepah: Hürmüz&#x27;de bugün dördüncü tanker mayına çarptı</title>
-    <link>https://farscadan.com/haber/2026-12-18-hurmuz-dorduncu-tanker-mayin-gaz-soku/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-18-hurmuz-dorduncu-tanker-mayin-gaz-soku/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Devrim Muhafızları donanması, Hürmüz Boğazı&#x27;nda bugün dördüncü tankerin mayına çarpıp yandığını açıkladı; Avrupa&#x27;da gaz faturaları da şoka giriyor. (Kaynak: Donya-ye Eqtesad)</description>
-  </item>
-  <item>
-    <title>Londra&#x27;da İran adına casusluğa 9 ve 4 yıl hapis cezası</title>
-    <link>https://farscadan.com/haber/2026-12-18-ingiltere-iran-casusluk-sepahvand-javadimanesh/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-18-ingiltere-iran-casusluk-sepahvand-javadimanesh/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Old Bailey, Devrim Muhafızları adına Iran International gazetecilerini izleyen iki İranlıya 9 ve 4 yıl hapis cezası verdi; üçüncü sanık beraat etti. (Kaynak: Khabaronline)</description>
-  </item>
-  <item>
-    <title>Avustralya raporu: Hamaney, yahudi düşmanı saldırılardan sorumlu</title>
-    <link>https://farscadan.com/haber/2026-12-18-avustralya-raporu-hamaney-sepah-yahudi-dusmanligi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-18-avustralya-raporu-hamaney-sepah-yahudi-dusmanligi/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Avustralya Kraliyet Komisyonu&#x27;nun nihai raporu, Bondi Sahili saldırısının ardından Hamaney&#x27;i yahudi düşmanı saldırıların nihai sorumlusu ilan etti. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Husiler Riyad&#x27;a İHA saldırısı düzenledi, Taiz&#x27;de ilerleme iddia etti</title>
-    <link>https://farscadan.com/haber/2026-12-18-yemen-husi-riyad-iha-taiz-ilerleme/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-18-yemen-husi-riyad-iha-taiz-ilerleme/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Yemen&#x27;in Husi güçleri Riyad&#x27;ı İHA&#x27;yla vurduğunu ve Taiz&#x27;de ilerlediğini duyurdu; Suudi ordusu Cizan&#x27;daki 4 asker ölümünü doğrulamadı. (Kaynak: Hamshahri)</description>
   </item>
 </channel>
 </rss>

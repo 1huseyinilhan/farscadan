@@ -27,7 +27,7 @@ Hukuk bürosu South Square'in 18 Aralık'ta yayımladığı bir rapora göre, ya
 
 **Arka plan:**
 - **29 Eylül 2025:** İngiltere, İran'ın nükleer anlaşma taahhütlerine uymadığı gerekçesiyle Persia International Bank Plc'yi de içeren yaptırım listesini yeniden yürürlüğe koydu (snapback).
-- **30 Kasım 2026:** Bank Sepah International, İngiltere Merkez Bankası'na acil idare memuru başvurusu yapma kararını bildirdi; PIB ve Tejarat'ın da aynı baskı altında olduğu kaydedildi.
+- **30 Kasım 2026:** Bank Sepah International, İngiltere Merkez Bankası'na acil idare memuru başvurusu yapma kararını bildirdi; PIB ve Tejarat'ın da aynı baskı altında olduğu kaydedildi ([ayrıntılar](../2026-12-01-banka-sepah-internasyonal-iflas-sureci/)).
 - **4 Aralık 2026:** Mahkeme, Bank Sepah International için iki ortak idare memuru atadı; uygulama OFSI iznine bağlandı.
 - **18 Aralık 2026:** South Square raporu, yaptırım sıkılaşmasının bankayı bu duruma getirdiğini değerlendirdi.
 - **22 Aralık 2026:** PIB, benzer bir idare memuru başvurusunu İngiltere Merkez Bankası'na bildirdi.

@@ -31,6 +31,7 @@ Karbonmonoksit, yanıcı maddelerin (doğalgaz, kömür, odun, benzin) yetersiz 
 - **21 Kasım 2026:** Tahran'da şebeke tamiratı gerekçesiyle iki saatlik elektrik kesintisi duyurulmuştu; yetkililer kış aylarında benzer kesintilerin sürebileceğini belirtmişti ([Tahran'da iki saatlik elektrik kesintisi](../2026-11-21-tahran-iki-saatlik-elektrik-kesintisi/)).
 - **23 Eylül 2026 (1 Mehr):** Sağlık Bakanlığı'nın güncel karbonmonoksit istatistiklerinin kapsadığı dönem başladı.
 - **29 Kasım 2026 (8 Azar):** Bakanlığın son açıkladığı veri kesim tarihi; 909 vaka ve 56 ölüm bu tarihe kadar kayda geçti.
+- **24 Aralık 2026:** [İran'da itikaf toplantılarında 7 ilde karbonmonoksit zehirlenmesi bildirildi](../2026-12-24-itikaf-zehirlenme-7-eyalet/); bu yılki kış döneminde kaydedilen bir başka toplu vaka oldu.
 
 **Kim kimdir / kavram:** Karbonmonoksit (CO), Farsça basında "گاز مونوکسیدکربن" olarak geçer; doğalgaz, kömür ve odun gibi yakıtların tam yanmaması sonucu oluşan, renksiz ve kokusuz zehirli bir gazdır. Kapalı ve havalandırması yetersiz mekânlarda hızla birikerek kanın oksijen taşıma kapasitesini düşürür. CDC'ye göre karbonmonoksit kana hemoglobin yoluyla oksijenden çok daha güçlü bağlanır; bu nedenle düşük yoğunluktaki sızıntılar bile uzun süreli solunduğunda tehlikeli hale gelebilir ve erken teşhis için kapalı mekânlarda karbonmonoksit dedektörü kullanılması önerilir.
 

@@ -31,6 +31,7 @@ Similar cases occur annually in Iran during winter months; however, the timing o
 - **November 21, 2026:** A two-hour power outage in Tehran was announced for grid maintenance; officials indicated similar outages could continue during winter months ([Two-hour power outage in Tehran](../2026-11-21-tahran-iki-saatlik-elektrik-kesintisi/)).
 - **September 23, 2026 (1 Mehr):** The start date of the period covered by the Health Ministry's current carbon monoxide statistics.
 - **November 29, 2026 (8 Azar):** The cutoff date for the latest ministry data released; 909 cases and 56 deaths had been recorded by this date.
+- **December 24, 2026:** [Carbon monoxide poisoning was reported at itikaf gatherings in 7 provinces](../2026-12-24-itikaf-zehirlenme-7-eyalet/), another mass incident recorded this winter season.
 
 **Who is who / concepts:** Carbon monoxide (CO), rendered in Persian press as "گاز مونوکسیدکربن," is a poisonous, colorless, odorless gas produced from incomplete combustion of fuels such as natural gas, coal, and wood. In enclosed and poorly ventilated spaces it accumulates rapidly, reducing the blood's oxygen-carrying capacity. According to the CDC, carbon monoxide binds to hemoglobin far more strongly than oxygen; low-level leaks inhaled over long periods can become dangerous, and the use of carbon monoxide detectors in enclosed spaces is recommended for early detection.
 

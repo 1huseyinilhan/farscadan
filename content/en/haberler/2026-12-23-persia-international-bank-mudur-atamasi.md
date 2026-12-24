@@ -27,7 +27,7 @@ According to a December 18 report by law firm South Square, tightened sanctions 
 
 **Background:**
 - **September 29, 2025:** Britain reimposed sanctions on Iran's nuclear non-compliance, including Persia International Bank Plc (snapback sanctions).
-- **November 30, 2026:** Bank Sepah International announced its decision to file for emergency administrator appointment; PIB and Bank Tejarat were noted as facing similar pressure.
+- **November 30, 2026:** Bank Sepah International announced its decision to file for emergency administrator appointment; PIB and Bank Tejarat were noted as facing similar pressure ([details](../2026-12-01-banka-sepah-internasyonal-iflas-sureci/)).
 - **December 4, 2026:** A court appointed two joint administrators for Bank Sepah International; implementation subject to OFSI approval.
 - **December 18, 2026:** South Square report assessed that tightening sanctions forced the bank to this point.
 - **December 22, 2026:** PIB filed for appointment of an administrator with the Bank of England.

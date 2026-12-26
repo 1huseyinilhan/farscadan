@@ -35,4 +35,4 @@ Kampanya, 15 Aralık'ta 151. haftasına ulaştığını duyurmuştu; bugünkü h
 
 **Rakamlarla:** Uluslararası af örgütü Amnesty International, 2025'te İran'da en az 2.159 kişinin idam edildiğini ve bunun 1981'den bu yana kaydedilen en yüksek rakam olduğunu açıklamıştı (amnesty.org). IHRNGO'nun ayrı aylık raporlarına göre 2026'nın ilk sekiz ayında en az 528-532 kişi idam edildi; Eylül ayı tek başına en az 70 infazla bu toplamı 604'e çıkardı. HRANA'nın bildirdiği Azar ayı rakamı (en az 65) bu yükselen eğilimle tutarlı, ancak IHRNGO'nun kendi bağımsız Azar ayı raporu bu haberin hazırlandığı sırada yayınlanmamıştı; bu nedenle kesin ay sonu toplamı "teyit edilmedi" kabul edilmelidir.
 
-**Sırada ne var:** IHRNGO'nun Azar ayına ait resmî aylık raporu, geçmiş aylardaki yayın takvimine göre ocak ayının ilk haftalarında beklenmektedir.
+**Sırada ne var:** IHRNGO'nun Azar ayına ait resmî aylık raporu, geçmiş aylardaki yayın takvimine göre ocak ayının ilk haftalarında beklenmektedir. (Güncelleme: [HRANA'nın 2026 yıllık raporu 26 Aralık'ta yayımlandı](../2026-12-26-iran-harana-idam-gozalti-rapor-2026/).)

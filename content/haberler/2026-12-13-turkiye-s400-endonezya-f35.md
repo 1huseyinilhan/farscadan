@@ -38,6 +38,7 @@ Ettelaat'ın hatırlattığına göre Türkiye Savunma Bakanlığı, Rus S-400 f
 - **1 Aralık 2026:** [Trump, Türkiye'nin S-400'den vazgeçmeyi kabul ettiğini söyledi](../2026-12-02-turkiye-f35-s400-anlasma/) ve bunun F-35 satışının önünü açabileceğini belirtti.
 - **13 Aralık 2026:** Türkiye'nin alıcı olarak Endonezya ile anlaşmaya yaklaştığı bildirildi.
 - **21 Aralık 2026:** SSB Başkanı Haluk Görgün, Türkiye'nin başka bir savunma sanayii projesinde "F1" taktik balistik füzesinin atış testini başarıyla tamamladığını duyurdu ([Farsçadan](../2026-12-21-turkiye-f1-fuze-testi/)).
+- **26 Aralık 2026:** [Endonezya, Türkiye'den S-400 devraldığı iddialarını resmen yalanladı](../2026-12-26-turkiye-s400-endonezya-f35-devri/).
 
 **Kim kimdir / kavram:** Haluk Görgün, Türkiye Savunma Sanayii Başkanlığı (SSB) başkanıdır. "Bedr Paktı", Türkiye, Endonezya, Pakistan ve Katar arasında savunma sanayii işbirliğini ve ortak tasarım-üretim-finansman ortaklığını derinleştirmeyi amaçlayan bir mutabakattır.
 

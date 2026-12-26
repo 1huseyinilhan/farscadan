@@ -31,6 +31,7 @@ Rus yapımı savunma sistemlerinin alımı, Trump'ın ilk başkanlık döneminde
 - **Yaz 2019:** Türkiye, Rusya'dan ilk S-400 sevkiyatını teslim aldı; ABD aynı yıl Türkiye'yi F-35 programından çıkardı.
 - **Aralık 2020:** ABD Hazine Bakanlığı, Türkiye Savunma Sanayii Başkanlığı'nı ve yetkilileri CAATSA kapsamında yaptırım listesine aldı.
 - **Ağustos 2025 (Mordad 1404):** Endonezya, modernizasyon programı kapsamında 48 adet Türk yapımı savaş uçağı almak için bir sözleşme imzaladı.
+- **13 Aralık 2026:** [Türkiye'nin S-400'leri Endonezya'ya satmayı kabul ettiği bildirilmişti](../2026-12-13-turkiye-s400-endonezya-f35/).
 - **16 Aralık 2026 (25 Azar 1405):** Erdoğan, Ankara'nın F-35 programına dönüşü için "siyasi iradenin güçlendiğini" söyledi; Türkiye'nin Cakarta ve Moskova ile S-400 konusunda görüştüğünü belirtti.
 - **25 Aralık 2026 (4 Dey, bu haber):** Reuters'ın aktardığına göre Türkiye, S-400'lerin Endonezya'ya devrine başladı; Endonezya ertesi gün bunu yalanladı.
 

@@ -35,8 +35,9 @@ Detention figures also point to a sharp increase: total detention numbers increa
 
 **Background:**
 - **December 28, 2025 (7 Dey 1404):** Nationwide protests began; by February 14, 2026 (26 Bahman), 682 protest events were recorded across 209 cities in 31 provinces.
-- **December 18-19, 2024:** According to HRANA's report dated February 5, 1404, more than 36,500 people died in the crackdown during these two days. [Note: This date reference appears to refer to a previous protest period.]
+- **January 8-9, 2026 (18-19 Dey 1404):** According to HRANA's report dated January 25, 2026 (5 Bahman 1404), more than 36,500 people were killed in the crackdown during these two days.
 - **December 16, 2026 (25 Azar 1405):** The UN General Assembly passed a resolution with 131 votes calling for a halt to executions.
+- **November 21-December 21, 2026 (Azar month):** [HRANA had reported at least 65 executions carried out in Azar month alone](../2026-12-23-iran-azar-ayi-65-idam/).
 - **December 25, 2026 (4 Dey 1405):** The UN Fact-Finding Mission on Iran announced that more than 130 people await execution in connection with Dey protests.
 - **December 26, 2026 (4 Dey 1405, this report):** HRANA released its 2026 annual human rights report.
 

@@ -33,6 +33,7 @@ Gözaltı rakamları da sert bir artışa işaret ediyor: toplam gözaltı sayı
 - **7 Dey 1404 (28 Aralık 2025):** Ülke genelinde protestolar başladı; 26 Bahman'a (14 Şubat 2026) kadar 31 eyaletteki 209 şehirde 682 protesto olayı kaydedildi.
 - **18-19 Dey 1404:** HRANA'nın 5 Bahman 1404 tarihli raporuna göre bu iki günkü bastırmada 36 bin 500'den fazla kişi öldürüldü.
 - **25 Azar 1405 (16 Aralık 2026):** BM Genel Kurulu, 131 oyla idam cezasını durdurma çağrısı yapan kararı kabul etti.
+- **21 Kasım - 21 Aralık 2026 (Azar ayı):** [HRANA, yalnızca Azar ayında en az 65 idam infaz edildiğini bildirmişti](../2026-12-23-iran-azar-ayi-65-idam/).
 - **4 Dey 1405 (25 Aralık 2026):** BM İran Hakikat Araştırma Komitesi, Dey protestolarıyla bağlantılı 130'dan fazla kişinin idamı beklediğini açıkladı.
 - **4 Dey 1405 (bu haber):** HRANA, 2026 yılı insan hakları raporunu yayımladı.
 

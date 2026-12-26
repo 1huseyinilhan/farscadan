@@ -35,4 +35,4 @@ The campaign reached week 151 on December 15, and by December 22 had entered wee
 
 **By the numbers:** Amnesty International reported Iran executed at least 2,159 people in 2025, the highest annual toll on record (amnesty.org). According to separate monthly reports from IHRNGO, the first eight months of 2026 saw at least 528–532 executions; September alone added at least 70, bringing that total to 604. HRANA's reported Azar figure (at least 65) aligns with this upward trend, but IHRNGO's separate official Azar report had not been published when this article was prepared; therefore the definitive month-end total remains "unconfirmed."
 
-**What's ahead:** IHRNGO's official monthly report for Azar is expected in early January based on past publication patterns.
+**What's ahead:** IHRNGO's official monthly report for Azar is expected in early January based on past publication patterns. (Update: [HRANA's 2026 annual report was published on December 26](../2026-12-26-iran-harana-idam-gozalti-rapor-2026/).)

@@ -31,6 +31,7 @@ Acquisition of Russian-made defense systems had been one of the most significant
 - **Summer 2019:** Turkey received its first S-400 shipment from Russia; the U.S. removed Turkey from the F-35 program that same year.
 - **December 2020:** The U.S. Treasury Department placed Turkey's Defense Industries Presidency and officials on the sanctions list under CAATSA.
 - **August 2025 (Mordad 1404):** Indonesia signed a contract to purchase 48 Turkish-made fighter aircraft as part of a modernization program.
+- **December 13, 2026:** [Turkey was reported to have agreed to sell S-400s to Indonesia](../2026-12-13-turkiye-s400-endonezya-f35/).
 - **December 16, 2026 (25 Azar 1405):** Erdoğan said "political will is growing" for Turkey's return to the F-35 program; Ankara discussed the S-400 matter with Jakarta and Moscow.
 - **December 25, 2026 (4 Dey, this report):** According to Reuters, Turkey began transfer of S-400s to Indonesia; Indonesia denied this the next day.
 

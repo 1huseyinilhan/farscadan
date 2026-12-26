@@ -38,6 +38,7 @@ As Ettelaat recalled, Turkish Defense Ministry announced the receipt of the firs
 - **December 1, 2026:** [Trump said Turkey had accepted giving up S-400s](../2026-12-02-turkiye-f35-s400-anlasma/) and noted this could open the path for F-35 sales.
 - **December 13, 2026:** Turkey reported to have approached agreement with Indonesia as the buyer.
 - **December 21, 2026:** SSB President Haluk Görgün announced successful completion of a test launch of the "F1" tactical ballistic missile, a separate Turkish defense-industry project ([Farsçadan](../2026-12-21-turkiye-f1-fuze-testi/)).
+- **December 26, 2026:** [Indonesia officially denied claims it had received S-400s from Turkey](../2026-12-26-turkiye-s400-endonezya-f35-devri/).
 
 **Key figures and concepts:** Haluk Görgün is president of Turkey's Defense Industries Presidency (SSB). The "Badr Pact" is an understanding among Turkey, Indonesia, Pakistan, and Qatar to deepen defense industry cooperation and joint design-production-financing partnerships.
 

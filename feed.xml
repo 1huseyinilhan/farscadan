@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Fri, 25 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:40:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Endonezya, Türkiye&#x27;den S-400 devraldığı iddialarını yalanladı</title>
+    <link>https://farscadan.com/haber/2026-12-26-turkiye-s400-endonezya-f35-devri/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-26-turkiye-s400-endonezya-f35-devri/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:40:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Endonezya, Türkiye&#x27;den S-400 hava savunma sistemi aldığı iddialarını yalanladı; devir Ankara&#x27;nın F-35&#x27;e dönüşünün önünü açabilirdi. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Katar, Hürmüz krizi nedeniyle ABD&#x27;den yıllık milyonlarca ton gaz almaya başladı</title>
+    <link>https://farscadan.com/haber/2026-12-26-katar-hurmuz-abd-gaz-ithalati/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-26-katar-hurmuz-abd-gaz-ithalati/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:30:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Hürmüz&#x27;deki saldırı ve kriz nedeniyle ihracatı yarıya düşen Katar, Asyalı müşterilerine ABD&#x27;den gaz alarak yetiştiriyor. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Kataib Hizbullah, Kuveyt&#x27;teki ABD üssüne saldırı iddiasını üstlendi</title>
+    <link>https://farscadan.com/haber/2026-12-26-kataib-hizbullah-kuveyt-saldiri-iddiasi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-26-kataib-hizbullah-kuveyt-saldiri-iddiasi/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Irak merkezli Kataib Hizbullah, Kuveyt&#x27;teki bir ABD üssünü vurduğunu açıkladı; Kuveyt, Irak&#x27;ı BM kararını ihlalle suçladı. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Araghchi: ABD ile ateşkes müzakeresi yok, yaptırımlar hedefine ulaşmıyor</title>
+    <link>https://farscadan.com/haber/2026-12-26-araghchi-ates-kes-yaptirim-tas/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-26-araghchi-ates-kes-yaptirim-tas/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:10:00 +0300</pubDate>
+    <category>Diplomasi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Dışişleri Bakanı Araghchi, Tahran-Washington arasında ciddi bir ateşkes müzakeresi olmadığını, ABD yaptırımlarının amacına ulaşamayacağını söyledi. (Kaynak: Donya-ye Eqtesad (Fars&#x27;tan aktarma))</description>
+  </item>
+  <item>
+    <title>HRANA: İran&#x27;da 2026&#x27;da en az 1.303 idam, yaklaşık 60 bin gözaltı kaydedildi</title>
+    <link>https://farscadan.com/haber/2026-12-26-iran-harana-idam-gozalti-rapor-2026/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-26-iran-harana-idam-gozalti-rapor-2026/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0300</pubDate>
+    <category>İç Politika</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>İnsan hakları sitesi HRANA&#x27;nın yıllık raporuna göre İran&#x27;da 2026&#x27;da en az 1.303 kişi idam edildi, yaklaşık 60 bin kişi gözaltına alındı. (Kaynak: Iran International)</description>
+  </item>
   <item>
     <title>Irak&#x27;ta Jurf en-Nasr patlaması: ABD saldırısı iddiası resmen yalanlandı</title>
     <link>https://farscadan.com/haber/2026-12-25-jurf-en-nasr-irak-patlama-abd-iddiasi/</link>
@@ -141,51 +186,6 @@
     <category>İç Politika</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>İran yargısı Azar ayında en az 65 kişiyi, aralarında bir kadının da bulunduğu idamları infaz etti; idam karşıtı kampanya 152. haftasına girdi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Sepah: Kuveyt&#x27;teki ABD üssünde Patriot sistemini Jask&#x27;a misilleme ile vurduk</title>
-    <link>https://farscadan.com/haber/2026-12-22-kuveyt-patriot-sepah-jask-misilleme/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-kuveyt-patriot-sepah-jask-misilleme/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Sepah, Kuveyt&#x27;in Ali es-Salim üssündeki Patriot sistemini Jask&#x27;taki &#x27;ABD saldırısına&#x27; misilleme olarak vurduğunu açıkladı; Kuveyt ordusu saldırı bildirdi. (Kaynak: ISNA)</description>
-  </item>
-  <item>
-    <title>Zikar&#x27;da pehpad saldırısı: Ölenlerin kimliği kaynaklara göre değişti</title>
-    <link>https://farscadan.com/haber/2026-12-22-zikar-irak-pehpad-saldirisi-iranli-olumler/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-zikar-irak-pehpad-saldirisi-iranli-olumler/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Irak&#x27;ın Zikar eyaletinde bir araca pehpad saldırısı düzenlendi; kaynaklar ölenlerin İranlı mı yoksa milis üyesi mi olduğunda ayrıştı. (Kaynak: IRNA)</description>
-  </item>
-  <item>
-    <title>Netanyahu, İran&#x27;a saldırı emri verdiğini ama Ayzenkot&#x27;un iptal ettiğini öne sürdü</title>
-    <link>https://farscadan.com/haber/2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Netanyahu, İran&#x27;a saldırı emri verdiğini ama Ayzenkot&#x27;un iptal ettiğini iddia etti; Ayzenkot&#x27;un partisi ve Beyaz Saray iddiayı yalanladı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>ABD&#x27;den Suudi Arabistan&#x27;a 12 milyar dolarlık füze erken uyarı sistemi satışı onayı</title>
-    <link>https://farscadan.com/haber/2026-12-22-abd-suudi-arabistan-silah-satisi-12-milyar-dolar/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-abd-suudi-arabistan-silah-satisi-12-milyar-dolar/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>ABD Dışişleri Bakanlığı, Suudi Arabistan&#x27;a balistik füze erken uyarı ve uydu haberleşme sistemi satışını onayladı; değer 12 milyar dolar. (Kaynak: Donya-ye Eqtesad)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da tahsil edilmemiş döviz taahhüdü 94 milyar euro&#x27;dan 51 milyar euro&#x27;ya indi</title>
-    <link>https://farscadan.com/haber/2026-12-22-iran-doviz-tasfiye-tahsilat-94-51-milyar-euro/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-22-iran-doviz-tasfiye-tahsilat-94-51-milyar-euro/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Tahran Adliyesi: İhracatçıların ülkeye getirmediği döviz tutarı yargı takibiyle 94 milyar euro&#x27;dan 51 milyar euro&#x27;ya geriledi; 13 milyar euro geri döndü. (Kaynak: Kayhan)</description>
   </item>
 </channel>
 </rss>

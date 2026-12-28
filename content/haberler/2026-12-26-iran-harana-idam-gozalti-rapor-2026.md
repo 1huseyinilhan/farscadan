@@ -36,6 +36,7 @@ Gözaltı rakamları da sert bir artışa işaret ediyor: toplam gözaltı sayı
 - **21 Kasım - 21 Aralık 2026 (Azar ayı):** [HRANA, yalnızca Azar ayında en az 65 idam infaz edildiğini bildirmişti](../2026-12-23-iran-azar-ayi-65-idam/).
 - **4 Dey 1405 (25 Aralık 2026):** BM İran Hakikat Araştırma Komitesi, Dey protestolarıyla bağlantılı 130'dan fazla kişinin idamı beklediğini açıkladı.
 - **4 Dey 1405 (bu haber):** HRANA, 2026 yılı insan hakları raporunu yayımladı.
+- **27-28 Aralık 2026:** [BM Özel Raportörü Mai Sato, siyasi mahkum Akbari-Monferd'in idamının yakın olduğu uyarısında bulundu ve infazın durdurulmasını istedi](../2026-12-28-akbari-monferd-idam-riski-bm-uyarisi/).
 
 **Kim kimdir / kavram:** HRANA (Farsça kısaltmasıyla *Hovveh*, İnsan Hakları Aktivistleri Haber Ajansı), İran'daki insan hakları ihlallerini belgeleyen, ülke dışından faaliyet gösteren bir izleme kuruluşudur. Raporları hükümet karşıtı kaynaklı olarak sınıflandırılır; kendisi de verilerin yaklaşık dörtte birini resmî veya hükümete yakın kaynaklardan derlediğini belirtir.
 

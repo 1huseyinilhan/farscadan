@@ -38,6 +38,7 @@ According to Al Jazeera's coverage, Eisenkot and National Security Minister Yair
 - **December 13, 2026:** At demonstrations on Kaplan Street in Tel Aviv, 45 people were arrested and 43 police officers injured.
 - **December 21, 2026:** Eisenkot announced he would not "back down" following violent protests.
 - **December 24-25, 2026:** Protests spread across dozens of sites; 190 arrested according to ISNA, 13 arrested (Jerusalem only) according to IRNA ([related story](../2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/)).
+- **December 28, 2026:** [Explosions hit Beirut's southern suburb; Israel denied an attack, and a Hezbollah-aligned MP blamed a shoe factory fire](../2026-12-28-beyrut-patlamalari-israil-inkari/).
 
 **Who and what:** Gadi Eisenkot (pronounced in Hebrew as *Gadi Eisenkot*) is a former Chief of Staff of the Israel Defense Forces who took office as prime minister in December 2026. Shin Bet (Hebrew *Shin Bet*, known in Turkish as the General Security Service) is Israel's internal intelligence agency. Yair Golan is a retired military figure serving as National Security Minister in the Eisenkot government.
 

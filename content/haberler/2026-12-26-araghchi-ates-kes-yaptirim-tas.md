@@ -34,6 +34,7 @@ Araghchi'nin 47 yıllık yaptırım geçmişine yaptığı atıf, Tahran'ın res
 - **Kasım 2026:** Araghchi, Hürmüz'e ilişkin "yedi şart" ve nükleer doktrin açıklamalarını kamuoyuyla paylaşmıştı.
 - **25 Azar 1405 (16 Aralık 2026):** ABD'de Kongre ara dönem seçimleri tamamlandı; Araghchi'ye göre seçim sonrası dönemde Washington'dan ciddi bir adım gelmedi.
 - **4 Dey 1405 (bu haber):** Araghchi, TASS'a verdiği röportajda ateşkes müzakeresi olmadığını doğruladı.
+- **27 Aralık 2026:** [Axios, Vance ve Bessent'in İran'a doğrudan müzakere talebiyle gizli bir mektup gönderdiğini ortaya çıkardı](../2026-12-28-abd-iran-vance-bessent-gizli-mektup/).
 
 **Kim kimdir / kavram:** Seyyid Abbas Araghchi, İran İslam Cumhuriyeti Dışişleri Bakanı'dır ve nükleer müzakerelerde de ülkesinin başmüzakerecisi olarak görev yapmıştır. TASS (*Telegrafnoye Agentstvo Sovetskogo Soyuza*'nın kısaltması), Rusya'nın devlete bağlı resmî haber ajansıdır. Sergey Lavrov, Araghchi'nin düzenli temas hâlinde olduğunu belirttiği Rusya Dışişleri Bakanı'dır.
 

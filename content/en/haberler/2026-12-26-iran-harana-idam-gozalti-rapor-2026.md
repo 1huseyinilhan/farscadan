@@ -40,6 +40,7 @@ Detention figures also point to a sharp increase: total detention numbers increa
 - **November 21-December 21, 2026 (Azar month):** [HRANA had reported at least 65 executions carried out in Azar month alone](../2026-12-23-iran-azar-ayi-65-idam/).
 - **December 25, 2026 (4 Dey 1405):** The UN Fact-Finding Mission on Iran announced that more than 130 people await execution in connection with Dey protests.
 - **December 26, 2026 (4 Dey 1405, this report):** HRANA released its 2026 annual human rights report.
+- **December 27-28, 2026:** [UN Special Rapporteur Mai Sato warned that the execution of political prisoner Akbari-Monferd was imminent and called for it to be halted](../2026-12-28-akbari-monferd-idam-riski-bm-uyarisi/).
 
 **Who is who / concepts:** HRANA (*Havādiseh Rafte'ān-ī Hoquq-ī Bashar dar Iran*, Human Rights Activists News Agency) is a monitoring organization documenting human rights violations in Iran, operating from outside the country. Its reports are classified as anti-government in source; the organization itself notes that approximately one-quarter of its data is compiled from official or government-linked sources.
 

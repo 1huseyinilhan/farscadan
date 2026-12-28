@@ -38,6 +38,7 @@ Al Jazeera'nın aktardığına göre, Ayzenkot ve Ulusal Güvenlik Bakanı Yair 
 - **13 Aralık 2026:** Tel Aviv'de Kaplan Caddesi'ndeki gösterilerde 45 kişi gözaltına alındı, 43 polis memuru yaralandı.
 - **21 Aralık 2026:** Ayzenkot, şiddetli protestoların ardından "geri adım atmayacağını" açıkladı.
 - **24-25 Aralık 2026:** Protestolar onlarca noktaya yayıldı; ISNA'ya göre 190, IRNA'ya göre (yalnızca Kudüs'te) 13 kişi gözaltına alındı ([ilgili haber](../2026-12-22-netanyahu-ayzenkot-iran-saldiri-iptali-iddiasi/)).
+- **28 Aralık 2026:** [Beyrut'un güney banliyösünde patlamalar yaşandı; İsrail saldırıyı inkar etti, Hizbullah yanlısı bir vekil olayı ayakkabı fabrikası yangınına bağladı](../2026-12-28-beyrut-patlamalari-israil-inkari/).
 
 **Kim kimdir / kavram:** Gadi Ayzenkot (İbranice okunuşuyla *Gadi Eisenkot*), İsrail ordusunun eski Genelkurmay Başkanı olup Aralık 2026'da başbakanlık görevine gelmiştir. Şin Bet (İbranice *Shin Bet*, Türkçede Genel Güvenlik Servisi), İsrail'in iç istihbarat kurumudur. Yair Golan ise Ayzenkot hükümetinde Ulusal Güvenlik Bakanı olarak görev yapan, ordudan emekli bir diğer isimdir.
 

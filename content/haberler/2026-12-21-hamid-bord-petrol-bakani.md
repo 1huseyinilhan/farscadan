@@ -38,6 +38,7 @@ Oturumda muhalif oy veren bazı milletvekilleri de söz aldı. Bütçe Komisyonu
 - **5 Ekim 2026:** [Petrol Bakanı Muhsin Paknejad "kişisel nedenlerle" istifa etti, Pezeşkiyan Hamid Bord'u vekil olarak atamıştı](../2026-10-05-paknejad-istifa-petrol-bakanligi/).
 - **Haziran 2026:** 12 günlük savaş sırasında gaz rafinerileri, petrokimya tesisleri ve adalardaki petrol altyapısı hasar gördü; bakanlığa göre onarım saldırının ertesi günü başladı.
 - **21 Aralık 2026 (bu haber):** Meclis, Bord'u kalıcı bakan olarak onayladı.
+- **27 Aralık 2026:** [Pezeşkiyan, 1406 bütçe tasarısında savunma payını yüzde 12,9'a çıkardığını açıkladı; Bord, ABD Hazine Bakanı Bessent'in petrol satışı iddiasına yanıt verdi](../2026-12-28-iran-savunma-butcesi-1406-pezeskiyan/).
 
 **Kim kimdir / kavram:** Hamid Bord, 63 yaşında, İran Ulusal Petrol Şirketi'nin eski genel müdürü; Ekim 2026'dan beri bakanlığı vekâleten yürütüyordu. 14. hükümetin (Pezeşkiyan hükümeti) ikinci petrol bakanı oldu. "Şok programı" (barnâme-ye zarbati), Farsça'da kriz dönemlerinde hızlı uygulanan acil eylem planlarına verilen isim.
 

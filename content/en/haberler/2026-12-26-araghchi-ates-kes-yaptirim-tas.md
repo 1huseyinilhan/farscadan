@@ -34,6 +34,7 @@ Araghchi's reference to 47 years of sanctions is a framework frequently repeated
 - **November 2026:** Araghchi had shared public statements about "seven conditions" regarding Hormuz and nuclear doctrine.
 - **December 16, 2026 (25 Azar 1405):** U.S. midterm elections were completed; according to Araghchi, no serious move came from Washington afterward.
 - **December 26, 2026 (4 Dey 1405, this report):** Araghchi confirmed in his TASS interview that there are no ceasefire negotiations.
+- **December 27, 2026:** [Axios revealed that Vance and Bessent had sent Iran a secret letter seeking direct talks](../2026-12-28-abd-iran-vance-bessent-gizli-mektup/).
 
 **Who is who / concepts:** Seyyid Abbas Araghchi is the Foreign Minister of the Islamic Republic of Iran and has also served as the country's lead negotiator in nuclear talks. TASS (*Telegrafnoye Agentstvo Sovetskogo Soyuza*, abbreviation) is Russia's official state news agency. Sergey Lavrov is the Russian Foreign Minister with whom Araghchi is in regular contact.
 

@@ -38,6 +38,7 @@ All three sources agree on the voting numbers; however, in contrast to Iran Inte
 - **October 5, 2026:** [Oil Minister Mohsen Paknejad resigned "for personal reasons," and Pezeshkian appointed Hamid Bord as acting minister](../2026-10-05-paknejad-istifa-petrol-bakanligi/).
 - **June 2026:** During the 12-day war, gas refineries, petrochemical facilities, and oil infrastructure on islands sustained damage; according to the ministry, repairs began the day after the strikes.
 - **December 21, 2026 (this report):** Parliament confirmed Bord as permanent minister.
+- **December 27, 2026:** [Pezeshkian announced the defense share in the 1406 budget bill was raised to 12.9 percent; Bord responded to U.S. Treasury Secretary Bessent's claim about oil sales](../2026-12-28-iran-savunma-butcesi-1406-pezeskiyan/).
 
 **Key figures / concepts:** Hamid Bord, age 63, is a former managing director of the National Iranian Oil Company; he has been serving as acting minister since October 2026. He became the second oil minister in the Pezeshkian administration. A "shock program" (barnâme-ye zarbati) is the term in Persian for emergency action plans deployed rapidly during times of crisis.
 

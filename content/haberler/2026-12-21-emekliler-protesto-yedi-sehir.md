@@ -30,6 +30,7 @@ Bugünkü habere özgü olan nokta, bazı gösterilerde ekonomik taleplerin öte
 - **Ocak 2025:** Emekliler, Tahran'daki Sosyal Güvenlik Kurumu binası önünde birikmiş ödemelerini ve enflasyona göre maaş güncellemesini talep ederek gösteri yapmıştı (Iran International, VOA Farsça).
 - **20 Aralık 2026:** Hükümet, 1406 bütçe tasarısında memur ve emekli maaşlarına ortalama yüzde 60 zam öngördüğünü açıklamıştı ([Farsçadan](../2026-12-20-memur-maas-1406/)); ertesi gün emekliler yine de yedi şehirde sokağa çıktı.
 - **21 Aralık 2026 (bu haber):** Emekliler en az yedi şehirde yeniden bir araya geldi; bu kez bazı gösterilerde idam karşıtı sloganlar da öne çıktı.
+- **27 Aralık 2026:** [Merkez Bankası Başkanı Hemmati, memur maaş zammının yüzde 35'ten 60'a çıkarıldığını duyurdu](../2026-12-28-iran-memur-maasi-zam-butce-1406/).
 
 **Kim kimdir / kavram:** İran Sosyal Güvenlik Kurumu (Sazman-ı Tamin-i İctimai), özel sektör çalışanlarının ve emeklilerinin sigorta ve emekli maaşlarından sorumlu devlet kurumudur ve milyonlarca sigortalı ile emekliye hizmet verir. Emekli protestoları, İran'da son yıllarda tekrarlanan, genellikle ekonomik taleplerle başlayıp zaman zaman siyasi sloganlara dönüşen bir toplumsal hareket biçimidir; İran İnsan Hakları örgütüne göre bu protestolar sık sık güvenlik güçlerinin müdahalesi ve göstericiler hakkında açılan davalarla sonuçlanmıştır.
 

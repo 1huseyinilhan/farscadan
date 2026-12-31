@@ -5,8 +5,17 @@
   <link>https://farscadan.com/en/</link>
   <description>AI-assisted English translations of selected stories from Iran&#x27;s Persian-language press. Every story notes the outlet&#x27;s political orientation.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:20:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>U.S. strike on Cuba: Díaz-Canel says &#x27;We will not surrender&#x27;</title>
+    <link>https://farscadan.com/en/haber/2026-12-31-abd-kuba-saldiri-tepkiler/</link>
+    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-31-abd-kuba-saldiri-tepkiler/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:20:00 +0300</pubDate>
+    <category>Diplomacy</category>
+    <dc:creator>Farsçadan Editors</dc:creator>
+    <description>After U.S. strikes on Havana facilities, Díaz-Canel vows resistance; dozens of countries hold protest demonstrations. (Source: Ettelaat)</description>
+  </item>
   <item>
     <title>Turkey announces Russian S-400 systems have left the country; F-35 path clears</title>
     <link>https://farscadan.com/en/haber/2026-12-30-turkiye-s400-cikis-f35-onay/</link>
@@ -177,15 +186,6 @@
     <category>Diplomacy</category>
     <dc:creator>Farsçadan Editors</dc:creator>
     <description>Netanyahu supporters clashed with police in Tel Aviv after his call for the Ayzenkot government&#x27;s ouster; Israeli police reported at least 13 officers wounded. (Source: Iran International)</description>
-  </item>
-  <item>
-    <title>Claim: Two Pakistanis studying in Qom planned synagogue attacks in India</title>
-    <link>https://farscadan.com/en/haber/2026-12-27-pakistan-hindistan-sepah-sinagog-saldiri-iddiasi/</link>
-    <guid isPermaLink="true">https://farscadan.com/en/haber/2026-12-27-pakistan-hindistan-sepah-sinagog-saldiri-iddiasi/</guid>
-    <pubDate>Sun, 27 Dec 2026 09:10:00 +0300</pubDate>
-    <category>Security</category>
-    <dc:creator>Farsçadan Editors</dc:creator>
-    <description>Iran International claimed two Quds Force-linked Pakistanis studying in Qom directed synagogue attacks in India; claim remains unverified. (Source: Iran International)</description>
   </item>
 </channel>
 </rss>

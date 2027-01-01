@@ -34,7 +34,7 @@ CENTCOM açıklamasında ayrıca "ABD devlet kurumları ve diğer özel kuruluş
 ## Bağlam
 
 **Arka plan:**
-- **16 Ekim 2026 (24 Mehr):** CENTCOM Komutanı Brad Cooper, aynı kripto varlık havuzundan yaklaşık 350 milyon doların dondurulduğunu açıklamıştı.
+- **16 Ekim 2026 (24 Mehr):** CENTCOM Komutanı Brad Cooper, aynı kripto varlık havuzundan yaklaşık 350 milyon doların dondurulduğunu açıklamıştı ([CENTCOM ablukası iddiası Reuters raporuyla çelişti](../2026-10-17-centcom-iran-petrol-abluka-reuters-celiski/)).
 - **20 Ekim 2026 (28 Mehr):** New York Güney Bölgesi Federal Mahkemesi, beş ayrı terör tazminatı davasında davacıların İran Merkez Bankası'na bağlı dondurulmuş varlıkları toplatmasına izin verdi.
 - **7 Kasım 2026 (16 Aban):** CENTCOM, İran'ın gelir kaynaklarını izlemek için ayrı bir çalışma grubu kurduğunu duyurdu.
 

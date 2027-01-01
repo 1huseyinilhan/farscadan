@@ -27,7 +27,7 @@ Ettelaat also provided background: Iranians had previously experienced problems 
 **Background:**
 - **September 23, 2026:** Bessent announced Iranian airlines would be effectively excluded from international operations; airports and ground service companies could also face sanctions (Daily Sabah).
 - **September-October 2026:** Mahan Air suspended Istanbul and Ankara service; Iranian passengers began traveling the 2,400 kilometers between Tehran and Istanbul by road (The National).
-- **December 1, 2026:** According to FDD policy analysis, despite sanctions, Iranian airlines continued flying to Turkey largely unimpeded; but at the same time, Tehran claimed Turkey had halted some Iran flights under "political pressure" (Türkiye Today).
+- **December 1, 2026:** According to FDD policy analysis, despite sanctions, Iranian airlines continued flying to Turkey largely unimpeded; but at the same time, Tehran claimed Turkey had halted some Iran flights under "political pressure" (Türkiye Today); Caspian Airlines also suspended its own flights that same day ([Caspian halted Turkey flights, Ankara also cut some](../2026-12-01-turkiye-iran-havayollari-ucus-durdurma/)).
 
 **Who is who / concepts:** Scott Bessent — US Treasury Secretary; the key figure in financial and aviation sanctions on Iran throughout 2026. Miad Maleki — formerly an Iran sanctions advisor at the Treasury Department, now sharing alleged insider information on social media.
 

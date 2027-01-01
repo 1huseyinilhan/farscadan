@@ -34,7 +34,7 @@ Both sources carry the $475 million figure and CENTCOM attribution identically; 
 ## Context
 
 **Background:**
-- **October 16, 2026:** CENTCOM Commander Brad Cooper announced that approximately $350 million from the same crypto asset pool had been frozen.
+- **October 16, 2026:** CENTCOM Commander Brad Cooper announced that approximately $350 million from the same crypto asset pool had been frozen ([CENTCOM's blockade claim contradicted by Reuters reporting](../2026-10-17-centcom-iran-petrol-abluka-reuters-celiski/)).
 - **October 20, 2026:** The US District Court for the Southern District of New York authorized plaintiffs in five separate terrorism compensation cases to seize frozen assets linked to Iran's central bank.
 - **November 7, 2026:** CENTCOM announced it had established a separate working group to monitor Iran's revenue sources.
 

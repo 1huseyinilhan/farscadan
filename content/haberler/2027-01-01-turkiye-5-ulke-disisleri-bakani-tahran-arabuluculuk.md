@@ -37,6 +37,7 @@ Haber, Katar Emiri ile ABD Başkanı arasında bölgedeki gelişmelere dair bir 
 **Arka plan:**
 - **19-29 Mart 2026:** Türkiye, Suudi Arabistan, Mısır ve Pakistan dışişleri bakanları, savaşta diplomatik çıkış yolu aramak için önce Riyad'da, ardından İslamabad'da bir araya gelmişti (Axios, Al Jazeera).
 - **9 Temmuz 2026:** Katar ve Pakistan öncülüğünde, Türkiye ve Mısır'ın da destek verdiği bölgesel arabuluculuk teması sürüyordu (Axios).
+- **13 Kasım 2026:** Pakistan ordu sözcüsü, Tahran'daki dörtlü güvenlik görüşmesine Türkiye'nin de katıldığını ve tarafların diyaloğu sürdürmeyi kabul ettiğini doğrulamıştı ([Pakistan: Tahran'da Türkiye de masadaydı](../2026-11-13-tehran-dortlu-zirve-pakistan-turkiye-suudi/)).
 - **5 Aralık 2026:** Mısır, Suudi Arabistan, Pakistan ve Türkiye dışişleri bakanları, Katar ve İran'ın da katılımıyla genişletilmiş bir toplantıda ABD-İran görüşmelerinin yeniden başlaması için bir araya geldi (Ahram Online).
 
 **Kim kimdir / kavram:** Hakan Fidan — Türkiye Dışişleri Bakanı; 2026 boyunca bölgesel arabuluculuk toplantılarının düzenli katılımcılarından. Muhsin Rızaî — İran Yüksek Milli Güvenlik Konseyi Sekreteri.

@@ -27,7 +27,7 @@ Ettelaat, haberin arka planına da değindi: Daha önce İranlı yolcular Taylan
 **Arka plan:**
 - **23 Eylül 2026:** Bessent, İran hava yollarının uluslararası operasyonlardan fiilen dışlanacağını duyurdu; havalimanları ve yer hizmeti şirketlerinin de yaptırım kapsamına girebileceğini söyledi (Daily Sabah).
 - **Eylül-Ekim 2026:** Mahan Air, İstanbul ve Ankara seferlerini askıya aldı; İranlı yolcular Tahran-İstanbul arasındaki 2.400 kilometrelik yolu karayoluyla kat etmeye başladı (The National).
-- **1 Aralık 2026:** FDD'nin politika notuna göre yaptırımlara rağmen İran hava yolları Türkiye'ye uçmaya büyük ölçüde devam ediyordu; ancak aynı dönemde Tahran, Türkiye'nin bazı İran seferlerini "siyasi baskıyla" durdurduğunu iddia etti (Türkiye Today).
+- **1 Aralık 2026:** FDD'nin politika notuna göre yaptırımlara rağmen İran hava yolları Türkiye'ye uçmaya büyük ölçüde devam ediyordu; ancak aynı dönemde Tahran, Türkiye'nin bazı İran seferlerini "siyasi baskıyla" durdurduğunu iddia etti (Türkiye Today); Kaspiyan Havayolları da aynı gün kendi seferlerini durdurmuştu ([Kaspiyan Türkiye seferini durdurdu, Ankara da kesti](../2026-12-01-turkiye-iran-havayollari-ucus-durdurma/)).
 
 **Kim kimdir / kavram:** Scott Bessent — ABD Hazine Bakanı; 2026 boyunca İran'a yönelik mali ve havacılık yaptırımlarının kilit ismi. Miad Maleki — Hazine Bakanlığı'nda daha önce İran yaptırımları konusunda danışmanlık yapmış, şu anda sosyal medyada bu konudaki iç bilgileri paylaştığını iddia eden bir isim.
 

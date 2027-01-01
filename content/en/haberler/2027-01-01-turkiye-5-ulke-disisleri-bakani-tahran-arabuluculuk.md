@@ -37,6 +37,7 @@ All three sources base the report on the same source—Kuwait's al-Jarida newspa
 **Background:**
 - **March 19-29, 2026:** Turkey, Saudi Arabia, Egypt, and Pakistan foreign ministers met first in Riyadh, then in Islamabad to seek diplomatic resolution in the conflict (Axios, Al Jazeera).
 - **July 9, 2026:** Regional mediation contacts continued led by Qatar and Pakistan with support from Turkey and Egypt (Axios).
+- **November 13, 2026:** A Pakistani military spokesman confirmed Turkey's participation in the four-way security talks in Tehran and said all sides agreed to continue dialogue ([Pakistan: Turkey was at Tehran talks](../2026-11-13-tehran-dortlu-zirve-pakistan-turkiye-suudi/)).
 - **December 5, 2026:** Egypt, Saudi Arabia, Pakistan, and Turkish foreign ministers met in an expanded session that also included Qatar and Iran to work toward restarting US-Iran talks (Ahram Online).
 
 **Who is who / concepts:** Hakan Fidan — Turkish Foreign Minister; a regular participant in regional mediation meetings throughout 2026. Mohsin Rezaei — Secretary of Iran's Supreme National Security Council.

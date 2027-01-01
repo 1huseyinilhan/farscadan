@@ -5,8 +5,53 @@
   <link>https://farscadan.com/</link>
   <description>İran&#x27;ın Farsça basınından seçilmiş haberlerin yapay zekâ destekli Türkçe çevirileri. Her haberde kaynağın yönelimi belirtilir.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:40:00 +0300</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:10:00 +0300</lastBuildDate>
   <atom:link href="https://farscadan.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Bandarabbas&#x27;ta patlama sesleri duyuldu; UKMTO tankere isabet bildirdi</title>
+    <link>https://farscadan.com/haber/2027-01-01-bandarabbas-patlama-ukmto-tanker-saldiri/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2027-01-01-bandarabbas-patlama-ukmto-tanker-saldiri/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:10:00 +0300</pubDate>
+    <category>Güvenlik</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Hürmüz kıyısında bir tankere bilinmeyen cisim isabet etti, Bandarabbas&#x27;ta patlama sesleri duyuldu; ABD ve CENTCOM saldırı iddialarını yalanladı. (Kaynak: IRNA)</description>
+  </item>
+  <item>
+    <title>İddia: Türkiye dahil 5 ülke bakanı pazar arabuluculuk için Tahran&#x27;a gidecek</title>
+    <link>https://farscadan.com/haber/2027-01-01-turkiye-5-ulke-disisleri-bakani-tahran-arabuluculuk/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2027-01-01-turkiye-5-ulke-disisleri-bakani-tahran-arabuluculuk/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Kuveyt basını, Türkiye, Katar, Pakistan, Suudi Arabistan ve Mısır dışişleri bakanlarının İran-ABD savaşını durdurmak için Tahran&#x27;a gideceğini iddia etti. (Kaynak: Hamşehri)</description>
+  </item>
+  <item>
+    <title>ABD&#x27;li eski yaptırım danışmanından uyarı: İstanbul Havalimanı da İranlılara kapanabilir</title>
+    <link>https://farscadan.com/haber/2027-01-01-istanbul-havalimani-iran-yaptirim-ucus/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2027-01-01-istanbul-havalimani-iran-yaptirim-ucus/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:50:00 +0300</pubDate>
+    <category>Türkiye</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>ABD Hazinesi&#x27;nde eski İran yaptırımları danışmanı, bir sonraki uçuş kısıtlamasının İstanbul Havalimanı olabileceği konusunda İranlıları uyardı. (Kaynak: Ettelaat)</description>
+  </item>
+  <item>
+    <title>ABD: İran Merkez Bankası&#x27;na bağlı 475 milyon dolarlık kripto varlık toplatıldı</title>
+    <link>https://farscadan.com/haber/2027-01-01-iran-merkez-bankasi-kripto-varlik-toplatma/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2027-01-01-iran-merkez-bankasi-kripto-varlik-toplatma/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:40:00 +0300</pubDate>
+    <category>Ekonomi</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>CENTCOM, İran Merkez Bankası&#x27;na bağlı 475 milyon dolarlık kripto varlığın terör kurbanı Amerikalılara tazminat için toplandığını açıkladı. (Kaynak: Iran International)</description>
+  </item>
+  <item>
+    <title>Litvanya Başbakanı: İran&#x27;da tutuklu iki kadından biri serbest bırakıldı</title>
+    <link>https://farscadan.com/haber/2027-01-01-litvanya-vatandasi-iran-serbest-birakildi/</link>
+    <guid isPermaLink="true">https://farscadan.com/haber/2027-01-01-litvanya-vatandasi-iran-serbest-birakildi/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:30:00 +0300</pubDate>
+    <category>İç Politika</category>
+    <dc:creator>Farsçadan Editörlüğü</dc:creator>
+    <description>Litvanya Başbakanı, ekim ayından bu yana İran&#x27;da tutuklu iki Litvanyalı kadından birinin serbest bırakılıp ülkesine döndüğünü açıkladı. (Kaynak: Iran International)</description>
+  </item>
   <item>
     <title>Türkiye S-400&#x27;den çıkış sürecini tamamladı; Güler&#x27;den Hegseth&#x27;e mektup</title>
     <link>https://farscadan.com/haber/2026-12-31-turkiye-s400-guler-hegseth-mektup/</link>
@@ -141,51 +186,6 @@
     <category>Ekonomi</category>
     <dc:creator>Farsçadan Editörlüğü</dc:creator>
     <description>Hükümet, deniz ablukasının kestiği petrol gelirini telafi için üretimin yüzde 5&#x27;ini halka &#x27;petrol sepürde sertifikası&#x27; ile satacak. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Beyrut&#x27;ta gece yarısı patlamalar: İsrail inkar etti, Hizbullah &#x27;ayakkabı fabrikası&#x27; dedi</title>
-    <link>https://farscadan.com/haber/2026-12-28-beyrut-patlamalari-israil-inkari/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-28-beyrut-patlamalari-israil-inkari/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:40:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Beyrut&#x27;un güneyinde patlamalar oldu; İsrail saldırı yaptığını reddetti, Hizbullah yanlısı vekil olayı bir ayakkabı fabrikası yangınına bağladı. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>ABD&#x27;den İran&#x27;a gizli mektup: Vance ve Bessent doğrudan müzakere istedi</title>
-    <link>https://farscadan.com/haber/2026-12-28-abd-iran-vance-bessent-gizli-mektup/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-28-abd-iran-vance-bessent-gizli-mektup/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:30:00 +0300</pubDate>
-    <category>Diplomasi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>ABD Başkan Yardımcısı Vance ile Hazine Bakanı Bessent&#x27;in İran&#x27;a gönderdiği gizli mektup ortaya çıktı: arabulucusuz doğrudan müzakere talebi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>Pezeşkiyan hükümeti 1406 bütçesinde savunmaya rekor pay ayırdı</title>
-    <link>https://farscadan.com/haber/2026-12-28-iran-savunma-butcesi-1406-pezeskiyan/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-28-iran-savunma-butcesi-1406-pezeskiyan/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:20:00 +0300</pubDate>
-    <category>Güvenlik</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>İran&#x27;ın 1406 bütçe tasarısında savunma payı yüzde 12,9&#x27;a çıkarıldı; Petrol Bakanı Bord, ABD Hazine Bakanı&#x27;na sert yanıt verdi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>BM Raportörü Sato: Akbari-Monferd&#x27;in idamı yakın, infaz durdurulsun</title>
-    <link>https://farscadan.com/haber/2026-12-28-akbari-monferd-idam-riski-bm-uyarisi/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-28-akbari-monferd-idam-riski-bm-uyarisi/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:10:00 +0300</pubDate>
-    <category>İç Politika</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>BM Özel Raportörü Mai Sato, siyasi mahkum Akbari-Monferd&#x27;in idam riskinin yakın olduğunu bildirdi ve infazın durdurulmasını istedi. (Kaynak: Iran International)</description>
-  </item>
-  <item>
-    <title>İran&#x27;da memur maaşı zammı yüzde 60&#x27;a çıkarıldı, işçiler tartışıyor</title>
-    <link>https://farscadan.com/haber/2026-12-28-iran-memur-maasi-zam-butce-1406/</link>
-    <guid isPermaLink="true">https://farscadan.com/haber/2026-12-28-iran-memur-maasi-zam-butce-1406/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0300</pubDate>
-    <category>Ekonomi</category>
-    <dc:creator>Farsçadan Editörlüğü</dc:creator>
-    <description>Merkez Bankası Başkanı Hemmati, 1406 bütçesinde memur maaş zammının yüzde 35&#x27;ten 60&#x27;a çıkarıldığını duyurdu; işçi ücretleri tartışma konusu. (Kaynak: Donya-e Eqtesad)</description>
   </item>
 </channel>
 </rss>

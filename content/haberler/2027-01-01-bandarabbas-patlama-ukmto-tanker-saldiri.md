@@ -9,9 +9,10 @@ kaynak_adi: "IRNA"
 kaynak_yonelim: "Devlet ajansı (hükümet)"
 kaynak_url: "https://www.irna.ir/news/86364954/"
 kaynak_baslik_fa: "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی عمان"
-gorsel: img/kategori/guvenlik.jpg
-gorsel_alt: "Farsçadan Güvenlik kategorisi kartı"
-gorsel_kredi: "Farsçadan"
+gorsel: img/2027-01-01-bandarabbas-patlama-ukmto-tanker-saldiri.jpg
+gorsel_alt: "Hürmüz Boğazı ve çevresinin NASA uydu görüntüsü"
+gorsel_kredi: "MODIS Land Rapid Response Team, NASA GSFC, Kamu malı, Wikimedia Commons"
+gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "ISNA (Yarı resmî) — ABD'nin bir askeri yetkili aracılığıyla İran'a saldırı düzenlemediğini duyurduğunu aktarıyor | https://www.isna.ir/news/1405101106503/ ;; Hamşehri (Tahran Belediyesi, ilkeci) — CENTCOM'un saldırı iddialarını yalanladığını ve BAE ihtimaline dair spekülasyonları aktarıyor | https://www.hamshahrionline.ir/news/1099564/ ;; Gulf News (İngilizce, birincil kaynak) — Hürmüz/Umman hattında tankerlere yönelik tekrarlayan 'bilinmeyen cisim' saldırıları örüntüsü | https://gulfnews.com/world/mena/tanker-struck-by-mystery-projectile-in-strait-of-hormuz-fire-out-crew-safe-as-attacks-continue-1.500653614 ;; CENTCOM (İngilizce, birincil kaynak) — ABD Merkez Kuvvetler Komutanlığı'nın İran'a yönelik saldırı iddialarını yalanladığı resmî açıklama sayfası | https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4448978/centcom-refutes-media-claims-of-us-strikes-in-lamerd-iran/"
 ---

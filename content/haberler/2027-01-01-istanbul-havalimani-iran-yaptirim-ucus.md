@@ -9,9 +9,10 @@ kaynak_adi: "Ettelaat"
 kaynak_yonelim: "Köklü gazete (ılımlı-gelenekçi)"
 kaynak_url: "https://www.ettelaat.com/news/186436/"
 kaynak_baslik_fa: "فرودگاه استانبول هم به روی ایرانیان بسته می‌شود؟ هشدار مشاور سابق تحریم ایران در وزارت دارایی آمریکا"
-gorsel: img/kategori/turkiye.jpg
-gorsel_alt: "Farsçadan Türkiye kategorisi kartı"
-gorsel_kredi: "Farsçadan"
+gorsel: img/2027-01-01-istanbul-havalimani-iran-yaptirim-ucus.jpg
+gorsel_alt: "İstanbul Havalimanı'nın iç mekânından bir görünüm"
+gorsel_kredi: "Cabeza2000, CC BY-SA 4.0, Wikimedia Commons"
+gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Istanbul_Airport_(Abril_2019)_001.jpg"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "Daily Sabah (İngilizce, birincil kaynak) — ABD Hazine Bakanı Bessent'in İran hava yolu şirketlerine yönelik yaptırım uyarıları ve bunun Türkiye uçuşlarına etkisi | https://www.dailysabah.com/business/economy/iran-warns-neighbors-over-flights-as-us-sanctions-disrupt-airlines ;; Türkiye Today (İngilizce, birincil kaynak) — Türk Hava Yolları'nın İran uçuşlarını Mart 2027'ye kadar durdurduğuna dair haber | https://www.turkiyetoday.com/business/turkish-airlines-halts-iran-flights-until-march-2027-iranian-media-reports-3228650 ;; The National (İngilizce, birincil kaynak) — İranlı yolcuların Türkiye üzerinden 2400 km'lik kara yoluyla seyahate zorlanmasına dair haber | https://www.thenationalnews.com/news/mena/2026/09/26/the-2400km-road-to-tehran-iranians-totally-isolated-by-flight-bans-make-weary-journey-from-turkey/ ;; FDD (İngilizce, birincil kaynak) — ABD yaptırımlarının İran hava yollarının Türkiye uçuşlarını ne ölçüde aksattığına dair politika notu | https://www.fdd.org/analysis/policy-briefs/u-s-sanctions-disrupt-iranian-flights-into-turkey-but-enforcement-gaps-remain/"
 ---

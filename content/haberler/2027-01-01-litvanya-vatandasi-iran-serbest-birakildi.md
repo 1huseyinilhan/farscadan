@@ -9,9 +9,10 @@ kaynak_adi: "Iran International"
 kaynak_yonelim: "Muhalif, yurt dışı (Londra)"
 kaynak_url: "https://www.iranintl.com/202612318079"
 kaynak_baslik_fa: "نخست‌وزیر لیتوانی از بازگشت یکی از دو زن لیتوانیایی بازداشت‌شده در ایران خبر داد"
-gorsel: img/kategori/ic-politika.jpg
-gorsel_alt: "Farsçadan İç Politika kategorisi kartı"
-gorsel_kredi: "Farsçadan"
+gorsel: img/2027-01-01-litvanya-vatandasi-iran-serbest-birakildi.jpg
+gorsel_alt: "Litvanya Dışişleri Bakanı Kęstutis Budrys, Litvanya bayrağı önünde"
+gorsel_kredi: "Estonya Dışişleri Bakanlığı, CC BY 2.0, Wikimedia Commons"
+gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:K%C4%99stutis_Budrys_(K%C4%99stutis_Budrysega)_2025_(cropped).jpg"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "LRT İngilizce (İngilizce, birincil kaynak) — Litvanya Dışişleri Bakanlığı'nın iki kadının İran'da tutuklu olduğuna dair haberlerin teyidini aradığına dair haber | https://www.lrt.lt/en/news-in-english/19/3090077/lithuania-seeks-confirmation-of-reports-two-citizens-detained-in-iran"
 ---

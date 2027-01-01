@@ -9,9 +9,10 @@ kaynak_adi: "Iran International"
 kaynak_yonelim: "Muhalif, yurt dışı (Londra)"
 kaynak_url: "https://www.iranintl.com/202612314638"
 kaynak_baslik_fa: "سنتکام از توقیف نزدیک به ۴۷۵ میلیون دلار رمزارز مرتبط با بانک مرکزی ایران خبر داد"
-gorsel: img/kategori/ekonomi.jpg
-gorsel_alt: "Farsçadan Ekonomi kategorisi kartı"
-gorsel_kredi: "Farsçadan"
+gorsel: img/2027-01-01-iran-merkez-bankasi-kripto-varlik-toplatma.jpg
+gorsel_alt: "CENTCOM Komutanı Amiral Brad Cooper, Bahreyn ziyaretinde"
+gorsel_kredi: "ABD Donanması / Amanda Dunford, Kamu malı, Wikimedia Commons"
+gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:CENTCOM_commander_visits_Bahrain_(9627266).jpg"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "Ettelaat (Köklü gazete, ılımlı-gelenekçi) — Aynı açıklamayı CENTCOM'u 'terörist' diye niteleyen bir dille aktarıyor | https://www.ettelaat.com/news/186455/ ;; Cointelegraph (İngilizce, birincil kaynak) — ABD Hazine Bakanı Bessent'in İran'a bağlı kripto varlıklarda yaklaşık 500 milyon dolarlık toplam tutara ulaşıldığını açıkladığına dair haber | https://cointelegraph.com/news/us-seized-500m-in-iranian-crypto-assets-treasury-secretary-says ;; Cryptobriefing (İngilizce, birincil kaynak) — 'Operation Economic Fury' kapsamında Tether'in iki Tron adresinde 344 milyon dolar dondurduğuna ve TRM Labs'ın cüzdanları İran Merkez Bankası'na bağladığına dair haber | https://cryptobriefing.com/us-targets-iran-cryptocurrency-freezes-assets/"
 ---

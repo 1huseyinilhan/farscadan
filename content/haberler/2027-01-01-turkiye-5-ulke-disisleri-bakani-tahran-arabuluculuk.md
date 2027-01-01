@@ -9,9 +9,10 @@ kaynak_adi: "Hamşehri"
 kaynak_yonelim: "Tahran Belediyesi, ilkeci"
 kaynak_url: "https://www.hamshahrionline.ir/news/1099543/"
 kaynak_baslik_fa: "سفر وزیران خارجه ۵ کشور به تهران برای میانجی‌گری میان ایران و آمریکا"
-gorsel: img/kategori/turkiye.jpg
-gorsel_alt: "Farsçadan Türkiye kategorisi kartı"
-gorsel_kredi: "Farsçadan"
+gorsel: img/2027-01-01-turkiye-5-ulke-disisleri-bakani-tahran-arabuluculuk.jpg
+gorsel_alt: "Türkiye Dışişleri Bakanı Hakan Fidan'ın portresi"
+gorsel_kredi: "President of Russia (kremlin.ru), CC BY 4.0, Wikimedia Commons"
+gorsel_kredi_url: "https://commons.wikimedia.org/wiki/File:Hakan_Fidan_(2025)_(cropped).jpg"
 yazar: Farsçadan Editörlüğü
 ek_kaynaklar: "Khabar Online (Ilımlı muhafazakâr) — Aynı iddiayı, bakanların Tahran'da Rezai, Arakçi ve Pezeşkiyan ile görüşeceği ayrıntısıyla aktarıyor | https://www.khabaronline.ir/tiny/news-2321301 ;; Donya-ye Eghtesad (Ekonomi, teknokrat) — Kuveyt gazetesi el-Cerîde'nin iddiasını aktarıyor | https://donya-e-eqtesad.com/بخش-سایت-خوان-62/4318002 ;; Ahram Online (İngilizce, birincil kaynak) — Türkiye, Katar, Suudi Arabistan, Mısır ve Pakistan'ın Aralık 2026'da İran ile birlikte ABD-İran görüşmelerinin yeniden başlaması için yürüttüğü arabuluculuk çabalarına dair haber | https://english.ahram.org.eg/News/585181.aspx ;; Axios (İngilizce, birincil kaynak) — Katar, Türkiye, Pakistan, Mısır ve Suudi Arabistan'ın 2026 boyunca sürdürdüğü bölgesel arabuluculuk temaslarına dair haber | https://www.axios.com/2026/07/09/us-iran-nuclear-deal-mediators-qatar-pakistan"
 ---
